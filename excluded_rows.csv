@@ -1,0 +1,13 @@
+order_id,order_date,cohort,origin_city,product_category,delivery_route,order_value_kzt,weight_kg
+BAD004,2026-04-04,threshold_below,Shymkent,Accessories,City,3417.0,-2.0
+BAD002,2026-06-25,threshold_below,Shymkent,Accessories,City,,4.37
+BAD000,2026-04-11,threshold_below,Astana,Home goods,City,,1.3
+BAD003,2026-01-19,threshold_below,Shymkent,Accessories,City,,1.71
+BAD011,,threshold_below,Astana,Home goods,City,4804.0,1.3
+BAD006,2026-04-24,threshold_below,Shymkent,Home goods,City,3082.0,-2.0
+BAD007,2026-05-13,threshold_below,Astana,Sports goods,City,4475.0,-2.0
+BAD010,,threshold_below,Almaty,Accessories,City,4364.0,0.66
+BAD001,2026-05-02,threshold_below,Almaty,Sports goods,City,,1.19
+BAD005,2026-05-01,threshold_below,Almaty,Sports goods,City,4931.0,-2.0
+BAD008,,threshold_below,Shymkent,Accessories,City,3332.0,1.94
+BAD009,,threshold_below,Astana,Sports goods,City,4967.0,2.17

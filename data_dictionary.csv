@@ -1,0 +1,13 @@
+column,meaning,type,unit,allowed_range,missing_code,provenance
+order_id,Synthetic unique order identifier,string,none,SIM00001–SIM02400,blank in raw; none permitted in clean,Simulated
+order_date,Illustrative order date,date,ISO date,2026-01-01 to 2026-06-30,blank in raw; none permitted in clean,Simulated
+cohort,Assigned experimental scenario,category,none,threshold_below; threshold_above; route_city; route_national,blank in raw; none permitted in clean,Simulated
+origin_city,Illustrative dispatch city,category,none,Almaty; Astana; Shymkent,blank in raw; none permitted in clean,Simulated
+product_category,Illustrative product class,category,none,Home goods; Accessories; Sports goods; Small appliances,blank in raw; none permitted in clean,Simulated
+delivery_route,Standard tariff route,category,none,City; Kazakhstan,blank in raw; none permitted in clean,Assigned
+order_value_kzt,Merchandise order amount,integer,KZT,3000–30000; scenario-specific,blank in raw; none permitted in clean,Simulated
+weight_kg,Parcel mass,decimal,kg,0.20–15.00; scenario-specific,blank in raw; none permitted in clean,Simulated
+tariff_band,Applicable published tariff band,category,none,value_3000_4999; value_5000_9999; weight_gt5_le15,blank in raw; none permitted in clean,Derived
+delivery_fee_ex_vat_kzt,Standard delivery tariff excluding VAT,integer,KZT,199; 699; 1349; 1699,blank in raw; none permitted in clean,Real tariff lookup
+delivery_fee_inc_vat_kzt,Gross delivery tariff including 16% VAT,decimal,KZT,230.84; 810.84; 1564.84; 1970.84,blank in raw; none permitted in clean,Derived
+delivery_burden_pct,Gross fee / order value × 100; target,decimal,percent,0–100,blank in raw; none permitted in clean,Derived

@@ -1,0 +1,11 @@
+band,city_ex_vat_kzt,national_ex_vat_kzt
+value_0_999,49,49
+value_1000_2999,149,149
+value_3000_4999,199,199
+value_5000_9999,699,799
+weight_le_5,1099,1299
+weight_gt5_le15,1349,1699
+weight_gt15_le30,2299,3599
+weight_gt30_le60,2899,5649
+weight_gt60_le100,4149,8549
+weight_gt100,6449,11999

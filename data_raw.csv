@@ -1,0 +1,2437 @@
+order_id,order_date,cohort,origin_city,product_category,delivery_route,order_value_kzt,weight_kg
+SIM02046,2026-05-22,route_national,Astana,Home goods,Kazakhstan,23750,10.08
+SIM00555,2026-05-20,threshold_below,Almaty,Sports goods,City,3314,2.72
+SIM01818,2026-06-22,route_national,Almaty,Home goods,Kazakhstan,12756,12.55
+SIM00582,2026-05-15,threshold_below,Astana,Home goods,City,3615,1.88
+SIM01470,2026-02-01,route_city,Astana,Small appliances,City,18486,13.81
+SIM00690,2026-05-16,threshold_above,Shymkent,Sports goods,City,6305,0.56
+SIM01189,2026-04-13,threshold_above,Astana,Accessories,City,5966,1.34
+SIM01991,2026-03-08,route_national,Astana,Home goods,Kazakhstan,11384,6.52
+SIM01164,2026-04-16,threshold_above,Almaty,Accessories,City,6198,3.59
+SIM00508,2026-06-13,threshold_below,Astana,Accessories,City,4767,0.55
+BAD004,2026-04-04,threshold_below,Shymkent,Accessories,City,3417,-2
+SIM01760,2026-04-05,route_city,Astana,Small appliances,City,15555,11.14
+SIM00180,2026-01-04,threshold_below,Astana,Home goods,City,3073,4.87
+SIM01220,2026-03-06,route_city,Shymkent,Sports goods,City,10717,8.43
+SIM00227,2026-04-28,threshold_below,Astana,Accessories,City,4989,2.05
+SIM02130,2026-06-05,route_national,Astana,Small appliances,Kazakhstan,29993,8.7
+SIM02265,2026-03-25,route_national,Shymkent,Home goods,Kazakhstan,15687,5.54
+SIM00270,2026-04-21,threshold_below,Astana,Sports goods,City,4558,4.83
+SIM02349,2026-06-12,route_national,Almaty,Sports goods,Kazakhstan,14792,7.09
+SIM02162,2026-02-03,route_national,Shymkent,Sports goods,Kazakhstan,18473,13.3
+SIM00600,2026-04-02,threshold_below,Almaty,Home goods,City,3619,3.96
+SIM01117,2026-03-15,threshold_above,Astana,Sports goods,City,6 384 KZT,2.76
+SIM01820,2026-06-05,route_national,Astana,Small appliances,Kazakhstan,26530,5.12
+SIM00773,2026-05-31,threshold_above,Shymkent,Home goods,City,5170,4.56
+SIM00354,2026-05-07,threshold_below,Almaty,Home goods,City,3559,2.29
+SIM00059,2026-06-11,threshold_below,Astana,Home goods,City,4725,2.11
+SIM00858,2026-02-17,threshold_above,Astana,Home goods,City,6173,4.73
+SIM01533,2026-04-05,route_city,Shymkent,Sports goods,City,14191,11.6
+SIM01223,2026-04-08,route_city,Astana,Sports goods,City,16198,"11,8 kg"
+SIM01980,2026-03-12,route_national,Almaty,Sports goods,Kazakhstan,24031,5.71
+SIM02273,2026-05-05,route_national,Shymkent,Sports goods,Kazakhstan,13168,5.05
+SIM00349,2026-04-26,threshold_below,Almaty,Home goods,City,4426,3.47
+SIM02099,2026-01-03,route_national,Shymkent,Sports goods,Kazakhstan,12228,6.85
+SIM00698,2026-04-25,threshold_above,Almaty,Home goods,City,5380,3.29
+SIM01180,2026-06-17,threshold_above, almaty ,Home goods,City,6409,4.88
+SIM00631,2026-01-28,threshold_above,Astana,Sports goods,City,6294,"3,01 kg"
+SIM02019,2026-02-16,route_national,Shymkent,Sports goods,Kazakhstan,25805,12.21
+SIM02247,2026-04-11,route_national,Almaty,Home goods,Kazakhstan,15365,9.99
+SIM02255,2026-04-27,route_national,Shymkent,Small appliances,Kazakhstan,27027,11.54
+SIM00866,2026-01-28,threshold_above,Shymkent,Accessories,City,5881,2.17
+SIM01867,2026-04-03,route_national,Almaty,Small appliances,Kazakhstan,26343,8.28
+SIM00095,2026-06-27,threshold_below,Almaty,Sports goods,City,4258,3.88
+SIM00097,2026-01-06,threshold_below,Almaty,Accessories,City,3316,2.91
+SIM02075,2026-03-16,route_national,Almaty,Small appliances,Kazakhstan,23862,10.48
+SIM02000,2026-02-15,route_national,Astana,Sports goods,Kazakhstan,15962,"12,44 kg"
+SIM00203,2026-01-20,threshold_below,Shymkent,Accessories,City,3860,1.32
+SIM01149,2026-01-29,threshold_above,Shymkent,Sports goods,City,6848,"1,28 kg"
+SIM00337,2026-01-13,threshold_below,Astana,Accessories,City,4697,2.17
+SIM02259,2026-01-10,route_national,Astana,Small appliances,Kazakhstan,20733,"12,08 kg"
+SIM01777,2026-03-15,route_city,Shymkent,Sports goods,City,11929,5.95
+SIM00459,2026-02-01,threshold_below,Almaty,Accessories,City,3379,2.12
+SIM02386,2026-03-10,route_national,Almaty,Home goods,Kazakhstan,27015,14.61
+SIM01576,2026-06-14,route_city,Shymkent,Sports goods,City,12979,9.52
+SIM01722,2026-01-19,route_city,Astana,Small appliances,City,28914,5.43
+SIM00303,2026-01-26,threshold_below,Astana,Accessories,City,3991,3.53
+SIM02147,2026-01-17,route_national,Astana,Home goods,Kazakhstan,11308,12.76
+SIM01849,2026-01-01,route_national,Almaty,Home goods,Kazakhstan,20406,13.26
+SIM02372,2026-04-21,route_national,Almaty,Small appliances,Kazakhstan,17897,14.91
+SIM01840,2026-02-11,route_national,Shymkent,Home goods,Kazakhstan,22472,5.66
+SIM00115,2026-01-07,threshold_below,Almaty,Home goods,City,4828,0.21
+SIM01284,2026-03-29,route_city,Shymkent,Small appliances,City,23059,11.66
+SIM02022,2026-05-04,route_national,Astana,Home goods,Kazakhstan,20277,5.47
+SIM00840,2026-05-24,threshold_above,Shymkent,Home goods,City,6665,0.21
+SIM00363,2026-06-09,threshold_below,Astana,Accessories,City,3720,3.77
+SIM01090,2026-06-13,threshold_above,Shymkent,Home goods,City,5074,1.08
+SIM02288,2026-05-17,route_national,Almaty,Sports goods,Kazakhstan,17119,11.7
+SIM01577,2026-02-24,route_city,Almaty,Sports goods,City,27473,5.9
+SIM00057,2026-04-29,threshold_below,Almaty,Home goods,City,4356,3.43
+SIM01456,2026-04-18,route_city,Astana,Home goods,City,27927,7.62
+SIM02373,2026-06-01,route_national,Astana,Sports goods,Kazakhstan,13944,11.21
+SIM01159,2026-04-24,threshold_above,Shymkent,Sports goods,City,6947,4.52
+SIM02219,2026-05-08,route_national,Shymkent,Small appliances,Kazakhstan,24132,13.63
+SIM01710,2026-05-27,route_city,Shymkent,Home goods,City,20758,14.96
+SIM00430,2026-06-18,threshold_below,Shymkent,Home goods,City,3155,3.95
+SIM01752,2026-06-22,route_city,Almaty,Home goods,City,11492,10.79
+SIM00630,2026-01-22,threshold_above,Almaty,Accessories,City,5852,0.73
+SIM01010,2026-06-11,threshold_above,Shymkent,Home goods,City,6788,2.98
+SIM00848,2026-02-14,threshold_above,Shymkent,Accessories,City,5759,2.77
+SIM01502,2026-05-04,route_city,Shymkent,Small appliances,City,20073,14.03
+SIM01541,2026-04-06,route_city,Shymkent,Small appliances,City,26795,8.1
+SIM01301,2026-03-27,route_city,Astana,Sports goods,City,15942,8.73
+SIM00768,2026-05-09,threshold_above,Almaty,Home goods,City,5889,2.01
+SIM00581,2026-02-18,threshold_below,Astana,Sports goods,City,4724,4.87
+SIM02291,2026-05-16,route_national,Almaty,Home goods,Kazakhstan,16292,8.89
+SIM01444,2026-05-21,route_city,Astana,Sports goods,City,10482,9.31
+SIM01463,2026-06-04,route_city,Shymkent,Home goods,City,12803,10.44
+SIM02180,2026-01-16,route_national,Astana,Home goods,Kazakhstan,27227,9.14
+SIM01355,2026-04-24,route_city,Astana,Home goods,City,28520,7.97
+SIM01913,2026-04-24,route_national,Almaty,Home goods,Kazakhstan,29790,5.28
+SIM01560,2026-04-23,route_city,Almaty,Home goods,City,28497,11.09
+SIM01046,2026-04-09,threshold_above,Shymkent,Accessories,City,6315,4.1
+SIM00357,2026-05-29,threshold_below,Astana,Home goods,City,4668,3.22
+SIM01215,2026-02-19,route_city,Almaty,Home goods,City,26066,8.84
+SIM01640,2026-02-17,route_city,Almaty,Small appliances,City,26689,13.64
+SIM02157,2026-06-20,route_national,Shymkent,Home goods,Kazakhstan,27539,14.49
+SIM00561,2026-06-01,threshold_below,Shymkent,Accessories,City,3136,2.86
+SIM00376,2026-03-21,threshold_below,Astana,Accessories,City,3712,2.84
+SIM01401,2026-05-20,route_city,Almaty,Home goods,City,18907,10.97
+SIM00720,2026-04-25,threshold_above,Shymkent,Home goods,City,5334,1.45
+SIM00822,2026-06-11,threshold_above,Shymkent,Sports goods,City,6366,3.92
+SIM02007,2026-06-15,route_national,Astana,Small appliances,Kazakhstan,20322,10.41
+SIM01620,2026-06-29,route_city,Almaty,Home goods,City,24930,9.86
+SIM01965,2026-05-15,route_national,Almaty,Small appliances,Kazakhstan,29859,9.62
+SIM01557,2026-03-16,route_city,Astana,Small appliances,City,22719,7.69
+SIM01216,2026-06-05,route_city,Astana,Home goods,City,16176,7.91
+SIM00414,2026-06-28,threshold_below,Astana,Home goods,City,3619,4.82
+SIM01391,2026-01-26,route_city,Almaty,Small appliances,City,13443,14.45
+SIM01495,2026-05-12,route_city,Almaty,Small appliances,City,11376,14.79
+SIM02343,2026-01-06,route_national,Astana,Sports goods,Kazakhstan,20360,12.42
+SIM01493,2026-01-28,route_city,Almaty,Small appliances,City,22271,6.32
+SIM01414,2026-01-30,route_city,Almaty,Sports goods,City,13704,10.62
+SIM01286,2026-03-28,route_city,Astana,Small appliances,City,27433,5.11
+SIM01975,2026-01-23,route_national,Shymkent,Home goods,Kazakhstan,20347,5.76
+SIM00482,2026-05-23,threshold_below,Shymkent,Accessories,City,4913,1.66
+SIM01893,2026-04-01,route_national,Shymkent,Small appliances,Kazakhstan,22068,8.15
+SIM02290,2026-01-17,route_national,Almaty,Sports goods,Kazakhstan,20689,13.28
+SIM01633,2026-05-09,route_city,Shymkent,Home goods,City,12546,9.46
+SIM01428,2026-03-22,route_city,Shymkent,Home goods,City,25391,5.62
+SIM02087,2026-02-02,route_national,Astana,Home goods,Kazakhstan,21982,8.89
+SIM00198,2026-01-08,threshold_below,Astana,Home goods,City,4193,2.11
+SIM01259,2026-01-11,route_city,Almaty,Home goods,City,20219,12.62
+SIM00022,2026-04-02,threshold_below,Astana,Accessories,City,3826,4.77
+SIM02235,2026-06-05,route_national,Astana,Small appliances,Kazakhstan,12364,14.14
+SIM02068,16.04.2026,route_national,Shymkent,Sports goods,Kazakhstan,14363,8.45
+SIM01390,2026-06-22,route_city,Shymkent,Sports goods,City,15627,7.87
+SIM00083,2026-01-10,threshold_below,Astana,Accessories,City,3153,3.03
+SIM01726,2026-02-15,route_city,Shymkent,Small appliances,City,20369,8.27
+SIM01608,2026-01-13,route_city,Astana,Sports goods,City,17443,7.43
+SIM00474,2026-06-03,threshold_below,Astana,Sports goods,City,3417,1.87
+SIM01627,2026-02-11,route_city,Astana,Sports goods,City,21616,11.6
+SIM00220,2026-05-15,threshold_below,Shymkent,Sports goods,City,3726,4.16
+SIM01080,2026-05-08,threshold_above,Shymkent,Sports goods,City,6229,4.28
+SIM01454,2026-02-18,route_city,Almaty,Small appliances,City,28329,14.39
+SIM01275,2026-06-27,route_city,Almaty,Home goods,City,25441,14.97
+SIM00596,2026-03-19,threshold_below,Astana,Sports goods,City,3277,1.3
+SIM00494,2026-03-29,threshold_below,Astana,Home goods,City,4088,3.99
+SIM01064,2026-03-07,threshold_above,Astana,Home goods,City,5981,4.22
+SIM00837,2026-01-20,threshold_above,Astana,Accessories,City,5801,0.55
+SIM00716,2026-05-17,threshold_above,Astana,Home goods,City,5555,2.85
+SIM01484,2026-05-06,route_city,Almaty,Small appliances,City,25143,10.91
+SIM01915,2026-05-09,route_national,Almaty,Small appliances,Kazakhstan,23444,14.29
+SIM00342,2026-02-27,threshold_below,Almaty,Home goods,City,3 096 KZT,3.18
+SIM01717,2026-03-21,route_city,Shymkent,Sports goods,City,10317,14.16
+SIM01555,2026-03-20,route_city,Shymkent,Sports goods,City,29726,12.01
+SIM00884,2026-04-10,threshold_above,Shymkent,Sports goods,City,5819,2.84
+SIM00107,2026-04-24,threshold_below,Shymkent,Home goods,City,3082,1.9
+SIM00816,2026-06-20,threshold_above,Shymkent,Sports goods,City,5745,"4,87 kg"
+SIM01917,2026-06-03,route_national,Astana,Sports goods,Kazakhstan,17409,13.82
+SIM00929,2026-02-20,threshold_above,Shymkent,Sports goods,City,6379,0.93
+SIM01380,21.04.2026,route_city,Almaty,Small appliances,City,26700,12.48
+SIM01516,2026-06-17,route_city,Shymkent,Home goods,City,22568,9.75
+SIM00663,2026-06-14,threshold_above, almaty ,Home goods,City,5243,4.63
+SIM00915,2026-04-08,threshold_above,Almaty,Sports goods,City,6775,2.64
+SIM01730,2026-02-23,route_city,Astana,Home goods,City,23488,11.32
+SIM01338,2026-01-24,route_city,Almaty,Home goods,City,16056,11.48
+SIM02351,2026-05-15,route_national,Astana,Small appliances,Kazakhstan,26620,8.27
+SIM00274,2026-06-12,threshold_below,Almaty,Home goods,City,3482,3.29
+SIM01430,2026-02-03,route_city,Shymkent,Home goods,City,26365,11.22
+SIM00287,2026-01-24,threshold_below, almaty ,Sports goods,City,3729,0.49
+SIM01672,2026-06-11,route_city,Shymkent,Small appliances,City,13868,14.14
+SIM02004,2026-06-25,route_national,Shymkent,Home goods,Kazakhstan,27027,13.29
+SIM01237,2026-03-22,route_city,Astana,Sports goods,City,22119,7.49
+SIM00205,2026-02-07,threshold_below,Almaty,Home goods,City,4336,1.08
+SIM00523,2026-05-12,threshold_below,Astana,Home goods,City,4383,2.32
+SIM01282,2026-02-25,route_city,Almaty,Sports goods,City,15544,7.69
+SIM00135,2026-05-16,threshold_below,Almaty,Accessories,City,4330,4.84
+SIM00475,2026-01-30,threshold_below, almaty ,Accessories,City,3010,3.22
+SIM00926,2026-01-26,threshold_above,Shymkent,Home goods,City,5136,3.67
+SIM01009,2026-05-11,threshold_above,Astana,Accessories,City,5954,2.28
+SIM02070,2026-02-10,route_national,Shymkent,Home goods,Kazakhstan,10606,10.34
+SIM00152,2026-01-23,threshold_below,Shymkent,Sports goods,City,3833,0.67
+SIM01850,2026-06-11,route_national,Almaty,Home goods,Kazakhstan,16312,8.26
+SIM01999,2026-02-25,route_national,Almaty,Sports goods,Kazakhstan,12699,11.17
+SIM01548,2026-04-22,route_city,Astana,Small appliances,City,23038,14.74
+SIM00695,2026-04-16,threshold_above,Shymkent,Home goods,City,6658,3.34
+SIM00626,2026-06-13,threshold_above,Astana,Home goods,City,6183,3.98
+SIM00018,2026-04-06,threshold_below,Astana,Sports goods,City,4016,3.91
+SIM00164,2026-05-17,threshold_below,Shymkent,Accessories,City,4825,3.82
+SIM01323,2026-03-15,route_city,Shymkent,Small appliances,City,17501,14.77
+SIM00241,2026-05-24,threshold_below,Almaty,Accessories,City,4674,3.8
+SIM00060,2026-03-05,threshold_below,Shymkent,Home goods,City,3317,0.21
+SIM01214,2026-05-30,route_city,Shymkent,Sports goods,City,18865,6.93
+SIM00749,2026-02-17,threshold_above,Astana,Accessories,City,5666,0.31
+SIM01676,2026-03-16,route_city,Shymkent,Sports goods,City,10553,11.82
+SIM02104,2026-02-05,route_national,Astana,Home goods,Kazakhstan,28650,13.97
+SIM01662,2026-05-16,route_city,Almaty,Sports goods,City,20765,14.45
+SIM00254,2026-02-10,threshold_below,Shymkent,Home goods,City,4849,4.36
+SIM01396,2026-05-12,route_city,Shymkent,Small appliances,City,15 852 KZT,12.01
+SIM00906,2026-05-09,threshold_above,Almaty,Home goods,City,6265,2.88
+SIM00538,2026-02-27,threshold_below,Shymkent,Sports goods,City,3534,1.9
+SIM00247,2026-06-12,threshold_below,Almaty,Home goods,City,3001,2.9
+SIM01112,2026-03-17,threshold_above,Almaty,Accessories,City,5805,"4,82 kg"
+SIM00794,2026-03-24,threshold_above,Almaty,Sports goods,City,6814,4.33
+SIM01601,2026-01-08,route_city,Almaty,Sports goods,City,20223,8.39
+SIM01212,2026-02-06,route_city,Astana,Home goods,City,26222,7.87
+SIM00712,2026-06-05,threshold_above,Almaty,Home goods,City,6252,0.37
+SIM00269,2026-01-31,threshold_below,Astana,Accessories,City,4786,2.1
+SIM00416,2026-03-11,threshold_below,Shymkent,Home goods,City,4151,4.59
+SIM02384,2026-05-14,route_national,Almaty,Home goods,Kazakhstan,20766,7.12
+SIM01417,2026-01-24,route_city,Shymkent,Home goods,City,24358,11.25
+SIM01681,27.06.2026,route_city,Astana,Home goods,City,25932,11.22
+SIM00898,2026-01-07,threshold_above, almaty ,Accessories,City,6014,2.44
+SIM01704,2026-05-24,route_city,Shymkent,Home goods,City,18987,"12,38 kg"
+SIM01196,2026-01-18,threshold_above,Astana,Accessories,City,6273,1.95
+SIM00253,2026-01-06,threshold_below,Almaty,Sports goods,City,4950,2.52
+SIM01453,2026-06-05,route_city,Shymkent,Sports goods,City,14225,8.38
+SIM01269,2026-06-10,route_city,Astana,Small appliances,City,17637,10.98
+SIM00084,2026-06-30,threshold_below,Shymkent,Home goods,City,4547,4.38
+SIM01520,2026-05-29,route_city,Shymkent,Home goods, город ,14 951 KZT,5.29
+SIM01983,2026-03-27,route_national,Shymkent,Home goods,Kazakhstan,12390,12.71
+SIM00659,2026-01-20,threshold_above,Almaty,Sports goods, город ,5131,3.21
+SIM00485,2026-05-28,threshold_below,Astana,Sports goods,City,4931,1.34
+SIM00454,2026-03-17,threshold_below,Almaty,Accessories, город ,4414,0.58
+SIM00579,2026-06-25,threshold_below,Almaty,Home goods,City,3020,0.32
+SIM02041,2026-06-25,route_national,Almaty,Home goods,Kazakhstan,17655,6.76
+SIM01866,2026-01-28,route_national,Almaty,Home goods,Kazakhstan,26065,14.4
+SIM01973,2026-01-13,route_national,Shymkent,Sports goods,Kazakhstan,28733,11.39
+SIM01762,2026-02-25,route_city,Shymkent,Sports goods,City,29492,13.07
+SIM00358,2026-06-29,threshold_below,Almaty,Sports goods,City,4705,3.2
+SIM01271,2026-01-17,route_city,Almaty,Sports goods,City,29713,14.81
+SIM01024,2026-02-05,threshold_above,Almaty,Sports goods,City,6 780 KZT,1.36
+SIM01113,2026-03-05,threshold_above,Astana,Sports goods,City,5165,2.35
+SIM01773,2026-02-27,route_city,Astana,Sports goods,City,17888,14.65
+SIM01623,2026-05-14,route_city,Shymkent,Sports goods,City,26609,5.25
+BAD002,2026-06-25,threshold_below,Shymkent,Accessories,City,,4.37
+SIM02359,2026-05-12,route_national,Almaty,Home goods,Kazakhstan,22541,10.75
+SIM02391,2026-05-16,route_national,Shymkent,Home goods,Kazakhstan,26636,8.38
+SIM02228,2026-05-10,route_national,Shymkent,Sports goods,Kazakhstan,20300,14.54
+SIM01114,2026-03-20,threshold_above,Shymkent,Sports goods,City,5869,4.43
+SIM01134,2026-03-26,threshold_above,Shymkent,Accessories,City,6682,1.56
+SIM02267,2026-04-08,route_national,Astana,Home goods,Kazakhstan,26155,11.96
+SIM01394,2026-03-15,route_city,Astana,Sports goods,City,19821,9.23
+SIM01545,2026-01-31,route_city,Shymkent,Home goods,City,16741,9.52
+SIM00559,2026-05-19,threshold_below,Shymkent,Sports goods,City,4 820 KZT,0.25
+SIM02167,2026-01-08,route_national, shymkent ,Sports goods,Kazakhstan,22459,11.62
+SIM01225,2026-01-29,route_city,Astana,Home goods,City,21717,14.66
+SIM00352,2026-06-14,threshold_below,Shymkent,Accessories,City,3955,1.89
+SIM00028,2026-06-19,threshold_below,Astana,Home goods,City,4179,0.87
+SIM00032,2026-05-10,threshold_below,Astana,Sports goods,City,4 806 KZT,2.92
+SIM02100,2026-06-28,route_national,Astana,Home goods,Kazakhstan,10001,11.08
+SIM01427,2026-05-30,route_city,Astana,Small appliances,City,16 445 KZT,6.33
+SIM01356,2026-06-28,route_city,Almaty,Small appliances, город ,17081,12.11
+SIM00709,2026-04-20,threshold_above,Almaty,Home goods,City,5611,1.75
+SIM02295,2026-01-10,route_national,Astana,Home goods,Kazakhstan,18 813 KZT,7.51
+SIM00896,2026-04-19,threshold_above,Astana,Accessories,City,5152,3.03
+SIM01306,2026-03-30,route_city,Astana,Home goods,City,29926,10.42
+SIM01276,2026-05-08,route_city,Astana,Small appliances,City,16965,10.93
+SIM01126,2026-04-11,threshold_above,Almaty,Sports goods,City,6619,4.66
+SIM00091,2026-01-25,threshold_below,Almaty,Accessories,City,4175,1.25
+SIM02092,2026-01-07,route_national,Almaty,Sports goods,Kazakhstan,27538,9.52
+SIM00447,2026-02-10,threshold_below,Shymkent,Sports goods,City,3316,1.67
+SIM02200,2026-03-01,route_national,Astana,Home goods,Kazakhstan,17485,13.76
+SIM00443,2026-01-21,threshold_below,Astana,Sports goods,City,4175,0.82
+SIM00703,2026-01-03,threshold_above,Astana,Accessories,City,6140,2.01
+SIM00809,2026-03-28,threshold_above,Almaty,Home goods,City,5809,2.34
+SIM01013,2026-03-12,threshold_above,Shymkent,Home goods,City,5636,1.07
+SIM00694,2026-01-20,threshold_above,Almaty,Home goods,City,6294,1.74
+SIM00466,2026-01-17,threshold_below,Shymkent,Sports goods,City,4 784 KZT,1.8
+SIM00410,2026-02-01,threshold_below,Almaty,Accessories,City,4082,2.3
+SIM01884,2026-03-21,route_national,Almaty,Small appliances,Kazakhstan,16367,11.67
+SIM00314,2026-02-21,threshold_below,Astana,Sports goods,City,3897,4.88
+SIM01043,2026-02-17,threshold_above,Shymkent,Accessories,City,5715,1.08
+SIM02250,2026-02-03,route_national,Astana,Sports goods,Kazakhstan,12665,10.62
+SIM01739,2026-02-09,route_city,Astana,Small appliances,City,27871,15.0
+SIM00373,2026-02-28,threshold_below,Almaty,Accessories,City,3 032 KZT,4.54
+SIM00493,2026-03-13,threshold_below,Astana,Accessories,City,4176,3.57
+SIM00462,2026-01-14,threshold_below,Astana,Sports goods,City,3751,4.05
+SIM02378,2026-02-07,route_national,Astana,Small appliances,Kazakhstan,17349,10.01
+SIM00515,2026-06-29,threshold_below,Almaty,Accessories,City,3798,1.02
+SIM01506,2026-03-23,route_city,Astana,Home goods,City,16815,12.1
+SIM00324,2026-03-17,threshold_below,Almaty,Sports goods,City,4816,0.44
+SIM02325,2026-02-18,route_national,Astana,Small appliances,Kazakhstan,18603,10.36
+SIM00598,2026-02-16,threshold_below,Almaty,Sports goods,City,3038,1.57
+SIM01383,2026-03-26,route_city,Astana,Small appliances,City,27680,8.6
+SIM00168,2026-04-14,threshold_below,Astana,Home goods,City,3830,1.36
+SIM01341,2026-06-09,route_city,Shymkent,Sports goods,City,21269,12.01
+SIM02245,2026-01-21,route_national,Shymkent,Sports goods,Kazakhstan,16520,7.0
+SIM02163,2026-04-16,route_national,Astana,Home goods,Kazakhstan,27991,14.93
+SIM01408,2026-04-08,route_city,Shymkent,Home goods,City,16236,"14,5 kg"
+SIM00549,2026-04-13,threshold_below,Almaty,Sports goods,City,4692,0.53
+SIM01766,2026-01-02,route_city,Shymkent,Small appliances, город ,22875,5.92
+SIM01273,2026-02-12,route_city,Shymkent,Home goods,City,13046,12.03
+SIM01161,2026-04-17,threshold_above,Almaty,Home goods,City,5588,2.37
+SIM01655,2026-06-24,route_city,Astana,Small appliances,City,26059,6.12
+SIM02202,2026-02-14,route_national,Almaty,Home goods,Kazakhstan,19 505 KZT,11.86
+SIM01439,2026-03-27,route_city,Astana,Home goods,City,17344,9.33
+SIM00309,2026-02-02,threshold_below,Astana,Home goods,City,3050,1.02
+SIM01800,2026-06-01,route_city,Shymkent,Sports goods,City,12319,13.81
+SIM02174,2026-04-08,route_national,Shymkent,Small appliances,Kazakhstan,24984,5.55
+SIM00075,2026-05-10,threshold_below,Shymkent,Home goods,City,3217,3.23
+SIM02394,2026-01-23,route_national,Astana,Small appliances,Kazakhstan,21060,10.45
+SIM02072,2026-04-25,route_national,Astana,Small appliances,Kazakhstan,20702,14.88
+SIM01598,2026-04-08,route_city,Almaty,Sports goods,City,11631,7.48
+SIM01553,2026-02-21,route_city,Almaty,Home goods,City,16546,11.47
+SIM01183,2026-01-31,threshold_above,Shymkent,Sports goods,City,5092,2.76
+SIM01073,2026-06-21,threshold_above,Astana,Sports goods,City,5515,3.21
+SIM00473,2026-05-14,threshold_below,Shymkent,Sports goods,City,3296,2.45
+SIM00557,2026-01-04,threshold_below,Shymkent,Sports goods,City,4652,"3,55 kg"
+SIM01316,2026-04-30,route_city,Shymkent,Small appliances,City,11730,12.82
+SIM02023,2026-01-28,route_national,Astana,Home goods,Kazakhstan,27560,7.64
+SIM00936,2026-04-12,threshold_above,Astana,Accessories,City,6368,0.48
+SIM00684,2026-01-03,threshold_above,Astana,Sports goods,City,5440,0.67
+SIM00718,2026-01-05,threshold_above,Astana,Accessories,City,5108,3.49
+SIM00360,2026-04-09,threshold_below,Almaty,Sports goods,City,4105,3.11
+SIM00825,2026-03-18,threshold_above,Shymkent,Accessories,City,5535,0.39
+SIM00147,2026-05-19,threshold_below,Shymkent,Home goods,City,3967,3.0
+SIM00956,2026-04-24,threshold_above,Astana,Sports goods,City,6143,1.72
+SIM02276,2026-03-24,route_national,Shymkent,Home goods,Kazakhstan,20305,14.28
+SIM01531,2026-06-29,route_city,Shymkent,Home goods,City,26782,11.89
+SIM01304,2026-03-04,route_city,Astana,Home goods,City,23888,10.13
+SIM00539,2026-01-04,threshold_below,Almaty,Home goods,City,3279,3.33
+SIM02053,2026-02-06,route_national,Astana,Sports goods, казахстан ,29669,14.93
+SIM00526,2026-01-15,threshold_below,Astana,Sports goods,City,4267,1.15
+SIM01069,2026-05-18,threshold_above,Astana,Sports goods, город ,6233,2.89
+SIM00937,2026-03-10,threshold_above,Astana,Home goods,City,5682,3.03
+SIM00316,2026-01-05,threshold_below,Shymkent,Sports goods,City,3109,1.68
+SIM00386,2026-01-17,threshold_below,Almaty,Accessories,City,3438,2.46
+SIM00110,2026-06-13,threshold_below,Astana,Sports goods,City,4967,2.17
+SIM00941,2026-05-19,threshold_above,Astana,Sports goods,City,6832,3.56
+SIM00563,23.02.2026,threshold_below,Astana,Accessories,City,3818,3.74
+SIM00399,2026-04-19,threshold_below,Shymkent,Home goods,City,4113,2.69
+SIM01027,2026-03-30,threshold_above,Astana,Sports goods,City,5297,1.16
+SIM02082,2026-06-16,route_national,Almaty,Sports goods,Kazakhstan,13908,14.71
+SIM00715,2026-01-07,threshold_above,Almaty,Accessories,City,6471,3.39
+SIM01738,2026-04-12,route_city,Astana,Small appliances,City,28976,12.02
+SIM02150,2026-02-11,route_national,Shymkent,Small appliances,Kazakhstan,10640,14.66
+SIM00801,2026-04-19,threshold_above,Almaty,Sports goods,City,5319,0.66
+SIM01755,2026-04-30,route_city,Astana,Small appliances,City,12522,14.62
+SIM01861,2026-06-14,route_national,Almaty,Small appliances,Kazakhstan,11 870 KZT,8.71
+SIM01127,2026-01-13,threshold_above,Astana,Home goods,City,5239,2.45
+SIM00142,2026-01-09,threshold_below,Shymkent,Home goods,City,4883,2.53
+SIM01871,2026-01-02,route_national,Almaty,Small appliances,Kazakhstan,22319,12.65
+SIM02280,2026-03-16,route_national,Shymkent,Sports goods,Kazakhstan,29986,8.89
+SIM00248,2026-04-07,threshold_below,Astana,Home goods,City,3779,1.34
+SIM00818,2026-02-17,threshold_above,Shymkent,Accessories,City,5334,1.51
+SIM00900,2026-01-04,threshold_above,Shymkent,Accessories,City,5 261 KZT,2.59
+SIM01363,2026-03-25,route_city,Almaty,Sports goods,City,17609,5.59
+SIM00289,2026-01-25,threshold_below,Almaty,Home goods,City,4872,4.69
+SIM00163,2026-03-04,threshold_below,Almaty,Sports goods,City,4377,4.84
+SIM00113,2026-05-01,threshold_below,Astana,Sports goods,City,3547,"4,51 kg"
+SIM02348,2026-02-01,route_national,Almaty,Sports goods,Kazakhstan,25474,11.92
+SIM00874,2026-01-05,threshold_above,Astana,Sports goods,City,6489,4.56
+SIM00594,2026-02-05,threshold_below,Almaty,Home goods,City,3596,"0,84 kg"
+SIM02098,2026-05-06,route_national,Astana,Sports goods,Kazakhstan,20480,11.65
+SIM00573,2026-04-21,threshold_below,Shymkent,Accessories,City,4926,2.75
+SIM02234,2026-04-20,route_national,Shymkent,Home goods,Kazakhstan,18712,7.94
+SIM00642,2026-02-14,threshold_above,Astana,Home goods,City,5314,4.44
+SIM00336,2026-05-15,threshold_below,Almaty,Sports goods,City,4550,1.19
+SIM00038,2026-06-04,threshold_below,Shymkent,Home goods,City,4778,2.14
+SIM02141,2026-03-14,route_national,Shymkent,Home goods,Kazakhstan,24566,11.45
+SIM00616,2026-04-26,threshold_above, shymkent ,Home goods,City,6046,2.51
+SIM01528,2026-02-14,route_city,Astana,Small appliances,City,13959,11.71
+SIM00035,2026-05-11,threshold_below,Astana,Home goods,City,3415,0.7
+SIM00835,2026-06-04,threshold_above,Shymkent,Accessories,City,6202,0.44
+SIM02005,2026-02-02,route_national,Shymkent,Sports goods,Kazakhstan,27527,14.27
+SIM00903,2026-03-03,threshold_above,Astana,Sports goods,City,6545,1.85
+SIM00650,2026-06-07,threshold_above,Astana,Accessories,City,6075,0.47
+SIM02236,2026-05-23,route_national,Shymkent,Small appliances,Kazakhstan,18811,5.27
+SIM01260,2026-04-16,route_city,Astana,Home goods,City,17893,"14,15 kg"
+SIM00927,2026-01-14,threshold_above,Astana,Accessories,City,5673,"2,72 kg"
+SIM00942,2026-05-11,threshold_above,Almaty,Home goods,City,6157,2.71
+SIM01986,2026-05-28,route_national,Astana,Sports goods,Kazakhstan,27374,11.24
+SIM00682,2026-05-18,threshold_above,Astana,Home goods,City,6856,2.68
+SIM01327,2026-06-16,route_city,Shymkent,Sports goods,City,13794,6.35
+SIM02356,2026-04-18,route_national,Shymkent,Home goods,Kazakhstan,11467,5.41
+SIM00982,2026-05-23,threshold_above,Astana,Home goods,City,6655,3.64
+SIM02261,2026-06-09,route_national, almaty ,Small appliances,Kazakhstan,22071,6.18
+SIM00778,05.04.2026,threshold_above,Astana,Sports goods,City,5593,1.07
+SIM02271,2026-06-19,route_national,Astana,Home goods,Kazakhstan,14929,5.79
+SIM00830,2026-02-26,threshold_above,Almaty,Home goods,City,5256,2.48
+SIM02109,2026-06-25,route_national,Shymkent,Sports goods,Kazakhstan,10 304 KZT,11.28
+SIM02152,2026-05-23,route_national,Almaty,Small appliances,Kazakhstan,14784,5.23
+SIM02392,2026-05-14,route_national,Almaty,Small appliances,Kazakhstan,14980,13.85
+SIM00977,2026-01-24,threshold_above,Shymkent,Accessories,City,5758,3.06
+SIM00777,2026-03-15,threshold_above,Shymkent,Sports goods,City,5678,0.57
+SIM00208,2026-01-21,threshold_below,Almaty,Accessories, город ,4980,2.34
+SIM01404,2026-06-28,route_city,Shymkent,Home goods,City,18851,11.88
+SIM02149,2026-03-01,route_national,Shymkent,Home goods,Kazakhstan,18736,14.6
+SIM00506,2026-04-01,threshold_below,Almaty,Home goods,City,3906,1.17
+SIM00311,2026-06-14,threshold_below,Shymkent,Accessories,City,3 549 KZT,1.19
+SIM00445,2026-02-03,threshold_below,Almaty,Accessories,City,4070,2.58
+SIM00919,2026-03-12,threshold_above,Astana,Accessories,City,6560,0.49
+SIM01207,2026-06-29,route_city,Astana,Small appliances,City,11972,13.87
+SIM00882,2026-04-20,threshold_above,Shymkent,Home goods,City,5296,2.57
+SIM02320,2026-05-29,route_national,Almaty,Small appliances,Kazakhstan,12982,14.14
+SIM00575,2026-01-01,threshold_below,Astana,Home goods,City,4366,3.36
+SIM00339,2026-02-05,threshold_below,Shymkent,Home goods,City,3148,2.82
+SIM01603,2026-06-27,route_city, astana ,Small appliances,City,10731,12.38
+SIM00341,2026-05-15,threshold_below,Astana,Home goods,City,4497,2.62
+SIM02197,11.04.2026,route_national,Shymkent,Home goods,Kazakhstan,22704,7.18
+SIM01571,2026-02-26,route_city,Astana,Small appliances,City,18010,6.92
+SIM02220,2026-03-21,route_national,Astana,Small appliances,Kazakhstan,10148,8.02
+SIM00158,2026-02-27,threshold_below,Almaty,Accessories,City,4517,4.9
+SIM00224,2026-05-09,threshold_below,Shymkent,Sports goods,City,4838,"2,9 kg"
+SIM02091,2026-04-06,route_national,Almaty,Sports goods,Kazakhstan,14358,12.51
+SIM01146,2026-01-31,threshold_above,Shymkent,Home goods,City,5237,0.5
+SIM00224,2026-05-09,threshold_below,Shymkent,Sports goods,City,4838,"2,9 kg"
+SIM00276,2026-01-29,threshold_below,Shymkent,Sports goods,City,3319,2.15
+SIM01804,2026-03-11,route_national,Astana,Home goods,Kazakhstan,18328,6.55
+SIM00975,2026-06-11,threshold_above,Astana,Accessories,City,5481,3.79
+SIM00676,2026-04-09,threshold_above,Almaty,Accessories,City,5145,2.14
+SIM01093,2026-02-16,threshold_above,Almaty,Home goods,City,6207,1.6
+SIM00860,2026-02-25,threshold_above,Astana,Accessories,City,6280,1.17
+SIM00246,2026-02-03,threshold_below,Shymkent,Accessories,City,3459,0.23
+SIM01121,2026-02-15,threshold_above,Astana,Accessories,City,6209,1.1
+SIM00610,2026-03-31,threshold_above,Astana,Accessories,City,5611,3.16
+SIM01385,2026-03-02,route_city,Almaty,Home goods,City,26636,9.39
+SIM02120,2026-01-24,route_national, shymkent ,Home goods,Kazakhstan,20426,14.8
+SIM02302,2026-01-23,route_national,Shymkent,Sports goods,Kazakhstan,14293,8.46
+SIM01033,2026-05-14,threshold_above,Shymkent,Home goods,City,6793,4.55
+SIM02096,2026-03-27,route_national,Almaty,Sports goods,Kazakhstan,29732,10.04
+SIM02173,2026-01-28,route_national,Almaty,Sports goods,Kazakhstan,15906,13.93
+SIM01416,2026-04-27,route_city,Astana,Sports goods,City,11184,9.72
+SIM00407,2026-01-12,threshold_below,Shymkent,Sports goods,City,3943,4.35
+SIM00118,2026-04-11,threshold_below,Almaty,Accessories,City,4191,2.63
+SIM00798,2026-02-13,threshold_above,Astana,Home goods,City,6540,3.87
+SIM02175,2026-04-05,route_national,Astana,Home goods,Kazakhstan,26182,7.92
+SIM00215,2026-02-14,threshold_below,Almaty,Home goods,City,4891,0.77
+SIM01096,2026-03-22,threshold_above,Almaty,Sports goods,City,5969,2.54
+SIM01015,2026-01-23,threshold_above,Astana,Home goods,City,6853,3.53
+SIM02232,2026-04-14,route_national,Astana,Small appliances,Kazakhstan,25179,9.4
+SIM00877,2026-05-12,threshold_above,Astana,Sports goods,City,5708,0.8
+SIM01014,2026-06-16,threshold_above,Almaty,Home goods,City,6811,2.68
+SIM01827,2026-06-18,route_national,Almaty,Sports goods,Kazakhstan,17973,13.93
+SIM00570,2026-04-05,threshold_below,Astana,Home goods,City,3823,2.06
+SIM00318,2026-05-24,threshold_below,Almaty,Home goods,City,4129,1.76
+SIM01825,2026-05-19,route_national,Almaty,Sports goods,Kazakhstan,16451,14.93
+SIM02254,2026-03-22,route_national,Astana,Home goods,Kazakhstan,21231,13.22
+SIM00529,2026-04-13,threshold_below,Almaty,Home goods,City,3191,2.17
+SIM02105,2026-06-25,route_national,Almaty,Sports goods,Kazakhstan,29345,12.8
+SIM00228,2026-04-19,threshold_below,Shymkent,Home goods,City,3781,4.66
+SIM00995,2026-02-17,threshold_above,Astana,Accessories,City,5970,1.05
+SIM00449,2026-06-26,threshold_below,Almaty,Accessories,City,4059,4.85
+SIM02067,2026-04-12,route_national,Almaty,Small appliances,Kazakhstan,27811,12.39
+SIM01322,2026-02-15,route_city,Shymkent,Home goods,City,24908,6.83
+SIM01393,2026-05-22,route_city,Almaty,Sports goods,City,23358,7.54
+SIM00043,2026-06-13,threshold_below,Almaty,Accessories,City,4006,4.57
+SIM01157,2026-03-31,threshold_above,Astana,Accessories,City,6498,4.49
+SIM00102,2026-05-02,threshold_below,Almaty,Sports goods,City,3929,1.19
+SIM00258,2026-02-20,threshold_below,Shymkent,Home goods,City,3673,3.38
+SIM01019,2026-04-03,threshold_above,Almaty,Sports goods,City,5046,0.33
+SIM00157,2026-01-16,threshold_below,Shymkent,Sports goods,City,4088,1.36
+SIM00173,2026-02-07,threshold_below,Astana,Accessories,City,4395,3.36
+SIM01324,2026-02-21,route_city,Almaty,Home goods,City,24186,11.26
+SIM01307,2026-03-02,route_city,Almaty,Home goods,City,24949,10.08
+SIM00574,2026-01-12,threshold_below,Astana,Sports goods,City,3020,4.64
+SIM00893,2026-04-06,threshold_above,Almaty,Accessories,City,6900,3.51
+SIM01328,2026-03-23,route_city,Astana,Small appliances,City,15385,12.45
+SIM01944,2026-03-25,route_national,Shymkent,Small appliances,Kazakhstan,25525,8.46
+SIM01927,2026-02-26,route_national,Almaty,Home goods,Kazakhstan,24501,8.96
+SIM01819,2026-03-10,route_national,Shymkent,Home goods,Kazakhstan,13388,12.21
+SIM01858,2026-01-13,route_national,Shymkent,Home goods,Kazakhstan,19561,14.53
+SIM00218,2026-06-04,threshold_below,Almaty,Accessories,City,3 364 KZT,4.31
+SIM00622,2026-02-25,threshold_above,Astana,Accessories,City,6659,4.22
+SIM01529,2026-02-03,route_city,Astana,Sports goods,City,13906,14.34
+SIM01974,2026-04-05,route_national,Shymkent,Home goods,Kazakhstan,28327,10.97
+SIM00027,2026-06-14,threshold_below,Almaty,Home goods,City,3645,1.85
+SIM01179,2026-02-11,threshold_above,Shymkent,Sports goods,City,6 191 KZT,1.67
+SIM01836,2026-01-24,route_national,Almaty,Sports goods,Kazakhstan,12746,10.94
+SIM00733,2026-06-30,threshold_above,Astana,Home goods,City,6668,1.82
+SIM01423,07.05.2026,route_city,Astana,Sports goods,City,26100,8.05
+SIM00055,2026-03-29,threshold_below,Shymkent,Accessories,City,3393,2.49
+SIM02282,2026-03-05,route_national,Astana,Sports goods,Kazakhstan,14987,10.2
+SIM00233,2026-03-05,threshold_below,Astana,Accessories,City,4255,3.68
+SIM00201,2026-06-13,threshold_below,Astana,Accessories,City,4507,4.74
+SIM01599,2026-05-12,route_city,Astana,Small appliances,City,25699,14.12
+SIM00296,2026-04-01,threshold_below,Almaty,Accessories,City,3382,3.01
+SIM00890,2026-05-11,threshold_above,Shymkent,Home goods,City,6668,"2,51 kg"
+SIM01349,2026-03-07,route_city,Almaty,Home goods,City,11704,11.0
+SIM01932,2026-03-22,route_national, shymkent ,Home goods,Kazakhstan,28379,9.36
+SIM01167,2026-03-04,threshold_above,Almaty,Home goods,City,5667,1.32
+SIM02396,2026-04-13,route_national,Shymkent,Small appliances,Kazakhstan,19400,10.2
+SIM01939,21.05.2026,route_national,Almaty,Sports goods,Kazakhstan,10773,5.58
+SIM02014,2026-06-11,route_national,Almaty,Small appliances,Kazakhstan,28356,13.57
+SIM02136,2026-03-28,route_national,Almaty,Sports goods,Kazakhstan,20180,12.13
+SIM00175,2026-02-14,threshold_below,Astana,Sports goods,City,4330,1.04
+SIM00138,2026-05-19,threshold_below,Astana,Accessories,City,3964,3.19
+SIM00655,2026-01-01,threshold_above,Astana,Sports goods,City,6187,1.17
+SIM00103,2026-06-25,threshold_below,Shymkent,Accessories,City,4639,4.37
+SIM01465,2026-06-01,route_city,Almaty,Small appliances,City,18116,7.99
+SIM01972,2026-03-04,route_national,Shymkent,Home goods,Kazakhstan,27731,10.88
+SIM00436,2026-04-26,threshold_below,Almaty,Accessories,City,4944,3.51
+SIM00675,2026-01-24,threshold_above,Shymkent,Home goods,City,5981,3.51
+SIM00592,2026-03-21,threshold_below,Almaty,Sports goods,City,4050,3.12
+SIM01421,2026-02-05,route_city,Shymkent,Small appliances,City,26776,14.89
+SIM00719,2026-02-17,threshold_above,Almaty,Accessories,City,6616,0.9
+SIM01737,2026-01-03,route_city,Almaty,Small appliances,City,13 819 KZT,12.04
+SIM02065,2026-01-10,route_national,Almaty,Home goods,Kazakhstan,11025,13.52
+SIM01815,2026-01-24,route_national,Astana,Home goods,Kazakhstan,25768,"7,23 kg"
+SIM01617,2026-03-26,route_city,Astana,Small appliances,City,27708,6.59
+SIM00746,2026-04-06,threshold_above,Almaty,Sports goods,City,5090,3.46
+SIM02155,2026-03-23,route_national,Almaty,Home goods,Kazakhstan,11605,9.66
+SIM01707,2026-01-29,route_city,Astana,Small appliances,City,13612,13.87
+SIM00426,2026-04-22,threshold_below,Shymkent,Accessories,City,3954,4.51
+SIM01573,2026-04-28,route_city,Almaty,Home goods,City,22764,13.14
+SIM01644,2026-05-10,route_city,Almaty,Home goods,City,29 432 KZT,14.76
+SIM00378,2026-02-11,threshold_below,Shymkent,Sports goods,City,3946,2.31
+SIM01152,2026-01-14,threshold_above,Shymkent,Accessories,City,6117,2.22
+SIM01911,2026-05-23,route_national,Astana,Small appliances,Kazakhstan,22121,11.13
+SIM02318,2026-06-03,route_national,Almaty,Small appliances,Kazakhstan,22469,13.13
+SIM01277,2026-03-26,route_city,Almaty,Sports goods,City,29976,8.53
+SIM01594,2026-04-10,route_city,Astana,Small appliances,City,23178,6.49
+SIM00017,2026-05-30,threshold_below,Shymkent,Sports goods,City,4949,1.72
+SIM00109,2026-04-11,threshold_below,Shymkent,Accessories,City,3332,1.94
+SIM00072,2026-05-23,threshold_below,Shymkent,Accessories,City,3206,4.75
+SIM01504,2026-05-25,route_city,Astana,Sports goods,City,10580,7.85
+SIM01904,2026-01-17,route_national,Shymkent,Home goods,Kazakhstan,13511,6.76
+SIM01708,2026-01-26,route_city,Almaty,Small appliances,City,16879,12.67
+SIM00643,2026-03-28,threshold_above,Astana,Sports goods,City,6962,1.62
+SIM01233,2026-06-26,route_city,Astana,Small appliances, город ,29323,13.28
+SIM00571,2026-05-31,threshold_below,Astana,Accessories,City,4978,3.52
+SIM01513,2026-04-23,route_city,Shymkent,Small appliances,City,10398,12.67
+SIM00521,2026-06-13,threshold_below,Astana,Home goods,City,4275,0.94
+SIM01713,2026-05-27,route_city,Astana,Small appliances,City,17621,9.19
+SIM02032,2026-01-04,route_national,Astana,Sports goods,Kazakhstan,27211,12.93
+SIM01667,2026-06-16,route_city,Astana,Sports goods,City,11092,"7,27 kg"
+SIM02201,2026-02-05,route_national,Shymkent,Home goods,Kazakhstan,17454,13.84
+SIM00480,2026-05-29,threshold_below,Shymkent,Home goods,City,4959,0.93
+SIM02238,2026-03-19,route_national,Astana,Home goods,Kazakhstan,28682,6.89
+SIM00282,2026-06-09,threshold_below,Shymkent,Home goods,City,4365,0.59
+SIM02253,2026-04-21,route_national,Almaty,Sports goods,Kazakhstan,25381,6.46
+SIM01008,2026-06-16,threshold_above,Shymkent,Accessories,City,6330,2.13
+SIM01228,2026-05-16,route_city,Astana,Small appliances,City,18257,13.43
+SIM02044,2026-04-11,route_national,Astana,Small appliances,Kazakhstan,25385,11.27
+SIM00513,2026-06-17,threshold_below,Astana,Home goods,City,3532,2.46
+SIM01593,2026-02-18,route_city,Shymkent,Home goods,City,10626,"11,91 kg"
+SIM00558,2026-05-08,threshold_below,Almaty,Home goods,City,3204,1.91
+SIM00146,2026-06-17,threshold_below, almaty ,Home goods,City,4075,4.9
+SIM01072,2026-01-05,threshold_above,Astana,Sports goods,City,6418,0.34
+SIM01102,2026-06-16,threshold_above,Almaty,Sports goods,City,6778,3.69
+SIM00993,27.05.2026,threshold_above,Astana,Sports goods,City,5 993 KZT,3.83
+SIM00850,2026-02-04,threshold_above,Astana,Sports goods,City,5421,3.57
+SIM01296,2026-04-24,route_city,Shymkent,Small appliances,City,27422,5.49
+SIM02395,2026-03-29,route_national,Astana,Home goods,Kazakhstan,16657,9.26
+SIM00285,2026-04-01,threshold_below,Shymkent,Sports goods,City,3574,1.9
+SIM00770,2026-06-09,threshold_above,Astana,Sports goods,City,5408,4.84
+SIM02055,2026-04-01,route_national,Astana,Sports goods,Kazakhstan,21359,11.01
+SIM00061,2026-06-16,threshold_below,Astana,Sports goods,City,4737,4.24
+SIM00785,2026-03-06,threshold_above,Shymkent,Home goods,City,6590,1.13
+SIM00605,2026-06-11,threshold_above,Shymkent,Home goods,City,5102,1.21
+SIM01054,2026-04-02,threshold_above,Astana,Accessories,City,6055,4.49
+SIM00972,2026-01-11,threshold_above,Almaty,Accessories,City,5175,3.39
+SIM01473,2026-04-25,route_city,Almaty,Small appliances,City,16010,13.41
+SIM02281,2026-01-23,route_national,Shymkent,Sports goods,Kazakhstan,13717,5.45
+SIM00171,2026-01-16,threshold_below,Shymkent,Home goods,City,3211,0.23
+SIM00853,2026-05-24,threshold_above,Almaty,Accessories,City,5124,"3,04 kg"
+SIM00948,2026-05-10,threshold_above,Almaty,Home goods,City,5057,4.77
+SIM00510,2026-03-14,threshold_below,Astana,Accessories,City,4013,0.6
+SIM00275,2026-03-02,threshold_below,Astana,Home goods,City,4954,2.17
+SIM01361,2026-06-16,route_city,Almaty,Sports goods,City,24271,8.83
+SIM00907,26.01.2026,threshold_above,Astana,Sports goods,City,5711,2.49
+SIM01794,2026-01-11,route_city,Astana,Home goods,City,21718,8.2
+SIM00205,2026-02-07,threshold_below,Almaty,Home goods,City,4336,1.08
+SIM01472,2026-04-03,route_city,Almaty,Sports goods,City,20978,9.39
+SIM01386,2026-03-10,route_city,Almaty,Home goods,City,18718,5.38
+SIM00617,2026-01-08,threshold_above,Shymkent,Sports goods,City,6560,0.45
+SIM01779,2026-05-22,route_city,Shymkent,Small appliances,City,28170,6.8
+SIM01138,2026-06-18,threshold_above,Astana,Home goods,City,5030,0.87
+SIM00753,2026-04-10,threshold_above,Astana,Accessories,City,6911,0.96
+SIM01897,2026-04-05,route_national,Almaty,Sports goods,Kazakhstan,25752,7.73
+SIM01943,2026-03-14,route_national,Almaty,Sports goods,Kazakhstan,27837,6.71
+SIM01969,2026-02-15,route_national,Astana,Home goods,Kazakhstan,29962,6.92
+SIM01238,2026-02-28,route_city,Astana,Small appliances,City,14156,12.79
+SIM00618,2026-01-14,threshold_above,Astana,Home goods, город ,6167,4.49
+SIM00273,2026-06-04,threshold_below,Almaty,Accessories,City,3307,1.16
+SIM00440,2026-02-05,threshold_below,Almaty,Sports goods,City,3802,0.77
+SIM00063,2026-02-04,threshold_below,Shymkent,Home goods,City,3 360 KZT,2.78
+SIM00104,2026-01-19,threshold_below,Shymkent,Accessories,City,3832,1.71
+SIM01345,2026-02-25,route_city,Astana,Home goods,City,12376,10.75
+SIM01347,2026-03-02,route_city,Astana,Home goods,City,11852,8.29
+SIM01953,2026-01-11,route_national,Shymkent,Home goods,Kazakhstan,16214,13.99
+SIM01022,2026-03-24,threshold_above,Almaty,Sports goods,City,6630,3.74
+SIM00312,2026-02-04,threshold_below,Astana,Accessories,City,4801,4.07
+SIM01001,2026-01-27,threshold_above,Almaty,Sports goods,City,6192,"4,74 kg"
+SIM00967,2026-01-09,threshold_above,Astana,Sports goods,City,6119,3.44
+SIM01130,2026-06-05,threshold_above,Almaty,Sports goods,City,6699,1.88
+SIM02230,2026-06-17,route_national,Shymkent,Small appliances,Kazakhstan,24632,6.99
+SIM01658,2026-06-03,route_city,Almaty,Home goods,City,13054,7.66
+SIM02043,2026-05-24,route_national,Astana,Small appliances,Kazakhstan,22140,11.76
+SIM00611,2026-05-07,threshold_above,Almaty,Sports goods,City,6750,0.4
+SIM00765,2026-06-23,threshold_above,Shymkent,Home goods,City,5512,4.43
+SIM02095,2026-05-06,route_national,Astana,Small appliances,Kazakhstan,17183,14.24
+SIM01378,2026-04-26,route_city,Almaty,Small appliances,City,25335,11.45
+SIM01606,2026-04-24,route_city,Astana,Small appliances,City,27642,9.96
+SIM00412,2026-04-01,threshold_below,Almaty,Accessories,City,4016,3.57
+SIM01567,2026-06-12,route_city,Astana,Home goods,City,24671,7.08
+SIM02304,2026-01-23,route_national,Astana,Sports goods,Kazakhstan,10467,14.77
+SIM00910,2026-03-07,threshold_above,Astana,Home goods,City,6278,4.44
+SIM02006,2026-04-20,route_national,Astana,Home goods,Kazakhstan,26075,6.28
+SIM01844,2026-02-08,route_national,Shymkent,Sports goods,Kazakhstan,22694,11.93
+SIM01466,21.01.2026,route_city,Astana,Small appliances,City,19123,14.54
+SIM00120,2026-06-16,threshold_below,Shymkent,Home goods,City,3317,4.73
+SIM00391,24.06.2026,threshold_below,Almaty,Home goods,City,3051,1.25
+SIM00761,2026-03-10,threshold_above,Astana,Sports goods,City,5652,0.84
+SIM01217,2026-03-03,route_city,Astana,Home goods,City,13219,8.5
+SIM01192,2026-03-10,threshold_above,Shymkent,Sports goods, город ,6770,2.67
+SIM00686,2026-03-09,threshold_above,Almaty,Home goods,City,6134,3.29
+SIM01432,2026-04-01,route_city,Astana,Sports goods,City,25972,8.1
+SIM01970,2026-05-30,route_national,Almaty,Home goods,Kazakhstan,17489,6.12
+SIM02317,2026-06-13,route_national,Shymkent,Home goods,Kazakhstan,11071,9.52
+SIM01485,2026-02-20,route_city,Shymkent,Small appliances,City,14434,11.59
+SIM01450,2026-06-28,route_city,Astana,Home goods,City,10673,8.46
+SIM00580,2026-04-05,threshold_below,Astana,Home goods,City,4917,1.34
+SIM02298,2026-05-03,route_national,Almaty,Home goods,Kazakhstan,27013,5.73
+SIM01461,2026-04-02,route_city,Shymkent,Small appliances,City,21791,6.54
+SIM01190,2026-06-22,threshold_above,Almaty,Sports goods,City,5742,1.42
+SIM01949,2026-01-29,route_national,Shymkent,Home goods,Kazakhstan,21814,5.84
+SIM01848,2026-06-29,route_national,Almaty,Sports goods, казахстан ,27455,12.79
+SIM00599,2026-04-28,threshold_below,Shymkent,Home goods,City,4789,0.23
+SIM00271,2026-03-24,threshold_below,Almaty,Accessories,City,4273,4.36
+SIM01429,2026-01-06,route_city,Almaty,Home goods,City,23081,10.73
+SIM00302,2026-03-16,threshold_below,Astana,Home goods,City,4254,4.76
+SIM01718,2026-04-24,route_city,Shymkent,Home goods,City,15141,13.71
+SIM01476,2026-02-28,route_city,Shymkent,Home goods,City,20297,11.15
+SIM00137,2026-06-11,threshold_below,Astana,Sports goods,City,3206,1.88
+SIM01413,2026-03-01,route_city,Shymkent,Home goods,City,17964,7.81
+SIM01204,2026-06-11,route_city,Almaty,Home goods,City,10226,7.06
+SIM01342,2026-03-17,route_city,Shymkent,Sports goods,City,13971,11.54
+SIM00852,2026-05-13,threshold_above,Shymkent,Home goods,City,5697,1.01
+SIM00804,2026-05-22,threshold_above, almaty ,Home goods,City,6426,0.98
+SIM00887,2026-02-13,threshold_above,Shymkent,Sports goods,City,6298,2.67
+SIM01584,2026-02-10,route_city,Astana,Sports goods,City,28152,5.56
+SIM01776,2026-02-23,route_city,Almaty,Small appliances,City,25112,10.62
+SIM01433,2026-05-12,route_city,Shymkent,Small appliances,City,26818,9.79
+SIM00085,2026-05-20,threshold_below,Almaty,Sports goods, город ,3120,2.2
+SIM01885,2026-05-18,route_national, almaty ,Home goods,Kazakhstan,14992,14.51
+SIM00393,2026-04-04,threshold_below,Almaty,Sports goods,City,3509,2.41
+SIM00849,2026-01-06,threshold_above,Shymkent,Accessories,City,6396,0.79
+SIM00300,2026-01-28,threshold_below,Shymkent,Sports goods,City,4145,1.08
+SIM00390,2026-01-11,threshold_below,Astana,Accessories,City,3369,3.05
+SIM02080,2026-01-03,route_national,Astana,Small appliances,Kazakhstan,25424,13.94
+SIM01344,2026-02-11,route_city,Almaty,Sports goods,City,12056,11.58
+SIM02292,2026-01-02,route_national,Shymkent,Home goods,Kazakhstan,11164,7.76
+SIM01519,2026-02-15,route_city,Almaty,Sports goods,City,10944,"7,41 kg"
+SIM00597,2026-05-13,threshold_below,Astana,Home goods,City,4094,3.77
+SIM00612,2026-05-22,threshold_above,Almaty,Sports goods,City,5837,4.33
+BAD000,2026-04-11,threshold_below,Astana,Home goods,City,,1.3
+SIM01688,2026-03-14,route_city,Shymkent,Home goods,City,19068,10.19
+SIM01032,2026-05-04,threshold_above,Shymkent,Home goods,City,6066,4.09
+SIM00093,2026-01-12,threshold_below,Shymkent,Home goods,City,3655,3.42
+SIM01892,2026-06-22,route_national,Shymkent,Small appliances,Kazakhstan,15 711 KZT,8.11
+SIM02003,2026-04-30,route_national,Shymkent,Small appliances,Kazakhstan,18803,12.91
+SIM01874,2026-06-27,route_national,Astana,Small appliances,Kazakhstan,24958,12.21
+BAD003,2026-01-19,threshold_below,Shymkent,Accessories,City,,1.71
+SIM00161,2026-02-08,threshold_below,Almaty,Accessories,City,4330,1.24
+SIM00092,2026-03-03,threshold_below,Almaty,Accessories,City,3518,0.22
+SIM00221,2026-04-15,threshold_below,Shymkent,Sports goods,City,4421,2.34
+SIM00543,2026-02-15,threshold_below,Astana,Home goods,City,4379,1.95
+SIM01597,2026-01-15,route_city,Almaty,Home goods,City,24443,6.43
+SIM01565,2026-02-10,route_city,Almaty,Home goods,City,23516,7.06
+SIM00693,2026-01-31,threshold_above,Almaty,Sports goods,City,6974,4.41
+BAD011,invalid,threshold_below,Astana,Home goods,City,4804,1.3
+SIM02145,2026-02-10,route_national,Astana,Home goods,Kazakhstan,24852,14.68
+SIM02135,2026-03-02,route_national,Shymkent,Sports goods, казахстан ,21806,14.94
+SIM00832,2026-03-26,threshold_above,Shymkent,Accessories,City,5249,0.91
+SIM01177,2026-03-12,threshold_above,Shymkent,Home goods,City,5347,2.45
+SIM00554,2026-06-08,threshold_below,Shymkent,Accessories,City,4540,2.87
+SIM02034,2026-01-10,route_national,Almaty,Small appliances,Kazakhstan,21940,7.47
+SIM00469,2026-03-21,threshold_below,Almaty,Accessories,City,4745,3.01
+SIM01171,2026-01-15,threshold_above,Almaty,Home goods,City,5381,3.58
+SIM00012,2026-02-23,threshold_below,Almaty,Home goods,City,3671,1.71
+SIM00064,2026-03-22,threshold_below,Almaty,Sports goods,City,3756,0.2
+SIM00465,2026-03-24,threshold_below,Shymkent,Sports goods,City,3508,4.03
+SIM00533,2026-03-19,threshold_below,Almaty,Sports goods,City,3861,2.79
+SIM02187,2026-03-26,route_national,Astana,Home goods,Kazakhstan,24295,5.67
+SIM01781,2026-04-15,route_city,Almaty,Sports goods,City,21646,9.74
+SIM02140,2026-06-20,route_national,Shymkent,Home goods,Kazakhstan,19 535 KZT,10.85
+SIM00541,2026-03-30,threshold_below,Shymkent,Accessories,City,3218,2.36
+SIM01168,2026-03-07,threshold_above,Astana,Accessories,City,5386,3.1
+SIM00256,2026-01-30,threshold_below,Almaty,Sports goods,City,4576,1.48
+SIM01158,2026-04-27,threshold_above,Astana,Sports goods,City,6436,0.96
+SIM01184,2026-06-03,threshold_above,Almaty,Accessories,City,5077,2.51
+SIM00478,2026-05-10,threshold_below,Astana,Sports goods,City,3522,3.3
+SIM01976,2026-01-03,route_national,Astana,Sports goods,Kazakhstan,28669,8.31
+SIM00044,2026-02-21,threshold_below,Shymkent,Accessories, город ,4471,4.5
+SIM01996,2026-05-19,route_national,Almaty,Home goods,Kazakhstan,12727,9.93
+SIM02289,2026-02-14,route_national,Almaty,Small appliances,Kazakhstan,24714,8.15
+SIM01896,15.02.2026,route_national,Shymkent,Sports goods,Kazakhstan,19129,12.25
+SIM01060,2026-05-12,threshold_above,Shymkent,Sports goods,City,6715,3.12
+SIM01615,2026-02-02,route_city,Shymkent,Small appliances,City,17631,12.53
+SIM01462,2026-01-25,route_city, almaty ,Small appliances,City,16642,13.39
+SIM01921,2026-02-18,route_national,Almaty,Small appliances,Kazakhstan,26636,7.22
+SIM02332,2026-04-17,route_national,Astana,Small appliances,Kazakhstan,19694,6.68
+SIM00409,2026-03-17,threshold_below,Shymkent,Home goods,City,3603,"1,39 kg"
+SIM01665,2026-03-03,route_city,Astana,Home goods,City,24104,7.72
+SIM00026,2026-05-05,threshold_below,Almaty,Home goods,City,3898,0.35
+SIM02102,2026-04-12,route_national,Almaty,Small appliances,Kazakhstan,20736,9.26
+SIM01945,2026-04-16,route_national,Shymkent,Small appliances,Kazakhstan,16500,11.11
+SIM02344,2026-02-11,route_national,Astana,Home goods,Kazakhstan,24479,10.0
+SIM00595,2026-05-09,threshold_below,Astana,Accessories,City,3235,1.35
+SIM00040,2026-05-20,threshold_below,Astana,Accessories,City,4472,1.57
+SIM02018,2026-03-31,route_national,Almaty,Home goods,Kazakhstan,23011,13.46
+SIM00333,2026-05-14,threshold_below,Almaty,Accessories,City,4940,3.15
+SIM01297,2026-03-15,route_city,Shymkent,Small appliances,City,15828,"6,41 kg"
+SIM01721,2026-03-06,route_city,Shymkent,Sports goods,City,28496,8.35
+SIM00359,2026-05-29,threshold_below,Astana,Accessories,City,3679,4.65
+SIM00815,2026-04-17,threshold_above,Astana,Accessories,City,6036,3.03
+SIM01309,2026-06-05,route_city,Almaty,Home goods,City,12153,6.93
+SIM00951,2026-06-30,threshold_above,Astana,Accessories,City,6479,1.33
+SIM01451,2026-06-26,route_city,Shymkent,Sports goods,City,22166,11.05
+SIM01255,2026-04-29,route_city,Shymkent,Home goods,City,29305,11.08
+SIM01110,2026-05-21,threshold_above,Shymkent,Sports goods, город ,6711,3.26
+SIM02020,2026-02-24,route_national,Astana,Sports goods,Kazakhstan,12058,11.75
+SIM00062,2026-04-08,threshold_below,Astana,Accessories,City,4901,4.56
+SIM02207,2026-05-20,route_national,Almaty,Sports goods,Kazakhstan,13776,14.09
+SIM01544,2026-04-01,route_city,Almaty,Sports goods,City,28680,6.71
+SIM01746,2026-05-29,route_city,Astana,Sports goods,City,11774,12.57
+SIM01711,2026-06-08,route_city,Almaty,Sports goods,City,11731,6.32
+SIM01562,2026-03-07,route_city,Almaty,Sports goods,City,12374,14.89
+SIM01647,2026-04-09,route_city,Astana,Small appliances,City,29988,10.89
+SIM00150,2026-06-26,threshold_below,Shymkent,Home goods,City,4427,"3,33 kg"
+SIM00669,2026-04-21,threshold_above,Shymkent,Accessories,City,6169,3.99
+SIM01377,2026-05-15,route_city,Shymkent,Home goods,City,18942,7.7
+SIM01868,2026-06-30,route_national,Almaty,Home goods,Kazakhstan,22450,9.79
+SIM01173,2026-03-28,threshold_above,Almaty,Home goods,City,6552,2.56
+SIM01337,27.03.2026,route_city,Shymkent,Small appliances,City,17895,12.81
+SIM01942,2026-04-10,route_national,Almaty,Small appliances,Kazakhstan,12877,9.4
+SIM01400,2026-02-12,route_city,Astana,Small appliances,City,20357,6.7
+SIM01412,2026-01-25,route_city,Almaty,Home goods,City,10357,14.55
+SIM00089,2026-04-15,threshold_below,Astana,Sports goods,City,4541,0.94
+SIM02249,2026-05-29,route_national,Shymkent,Home goods,Kazakhstan,27375,10.26
+SIM00564,2026-02-21,threshold_below,Almaty,Accessories,City,4398,0.67
+SIM00279,2026-05-31,threshold_below,Shymkent,Sports goods,City,4079,0.7
+SIM00943,2026-06-08,threshold_above,Shymkent,Home goods,City,5927,2.16
+SIM01902,2026-06-17,route_national,Shymkent,Home goods,Kazakhstan,27351,8.11
+SIM01081,2026-03-29,threshold_above,Astana,Home goods,City,6952,4.18
+SIM00514,2026-06-16,threshold_below,Astana,Home goods,City,3234,4.02
+SIM00754,2026-05-28,threshold_above,Astana,Sports goods,City,6521,4.21
+SIM01790,2026-02-07,route_city,Shymkent,Sports goods,City,29015,12.16
+SIM00654,2026-06-09,threshold_above,Astana,Sports goods,City,6318,3.04
+SIM00395,2026-06-11,threshold_below,Shymkent,Home goods,City,4073,0.36
+SIM01677,2026-01-02,route_city,Shymkent,Sports goods,City,24614,5.18
+SIM00946,2026-05-22,threshold_above,Astana,Accessories, город ,5808,1.76
+SIM00243,2026-05-29,threshold_below,Shymkent,Home goods,City,4304,3.43
+SIM01340,2026-04-17,route_city,Astana,Home goods,City,19039,10.63
+SIM02357,2026-01-30,route_national,Almaty,Small appliances,Kazakhstan,21 809 KZT,12.31
+SIM01775,2026-06-30,route_city,Shymkent,Home goods,City,17595,8.74
+BAD006,2026-04-24,threshold_below,Shymkent,Home goods,City,3082,-2
+SIM01358,2026-01-11,route_city,Shymkent,Sports goods,City,18139,9.05
+SIM01374,2026-05-23,route_city,Almaty,Sports goods,City,20862,14.86
+SIM00757,2026-06-22,threshold_above, astana ,Home goods,City,5711,1.81
+SIM02071,2026-03-26,route_national,Astana,Home goods,Kazakhstan,15397,14.0
+SIM02293,2026-04-01,route_national,Almaty,Small appliances,Kazakhstan,16016,9.77
+SIM00350,2026-06-17,threshold_below,Astana,Sports goods,City,3621,4.82
+SIM01987,2026-01-03,route_national,Shymkent,Small appliances,Kazakhstan,20900,12.44
+SIM01832,2026-06-27,route_national,Almaty,Home goods,Kazakhstan,11590,8.52
+SIM01153,2026-02-20,threshold_above,Shymkent,Sports goods,City,5281,3.56
+SIM00477,25.03.2026,threshold_below,Almaty,Home goods,City,3477,1.39
+SIM00049,2026-04-15,threshold_below,Almaty,Sports goods,City,4321,3.69
+SIM00974,2026-05-30,threshold_above,Almaty,Accessories,City,5023,2.67
+SIM00234,2026-05-27,threshold_below,Shymkent,Accessories,City,4821,1.49
+SIM01379,2026-01-16,route_city,Almaty,Sports goods,City,12333,12.9
+SIM00408,2026-02-15,threshold_below,Almaty,Home goods,City,3511,0.22
+SIM01526,2026-04-01,route_city,Almaty,Home goods,City,17516,9.31
+SIM01680,2026-05-18,route_city,Shymkent,Small appliances,City,29625,14.03
+SIM00978,2026-02-01,threshold_above,Almaty,Sports goods,City,6214,1.22
+SIM00743,2026-05-13,threshold_above,Astana,Sports goods,City,5651,1.82
+SIM00219,03.06.2026,threshold_below,Astana,Sports goods,City,3356,3.87
+SIM01919,2026-05-29,route_national,Shymkent,Home goods,Kazakhstan,17708,11.9
+SIM01252,2026-02-22,route_city,Astana,Home goods,City,17964,14.31
+SIM00827,2026-01-28,threshold_above,Astana,Accessories,City,5899,2.33
+SIM02283,24.05.2026,route_national,Almaty,Home goods,Kazakhstan,21147,10.79
+SIM01522,2026-05-19,route_city,Shymkent,Small appliances,City,10122,14.31
+SIM00066,2026-05-18,threshold_below,Astana,Home goods,City,3548,4.71
+SIM00031,2026-01-06,threshold_below,Shymkent,Home goods,City,4452,0.79
+SIM00503,2026-01-13,threshold_below,Shymkent,Accessories,City,3852,4.74
+SIM01714,2026-06-18,route_city,Shymkent,Small appliances,City,26826,9.65
+SIM01989,2026-05-25,route_national,Shymkent,Home goods,Kazakhstan,22272,12.4
+SIM01109,2026-03-11,threshold_above,Astana,Accessories,City,6643,2.14
+SIM01854,2026-04-11,route_national,Almaty,Home goods,Kazakhstan,20395,8.71
+SIM02139,2026-01-27,route_national,Almaty,Home goods,Kazakhstan,19575,5.24
+SIM01782,2026-05-10,route_city,Astana,Small appliances,City,23332,5.8
+SIM01754,2026-04-07,route_city,Astana,Home goods,City,28781,6.39
+SIM00244,2026-04-18,threshold_below,Almaty,Sports goods,City,4339,0.6
+SIM02257,2026-01-24,route_national,Astana,Sports goods,Kazakhstan,23399,10.32
+SIM01243,2026-04-09,route_city,Almaty,Small appliances,City,18184,14.8
+SIM02368,2026-03-23,route_national,Astana,Small appliances,Kazakhstan,23553,11.57
+SIM00470,2026-01-01,threshold_below,Shymkent,Accessories,City,3004,2.17
+SIM02312,2026-02-18,route_national,Almaty,Small appliances,Kazakhstan,11446,7.36
+SIM02123,2026-06-10,route_national,Shymkent,Sports goods,Kazakhstan,20072,13.56
+SIM00002,2026-06-05,threshold_below,Almaty,Sports goods,City,3904,"0,41 kg"
+SIM00212,2026-02-07,threshold_below,Astana,Accessories,City,4951,4.85
+SIM02285,2026-03-13,route_national,Astana,Sports goods,Kazakhstan,15121,6.42
+SIM00589,2026-03-21,threshold_below,Astana,Accessories,City,4217,1.1
+SIM00928,2026-04-02,threshold_above,Shymkent,Accessories,City,5255,3.34
+SIM02111,21.06.2026,route_national,Astana,Small appliances,Kazakhstan,18800,"10,7 kg"
+SIM01089,2026-03-26,threshold_above,Almaty,Home goods,City,5154,4.74
+SIM00424,2026-04-14,threshold_below,Shymkent,Home goods,City,4109,3.66
+SIM02224,2026-03-15,route_national,Astana,Small appliances,Kazakhstan,21164,7.78
+SIM00214,2026-02-07,threshold_below,Shymkent,Home goods,City,3222,0.91
+SIM00151,2026-06-12,threshold_below,Shymkent,Home goods,City,3432,0.94
+SIM00162,2026-05-16,threshold_below,Astana,Home goods,City,4187,0.27
+SIM02108,2026-02-02,route_national,Almaty,Sports goods,Kazakhstan,21505,11.28
+SIM00488,2026-06-20,threshold_below,Almaty,Home goods,City,4059,4.34
+SIM00081,2026-04-08,threshold_below,Almaty,Home goods,City,4324,3.22
+SIM00306,2026-03-04,threshold_below,Astana,Sports goods,City,3735,3.02
+SIM02346,2026-06-21,route_national,Astana,Home goods,Kazakhstan,18481,8.67
+SIM00305,22.04.2026,threshold_below,Shymkent,Sports goods,City,4696,2.24
+SIM00547,2026-05-09,threshold_below,Shymkent,Sports goods,City,3298,4.78
+SIM00371,2026-05-03,threshold_below,Almaty,Home goods,City,4274,1.38
+SIM01552,26.06.2026,route_city,Astana,Sports goods,City,23349,11.02
+SIM01145,2026-01-23,threshold_above,Almaty,Accessories,City,6206,3.69
+SIM00821,30.06.2026,threshold_above,Shymkent,Sports goods,City,5022,4.34
+SIM02226,2026-04-11,route_national,Almaty,Home goods,Kazakhstan,13838,5.99
+SIM00238,2026-04-13,threshold_below,Shymkent,Sports goods,City,3578,2.76
+SIM00954,2026-02-25,threshold_above,Astana,Accessories,City,6058,1.97
+SIM01830,2026-04-02,route_national,Shymkent,Small appliances,Kazakhstan,20 274 KZT,8.25
+SIM01025,2026-06-07,threshold_above,Almaty,Sports goods,City,5032,3.03
+SIM01568,2026-01-15,route_city,Astana,Home goods,City,11708,8.61
+SIM00965,2026-06-03,threshold_above,Almaty,Accessories,City,5059,4.56
+SIM00042,2026-06-02,threshold_below,Almaty,Accessories,City,3017,0.3
+SIM01935,2026-04-29,route_national,Shymkent,Sports goods,Kazakhstan,11838,11.48
+SIM00199,2026-01-30,threshold_below,Almaty,Accessories,City,4493,3.06
+SIM01549,2026-04-16,route_city,Shymkent,Sports goods,City,16882,6.59
+SIM00888,2026-01-12,threshold_above,Shymkent,Accessories,City,6926,0.82
+SIM02362,2026-03-22,route_national,Shymkent,Home goods,Kazakhstan,28872,5.84
+SIM01916,2026-03-06,route_national,Almaty,Small appliances,Kazakhstan,27885,6.77
+SIM00904,2026-01-01,threshold_above,Almaty,Sports goods,City,6028,0.46
+SIM00677,2026-03-21,threshold_above,Astana,Accessories,City,6368,4.23
+SIM01547,2026-01-17,route_city,Almaty,Sports goods,City,23353,6.81
+SIM02103,2026-02-17,route_national,Shymkent,Sports goods,Kazakhstan,21097,11.45
+SIM01895,2026-03-29,route_national,Almaty,Home goods,Kazakhstan,23311,5.35
+SIM01268,2026-04-17,route_city,Astana,Home goods,City,13618,13.46
+SIM00345,2026-03-20,threshold_below,Shymkent,Sports goods,City,4858,3.83
+SIM01049,2026-04-16,threshold_above,Shymkent,Home goods,City,6198,1.1
+SIM01679,2026-05-15,route_city,Astana,Sports goods,City,26334,5.85
+SIM00461,2026-04-07,threshold_below,Shymkent,Accessories,City,4607,1.06
+SIM02284,2026-06-09,route_national,Almaty,Sports goods,Kazakhstan,24108,8.63
+SIM00259,2026-06-23,threshold_below,Almaty,Home goods,City,4743,0.9
+SIM02076,2026-01-28,route_national,Shymkent,Home goods,Kazakhstan,19819,14.75
+SIM00020,2026-06-24,threshold_below,Almaty,Sports goods,City,3154,3.75
+SIM01435,2026-01-18,route_city,Shymkent,Sports goods,City,19641,8.68
+SIM00681,2026-01-31,threshold_above,Almaty,Accessories,City,5483,3.01
+SIM00748,2026-04-07,threshold_above,Almaty,Home goods,City,6636,0.79
+SIM00983,2026-06-11,threshold_above,Astana,Accessories,City,5464,0.64
+SIM00388,2026-01-22,threshold_below,Almaty,Accessories,City,4569,0.7
+SIM01510,2026-04-28,route_city,Astana,Home goods,City,11346,5.21
+SIM01148,2026-04-22,threshold_above,Astana,Accessories,City,5 573 KZT,4.25
+SIM02398,2026-04-17,route_national,Astana,Small appliances,Kazakhstan,17316,6.69
+SIM01479,2026-05-05,route_city,Shymkent,Small appliances, город ,21363,14.43
+SIM00657,2026-06-21,threshold_above,Almaty,Home goods,City,5466,4.25
+SIM00992,2026-04-21,threshold_above, almaty ,Sports goods,City,5128,4.66
+SIM00434,29.05.2026,threshold_below,Shymkent,Sports goods,City,4280,1.95
+SIM02258,2026-06-13,route_national,Almaty,Sports goods, казахстан ,16043,14.7
+SIM01572,2026-06-30,route_city,Shymkent,Home goods,City,22437,11.54
+SIM01448,2026-01-31,route_city,Almaty,Sports goods,City,27670,13.62
+SIM00496,2026-04-25,threshold_below,Almaty,Sports goods,City,4288,4.48
+SIM01971,2026-03-22,route_national,Shymkent,Sports goods, казахстан ,27985,10.44
+SIM00620,2026-05-07,threshold_above,Almaty,Accessories,City,6526,3.23
+SIM00760,2026-03-30,threshold_above,Astana,Home goods,City,5141,4.52
+SIM01087,2026-03-10,threshold_above,Shymkent,Home goods,City,6163,2.49
+SIM00950,12.02.2026,threshold_above,Shymkent,Accessories,City,5264,1.36
+SIM02400,2026-02-27,route_national,Almaty,Small appliances,Kazakhstan,15714,14.54
+SIM01508,2026-06-03,route_city,Shymkent,Sports goods,City,16442,14.6
+SIM02333,2026-06-09,route_national,Astana,Home goods,Kazakhstan,29958,"11,19 kg"
+SIM00133,25.05.2026,threshold_below,Astana,Accessories,City,3169,4.79
+SIM00774,2026-03-13,threshold_above,Shymkent,Accessories,City,6620,0.29
+SIM00607,2026-05-24,threshold_above,Shymkent,Home goods,City,5777,3.93
+SIM00100,2026-03-27,threshold_below,Shymkent,Sports goods,City,4125,3.26
+SIM00460,2026-03-12,threshold_below,Astana,Sports goods,City,4330,0.55
+SIM02364,2026-04-20,route_national,Astana,Small appliances,Kazakhstan,22577,11.23
+SIM01437,2026-02-09,route_city,Shymkent,Home goods,City,14653,8.03
+SIM01670,2026-04-03,route_city,Shymkent,Home goods,City,25172,7.66
+SIM01045,2026-01-28,threshold_above,Shymkent,Home goods,City,6068,1.36
+SIM01523,2026-01-30,route_city,Astana,Small appliances,City,29706,5.6
+SIM01494,2026-01-25,route_city,Almaty,Home goods,City,27802,6.27
+SIM00986,2026-04-11,threshold_above,Astana,Home goods,City,6078,0.87
+SIM01174,2026-01-16,threshold_above,Shymkent,Accessories,City,5239,4.66
+SIM00752,2026-05-09,threshold_above,Almaty,Sports goods,City,5269,3.39
+SIM00429,2026-04-16,threshold_below,Shymkent,Home goods,City,4969,3.26
+SIM00831,2026-01-06,threshold_above,Shymkent,Home goods,City,6169,2.87
+SIM02305,2026-02-23,route_national,Astana,Sports goods,Kazakhstan,22588,12.26
+SIM01780,2026-03-10,route_city,Shymkent,Sports goods,City,23122,8.5
+SIM01602,2026-01-26,route_city,Astana,Sports goods, город ,18533,5.24
+SIM02328,2026-06-14,route_national,Almaty,Home goods,Kazakhstan,24250,9.67
+SIM01042,2026-05-11,threshold_above,Astana,Accessories,City,5482,1.15
+SIM01224,2026-06-13,route_city,Astana,Sports goods,City,18821,10.74
+SIM00464,2026-05-26,threshold_below,Almaty,Home goods,City,3945,2.74
+SIM00308,2026-01-10,threshold_below,Shymkent,Accessories,City,4141,1.82
+SIM00614,2026-01-22,threshold_above,Astana,Sports goods,City,5677,3.08
+SIM00964,2026-03-01,threshold_above,Astana,Accessories,City,6989,"3,47 kg"
+SIM01807,2026-01-19,route_national,Almaty,Small appliances, казахстан ,26006,6.5
+SIM01330,2026-02-06,route_city,Astana,Sports goods,City,26921,7.12
+SIM01851,2026-03-21,route_national,Astana,Small appliances,Kazakhstan,20595,10.05
+SIM00291,2026-01-17,threshold_below,Astana,Home goods,City,4879,3.99
+SIM00034,2026-05-09,threshold_below,Almaty,Sports goods,City,4639,4.29
+SIM01058,2026-03-09,threshold_above,Shymkent,Home goods,City,6833,0.79
+SIM01648,2026-05-20,route_city,Almaty,Sports goods,City,18841,7.67
+SIM01076,2026-06-17,threshold_above,Almaty,Sports goods,City,5226,0.4
+SIM02161,2026-02-25,route_national,Shymkent,Small appliances,Kazakhstan,18824,9.88
+SIM01634,2026-04-23,route_city,Almaty,Home goods,City,11679,5.96
+SIM01308,2026-03-28,route_city,Astana,Sports goods,City,24608,6.61
+SIM01814,2026-02-12,route_national,Shymkent,Sports goods,Kazakhstan,23754,12.35
+SIM00380,2026-05-06,threshold_below,Astana,Sports goods,City,3648,4.71
+SIM01570,2026-05-13,route_city,Almaty,Home goods,City,21865,11.69
+SIM00672,2026-01-21,threshold_above,Astana,Sports goods,City,6775,0.22
+SIM01474,2026-06-22,route_city,Almaty,Sports goods,City,15329,13.23
+SIM01856,2026-05-12,route_national,Astana,Home goods,Kazakhstan,29802,9.26
+SIM02121,2026-01-04,route_national,Almaty,Small appliances,Kazakhstan,17625,7.08
+SIM01011,2026-02-14,threshold_above,Astana,Accessories,City,5446,0.71
+SIM01846,2026-04-08,route_national,Shymkent,Small appliances,Kazakhstan,15285,9.76
+SIM02309,2026-06-22,route_national,Astana,Home goods,Kazakhstan,18593,6.16
+SIM01293,2026-03-15,route_city,Astana,Sports goods,City,17586,11.73
+SIM01002,2026-02-09,threshold_above,Shymkent,Home goods,City,6572,0.77
+SIM01315,2026-03-19,route_city,Astana,Home goods, город ,19551,10.27
+SIM00931,2026-01-18,threshold_above,Shymkent,Accessories,City,6 969 KZT,0.47
+SIM01415,2026-01-31,route_city, almaty ,Small appliances,City,18402,5.99
+SIM01918,2026-05-13,route_national,Almaty,Home goods,Kazakhstan,16611,14.52
+SIM00572,2026-05-05,threshold_below,Shymkent,Home goods,City,4479,3.76
+BAD007,2026-05-13,threshold_below,Astana,Sports goods,City,4475,-2
+SIM01325,2026-04-02,route_city,Shymkent,Small appliances,City,14498,5.51
+SIM01232,2026-04-06,route_city,Almaty,Home goods,City,16022,12.98
+SIM00431,2026-03-26,threshold_below,Astana,Home goods,City,3361,3.11
+SIM00944,2026-05-26,threshold_above,Shymkent,Sports goods,City,5401,0.34
+SIM01591,2026-06-12,route_city,Shymkent,Home goods,City,27558,9.63
+SIM00172,2026-06-16,threshold_below,Astana,Accessories,City,4263,2.82
+SIM01586,2026-02-15,route_city,Almaty,Home goods,City,21131,14.4
+SIM01959,2026-05-11,route_national,Shymkent,Home goods,Kazakhstan,19168,7.03
+SIM00255,2026-06-21,threshold_below,Shymkent,Accessories,City,3089,3.52
+SIM02342,2026-01-13,route_national,Almaty,Small appliances,Kazakhstan,25895,12.74
+SIM01125,2026-01-25,threshold_above,Astana,Sports goods,City,5497,3.42
+SIM01653,2026-06-19,route_city,Almaty,Sports goods,City,15768,10.25
+SIM00673,2026-01-27,threshold_above,Almaty,Sports goods,City,5238,4.09
+SIM01701,2026-02-19,route_city,Almaty,Sports goods,City,22196,11.35
+SIM02365,2026-03-14,route_national,Astana,Sports goods,Kazakhstan,12786,7.74
+SIM01318,2026-03-16,route_city,Shymkent,Sports goods,City,21549,9.36
+SIM02074,2026-04-08,route_national,Astana,Sports goods,Kazakhstan,26967,"8,9 kg"
+SIM01246,2026-01-31,route_city,Shymkent,Sports goods,City,29442,14.75
+SIM02097,2026-01-22,route_national,Astana,Sports goods,Kazakhstan,20993,8.97
+SIM00844,2026-04-22,threshold_above,Shymkent,Sports goods,City,5419,4.86
+SIM00869,2026-02-01,threshold_above,Almaty,Accessories,City,6 550 KZT,2.2
+SIM01604,2026-05-11,route_city,Astana,Small appliances,City,23598,11.12
+SIM01720,2026-01-17,route_city,Almaty,Sports goods,City,25695,10.44
+SIM00397,2026-01-10,threshold_below,Almaty,Home goods,City,3749,0.44
+SIM00136,2026-01-09,threshold_below,Almaty,Accessories,City,3949,3.35
+SIM01821,2026-02-03,route_national,Shymkent,Home goods,Kazakhstan,15326,6.94
+SIM00114,2026-02-25,threshold_below,Almaty,Accessories,City,4904,0.68
+SIM00829,2026-02-05,threshold_above,Almaty,Sports goods,City,5315,1.93
+SIM00213,2026-01-13,threshold_below,Shymkent,Accessories,City,4744,4.32
+SIM01515,2026-06-29,route_city,Almaty,Sports goods,City,25071,8.13
+SIM00708,2026-06-19,threshold_above,Shymkent,Sports goods,City,5891,1.87
+SIM00432,2026-01-08,threshold_below,Shymkent,Sports goods,City,3756,4.42
+SIM01384,2026-02-10,route_city,Almaty,Sports goods,City,10483,11.04
+SIM00148,2026-04-22,threshold_below,Shymkent,Accessories,City,4298,4.79
+SIM00935,2026-01-15,threshold_above,Shymkent,Home goods,City,5183,0.67
+SIM00807,2026-02-26,threshold_above,Astana,Home goods,City,6 440 KZT,2.29
+SIM00781,2026-04-17,threshold_above,Almaty,Accessories,City,5234,3.28
+SIM00304,2026-01-10,threshold_below,Astana,Home goods,City,4997,0.26
+SIM00122,2026-04-07,threshold_below,Almaty,Home goods,City,3297,3.76
+SIM01607,2026-04-19,route_city,Almaty,Small appliances,City,12335,6.12
+SIM00170,2026-02-16,threshold_below,Almaty,Accessories,City,4605,3.91
+SIM00344,2026-03-24,threshold_below,Almaty,Accessories,City,3709,2.29
+SIM00187,2026-04-01,threshold_below,Astana,Sports goods,City,4 088 KZT,"3,54 kg"
+SIM01389,2026-02-06,route_city,Almaty,Home goods,City,29449,10.1
+SIM01574,2026-01-15,route_city,Almaty,Small appliances,City,21840,7.27
+SIM01264,2026-05-13,route_city,Shymkent,Home goods,City,29135,10.2
+SIM01026,2026-06-26,threshold_above,Shymkent,Accessories,City,6017,0.28
+SIM00068,2026-05-26,threshold_below,Shymkent,Accessories,City,4731,2.44
+SIM00971,2026-01-03,threshold_above,Shymkent,Home goods,City,6464,1.83
+SIM01018,2026-03-24,threshold_above,Shymkent,Home goods,City,6476,2.06
+SIM01743,2026-02-03,route_city,Shymkent,Small appliances,City,20336,11.28
+SIM01783,2026-05-15,route_city,Almaty,Home goods,City,14399,13.67
+SIM00082,2026-03-02,threshold_below,Shymkent,Accessories,City,4300,1.27
+SIM00041,2026-04-19,threshold_below,Almaty,Sports goods,City,3165,0.84
+SIM02188,2026-01-12,route_national,Almaty,Sports goods,Kazakhstan,20921,7.25
+SIM00846,2026-03-05,threshold_above,Almaty,Home goods,City,5193,3.12
+SIM01051,2026-04-01,threshold_above,Astana,Accessories,City,6017,4.69
+SIM00207,2026-04-16,threshold_below,Astana,Accessories,City,4299,2.73
+SIM02042,2026-03-02,route_national,Almaty,Sports goods,Kazakhstan,17424,12.99
+SIM01178,2026-02-23,threshold_above,Astana,Accessories,City,5152,0.94
+SIM02159,2026-02-03,route_national,Astana,Small appliances,Kazakhstan,24918,5.44
+SIM01651,2026-05-29,route_city,Shymkent,Small appliances,City,20734,6.55
+SIM01441,2026-03-21,route_city,Almaty,Sports goods,City,10619,5.36
+SIM01610,2026-02-23,route_city,Shymkent,Small appliances,City,18366,9.91
+SIM01742,2026-02-15,route_city,Astana,Small appliances,City,17861,8.31
+SIM01514,2026-06-14,route_city,Astana,Home goods,City,29020,14.44
+SIM01638,13.01.2026,route_city,Shymkent,Small appliances,City,12802,7.29
+SIM01236,2026-02-14,route_city,Astana,Sports goods,City,17994,11.12
+SIM01202,2026-05-31,route_city,Almaty,Sports goods,City,26994,7.28
+SIM00797,2026-01-24,threshold_above,Almaty,Home goods,City,5198,1.46
+SIM00700,2026-01-30,threshold_above,Astana,Accessories, город ,5016,2.33
+SIM01287,2026-02-16,route_city,Astana,Sports goods,City,15243,9.28
+SIM00153,2026-02-12,threshold_below,Astana,Accessories,City,4538,2.99
+SIM00145,2026-03-21,threshold_below,Shymkent,Sports goods,City,4822,4.87
+SIM00701,2026-06-07,threshold_above,Astana,Accessories,City,5973,1.16
+SIM00046,2026-04-12,threshold_below,Almaty,Accessories,City,3812,4.62
+SIM00251,2026-03-24,threshold_below,Astana,Accessories,City,4727,1.28
+SIM02171,2026-05-29,route_national,Almaty,Home goods,Kazakhstan,12 566 KZT,14.89
+SIM01097,2026-06-01,threshold_above,Shymkent,Home goods,City,5529,1.5
+SIM00810,2026-06-26,threshold_above,Astana,Home goods,City,6187,3.85
+SIM00671,2026-05-18,threshold_above,Astana,Sports goods,City,5485,4.01
+SIM00245,2026-06-06,threshold_below,Shymkent,Home goods,City,3330,1.48
+SIM00912,2026-05-15,threshold_above,Shymkent,Sports goods,City,5052,3.13
+SIM01172,2026-06-26,threshold_above,Astana,Home goods,City,6594,4.1
+SIM00010,2026-05-10,threshold_below,Almaty,Home goods,City,3286,2.22
+SIM01910,2026-01-13,route_national,Almaty,Small appliances,Kazakhstan,24286,10.03
+SIM01995,2026-06-02,route_national,Shymkent,Sports goods,Kazakhstan,14122,10.77
+SIM01740,2026-05-17,route_city,Astana,Sports goods,City,28709,6.91
+SIM00193,2026-03-01,threshold_below, shymkent ,Sports goods,City,3355,3.62
+SIM01222,2026-02-11,route_city,Shymkent,Small appliances,City,14864,7.64
+SIM01170,2026-01-21,threshold_above,Shymkent,Sports goods,City,5892,0.51
+SIM01003,2026-06-01,threshold_above,Astana,Accessories,City,6344,4.33
+SIM01595,06.03.2026,route_city,Shymkent,Sports goods,City,15284,5.48
+SIM00776,2026-05-27,threshold_above,Shymkent,Sports goods,City,5 435 KZT,3.12
+SIM02252,2026-02-02,route_national,Almaty,Sports goods,Kazakhstan,26793,14.54
+SIM01387,2026-01-12,route_city,Astana,Small appliances,City,20066,5.22
+SIM01298,2026-05-14,route_city,Shymkent,Small appliances,City,22441,8.12
+SIM01175,2026-01-22,threshold_above,Astana,Accessories,City,6405,1.93
+SIM02369,18.06.2026,route_national,Shymkent,Sports goods,Kazakhstan,29974,9.74
+SIM01671,2026-02-11,route_city,Shymkent,Sports goods,City,25726,8.16
+SIM01869,2026-03-29,route_national,Almaty,Home goods,Kazakhstan,21416,14.56
+SIM01329,2026-02-27,route_city,Almaty,Small appliances,City,11625,10.03
+SIM01769,2026-03-07,route_city,Almaty,Home goods,City,14574,8.03
+SIM01373,2026-01-10,route_city,Astana,Home goods,City,17511,7.86
+SIM01326,2026-04-18,route_city,Astana,Home goods,City,11803,8.28
+SIM01725,2026-01-12,route_city,Astana,Sports goods, город ,28323,10.4
+SIM01376,2026-06-18,route_city,Astana,Small appliances,City,20116,12.21
+SIM00921,2026-05-04,threshold_above,Shymkent,Accessories,City,5688,1.28
+SIM02311,2026-02-17,route_national,Almaty,Small appliances,Kazakhstan,18829,11.02
+SIM00997,2026-01-11,threshold_above,Astana,Accessories,City,6681,1.0
+SIM01028,2026-03-06,threshold_above,Shymkent,Sports goods, город ,5748,0.89
+SIM02315,2026-06-08,route_national,Shymkent,Home goods,Kazakhstan,29214,13.06
+SIM02323,2026-06-16,route_national,Shymkent,Sports goods,Kazakhstan,26857,9.52
+SIM02199,2026-01-14,route_national,Shymkent,Small appliances,Kazakhstan,16662,10.36
+SIM00015,2026-03-30,threshold_below,Astana,Home goods,City,3954,1.27
+SIM00883,2026-05-27,threshold_above,Astana,Home goods,City,5385,2.11
+SIM01119,2026-05-19,threshold_above,Almaty,Home goods,City,6381,0.53
+SIM01191,2026-03-03,threshold_above,Astana,Home goods,City,6118,1.19
+SIM00468,2026-01-08,threshold_below,Almaty,Accessories,City,4525,3.32
+SIM01310,2026-04-14,route_city,Shymkent,Small appliances,City,25032,14.4
+SIM01038,2026-04-19,threshold_above,Shymkent,Sports goods,City,5348,"0,65 kg"
+SIM00428,2026-01-06,threshold_below, almaty ,Accessories,City,3143,0.33
+SIM02170,2026-04-03,route_national,Shymkent,Sports goods,Kazakhstan,24260,14.22
+SIM01227,2026-03-01,route_city, astana ,Sports goods,City,15795,6.78
+SIM01016,2026-06-23,threshold_above,Astana,Home goods,City,5559,3.47
+SIM00662,2026-03-13,threshold_above,Astana,Sports goods,City,5419,3.43
+SIM01357,2026-02-01,route_city,Astana,Small appliances,City,12587,13.67
+SIM02326,30.05.2026,route_national,Shymkent,Home goods,Kazakhstan,24 285 KZT,8.14
+SIM01864,2026-03-23,route_national,Almaty,Home goods,Kazakhstan,14579,10.2
+SIM02154,12.03.2026,route_national,Astana,Sports goods,Kazakhstan,16382,8.36
+SIM01397,2026-06-01,route_city,Astana,Sports goods, город ,11810,12.83
+SIM00862,2026-01-13,threshold_above,Shymkent,Sports goods,City,6938,0.75
+SIM01641,2026-05-15,route_city,Astana,Sports goods,City,26697,14.91
+SIM00124,2026-01-07,threshold_below,Shymkent,Accessories,City,4450,1.26
+SIM02390,2026-06-18,route_national,Astana,Home goods,Kazakhstan,27095,7.71
+SIM01257,2026-03-13,route_city,Almaty,Small appliances,City,14923,6.7
+SIM02310,2026-05-04,route_national,Astana,Small appliances,Kazakhstan,12923,9.33
+SIM01786,2026-02-09,route_city,Shymkent,Small appliances,City,10070,7.08
+SIM00008,2026-03-01,threshold_below,Astana,Sports goods,City,3594,4.62
+SIM00119,2026-05-19,threshold_below,Shymkent,Accessories,City,3458,4.7
+SIM00674,2026-05-30,threshold_above,Almaty,Sports goods,City,6196,4.64
+SIM01211,2026-05-01,route_city,Almaty,Home goods,City,23055,14.38
+SIM00382,2026-05-12,threshold_below,Shymkent,Home goods,City,4847,4.41
+SIM01992,2026-02-18,route_national,Shymkent,Home goods,Kazakhstan,15785,11.14
+SIM02314,2026-03-25,route_national,Shymkent,Home goods,Kazakhstan,17048,5.68
+SIM01795,2026-01-24,route_city,Astana,Home goods,City,24534,14.74
+SIM02371,2026-05-03,route_national,Almaty,Home goods,Kazakhstan,26338,6.55
+SIM02211,2026-06-19,route_national,Astana,Small appliances,Kazakhstan,22988,14.48
+SIM02223,2026-04-14,route_national,Shymkent,Sports goods,Kazakhstan,12334,9.99
+SIM00879,2026-06-17,threshold_above,Astana,Home goods,City,6304,0.66
+SIM00487,2026-02-26,threshold_below,Shymkent,Accessories,City,3828,1.25
+SIM01930,2026-02-05,route_national,Astana,Home goods, казахстан ,21069,8.17
+SIM01034,2026-01-03,threshold_above,Almaty,Accessories,City,6386,3.15
+SIM00237,2026-01-23,threshold_below,Shymkent,Sports goods,City,4568,0.41
+SIM01375,2026-03-22,route_city,Almaty,Home goods,City,15751,6.96
+SIM01094,2026-04-10,threshold_above,Almaty,Home goods,City,6424,2.87
+SIM00952,2026-05-26,threshold_above,Almaty,Home goods,City,6273,1.47
+SIM00793,2026-02-12,threshold_above,Shymkent,Home goods,City,5234,2.57
+SIM00381,2026-03-27,threshold_below, shymkent ,Sports goods,City,4367,0.4
+SIM00980,2026-05-10,threshold_above,Shymkent,Home goods,City,5723,4.69
+SIM00737,2026-02-08,threshold_above,Almaty,Home goods,City,6861,0.66
+SIM01734,2026-01-15,route_city,Astana,Sports goods,City,19696,8.8
+SIM00666,2026-04-25,threshold_above,Almaty,Home goods,City,6947,2.0
+SIM02134,2026-06-06,route_national,Astana,Small appliances,Kazakhstan,27385,14.99
+SIM00714,2026-05-07,threshold_above,Astana,Accessories,City,6 070 KZT,2.51
+SIM02048,2026-04-03,route_national,Almaty,Small appliances,Kazakhstan,15867,5.66
+SIM01575,2026-04-13,route_city,Shymkent,Home goods,City,29640,5.43
+SIM01993,2026-04-23,route_national,Astana,Sports goods,Kazakhstan,17635,10.76
+SIM02296,2026-06-21,route_national,Astana,Home goods,Kazakhstan,20447,"10,19 kg"
+SIM02213,2026-02-25,route_national,Astana,Sports goods,Kazakhstan,25032,9.75
+SIM00532,2026-01-23,threshold_below,Almaty,Sports goods,City,4648,0.37
+SIM01150,2026-03-31,threshold_above,Astana,Sports goods,City,6452,0.27
+SIM01420,2026-05-24,route_city,Astana,Sports goods,City,26797,9.4
+SIM00885,2026-05-20,threshold_above,Shymkent,Accessories,City,6179,2.9
+SIM00347,2026-02-16,threshold_below,Shymkent,Sports goods,City,3069,2.8
+SIM00467,2026-05-20,threshold_below,Astana,Sports goods,City,3888,3.42
+SIM01735,2026-05-21,route_city,Almaty,Sports goods,City,11961,6.85
+SIM02256,2026-06-29,route_national,Astana,Small appliances,Kazakhstan,16355,10.14
+SIM02299,2026-03-14,route_national,Astana,Small appliances, казахстан ,10203,12.62
+SIM01748,2026-05-08,route_city,Almaty,Small appliances,City,23256,10.45
+SIM02210,2026-03-24,route_national,Astana,Sports goods,Kazakhstan,27948,14.58
+SIM00444,2026-01-08,threshold_below,Almaty,Accessories,City,4771,0.96
+SIM01098,2026-04-28,threshold_above,Almaty,Home goods,City,6638,2.71
+SIM01938,2026-03-14,route_national,Astana,Small appliances,Kazakhstan,21499,12.38
+SIM01753,2026-04-02,route_city,Shymkent,Small appliances,City,14512,9.2
+SIM00226,2026-03-11,threshold_below,Almaty,Sports goods,City,4796,0.32
+SIM00728,2026-05-04,threshold_above,Shymkent,Accessories,City,5255,4.57
+SIM00519,2026-04-20,threshold_below,Shymkent,Sports goods,City,3181,1.15
+SIM00299,2026-03-09,threshold_below,Astana,Sports goods,City,3746,2.88
+SIM02148,2026-02-21,route_national,Shymkent,Sports goods,Kazakhstan,26514,"6,16 kg"
+SIM01675,2026-01-22,route_city,Astana,Sports goods,City,17 546 KZT,13.32
+SIM01873,2026-03-15,route_national,Shymkent,Small appliances,Kazakhstan,12029,11.24
+SIM00930,2026-02-08,threshold_above,Astana,Accessories,City,6263,4.11
+SIM00834,2026-03-29,threshold_above,Astana,Home goods,City,5533,0.49
+SIM01407,2026-05-12,route_city,Almaty,Home goods,City,24020,11.38
+SIM00502,2026-04-29,threshold_below,Shymkent,Sports goods,City,3212,2.86
+SIM00126,2026-06-06,threshold_below,Almaty,Accessories, город ,3757,0.52
+SIM01774,2026-02-26,route_city,Shymkent,Home goods,City,21567,6.34
+SIM00288,2026-05-09,threshold_below,Astana,Sports goods,City,4524,4.06
+SIM00405,2026-06-01,threshold_below,Shymkent,Sports goods,City,3372,2.01
+SIM00608,2026-03-30,threshold_above,Almaty,Home goods,City,6132,1.54
+BAD010,invalid,threshold_below,Almaty,Accessories,City,4364,0.66
+SIM00016,2026-04-22,threshold_below,Shymkent,Sports goods,City,3758,1.36
+SIM00833,2026-03-30,threshold_above,Astana,Sports goods,City,6525,3.67
+SIM01559,2026-06-18,route_city,Almaty,Sports goods,City,12903,9.41
+SIM01797,2026-04-22,route_city,Shymkent,Sports goods,City,18087,5.89
+SIM01063,2026-02-28,threshold_above,Astana,Home goods,City,5134,2.85
+SIM01542,2026-02-27,route_city,Shymkent,Home goods,City,12962,9.86
+SIM02367,2026-02-24,route_national,Shymkent,Sports goods,Kazakhstan,15108,14.79
+SIM01613,2026-03-12,route_city,Astana,Home goods,City,15 500 KZT,5.72
+SIM00212,2026-02-07,threshold_below,Astana,Accessories,City,4951,4.85
+SIM00634,2026-02-23,threshold_above,Almaty,Sports goods,City,6604,4.28
+SIM00351,2026-02-13,threshold_below,Almaty,Accessories,City,4214,4.81
+SIM01193,2026-03-28,threshold_above,Astana,Accessories,City,5750,2.0
+SIM00562,2026-05-02,threshold_below,Almaty,Home goods,City,4246,1.72
+SIM00916,2026-05-21,threshold_above,Shymkent,Home goods,City,5602,2.72
+SIM02307,2026-03-18,route_national,Shymkent,Home goods,Kazakhstan,23165,12.53
+SIM02062,2026-01-13,route_national,Shymkent,Sports goods,Kazakhstan,11908,11.9
+SIM00646,2026-03-16,threshold_above,Shymkent,Home goods,City,6165,3.11
+SIM01261,2026-04-08,route_city,Astana,Small appliances,City,27653,11.38
+SIM02118,2026-05-25,route_national,Almaty,Small appliances,Kazakhstan,13433,9.05
+SIM01075,2026-03-16,threshold_above,Shymkent,Accessories,City,6965,"3,31 kg"
+SIM01934,2026-05-31,route_national,Astana,Home goods,Kazakhstan,12820,13.33
+SIM00472,2026-06-22,threshold_below,Astana,Accessories,City,3388,4.35
+SIM02016,2026-02-15,route_national,Almaty,Sports goods,Kazakhstan,26 963 KZT,11.37
+SIM02094,2026-06-01,route_national,Almaty,Home goods, казахстан ,27474,10.65
+SIM00520,27.03.2026,threshold_below,Almaty,Home goods,City,4953,"3,73 kg"
+SIM02268,2026-01-31,route_national,Astana,Sports goods,Kazakhstan,12582,6.67
+SIM01954,2026-04-18,route_national,Shymkent,Sports goods,Kazakhstan,18 284 KZT,8.13
+SIM01409,2026-04-26,route_city,Astana,Small appliances,City,29531,12.77
+SIM01829,2026-04-10,route_national,Shymkent,Home goods,Kazakhstan,13864,11.06
+SIM02085,2026-04-05,route_national,Almaty,Small appliances,Kazakhstan,19515,6.84
+SIM00401,2026-01-24,threshold_below,Astana,Sports goods,City,4708,0.41
+SIM00131,2026-02-15,threshold_below,Astana,Home goods,City,4052,4.51
+SIM02127,2026-03-27,route_national,Astana,Sports goods,Kazakhstan,27886,7.37
+SIM00486,2026-05-03,threshold_below,Astana,Accessories,City,3963,1.05
+SIM01700,2026-06-09,route_city,Shymkent,Small appliances,City,14610,9.81
+SIM00534,2026-04-10,threshold_below,Almaty,Accessories,City,3855,3.45
+SIM00637,2026-03-21,threshold_above,Shymkent,Sports goods,City,5860,4.17
+SIM00338,2026-04-15,threshold_below,Almaty,Accessories,City,3878,2.84
+SIM00384,2026-03-31,threshold_below,Shymkent,Home goods,City,3639,4.37
+SIM00812,2026-06-24,threshold_above,Astana,Home goods,City,5688,4.6
+SIM01321,2026-04-05,route_city, shymkent ,Sports goods,City,26713,11.65
+SIM02093,2026-04-13,route_national,Shymkent,Home goods,Kazakhstan,25420,12.8
+SIM01111,2026-05-16,threshold_above,Almaty,Sports goods,City,6220,3.77
+SIM00106,2026-05-01,threshold_below,Almaty,Sports goods,City,4931,1.39
+SIM01964,2026-03-02,route_national,Astana,Home goods,Kazakhstan,19435,10.36
+SIM02131,2026-06-18,route_national,Astana,Small appliances,Kazakhstan,21250,6.81
+SIM00112,2026-04-12,threshold_below,Astana,Home goods,City,4804,1.3
+SIM00838,2026-04-19,threshold_above,Almaty,Accessories,City,5 741 KZT,4.36
+SIM01899,2026-06-12,route_national,Astana,Home goods,Kazakhstan,17547,14.0
+SIM01142,2026-03-09,threshold_above,Almaty,Home goods,City,5678,4.43
+SIM00415,2026-06-24,threshold_below,Shymkent,Accessories,City,3256,4.1
+SIM00294,2026-04-02,threshold_below,Shymkent,Sports goods,City,3539,1.17
+SIM00353,2026-05-17,threshold_below,Shymkent,Sports goods,City,4243,1.24
+SIM00664,2026-05-15,threshold_above,Almaty,Accessories,City,6996,3.41
+SIM00639,2026-06-14,threshold_above,Shymkent,Home goods,City,5696,2.77
+SIM00525,2026-01-23,threshold_below,Shymkent,Home goods,City,4891,4.81
+SIM01103,2026-04-30,threshold_above,Shymkent,Home goods,City,5392,2.22
+SIM00442,2026-04-02,threshold_below,Almaty,Home goods,City,4672,4.03
+SIM00527,2026-04-12,threshold_below,Astana,Home goods,City,3235,1.65
+SIM00484,2026-05-27,threshold_below,Astana,Sports goods,City,3482,2.18
+SIM01129,2026-02-18,threshold_above,Astana,Accessories,City,5074,3.87
+SIM01668,2026-04-09,route_city,Shymkent,Small appliances,City,16526,9.75
+SIM00033,2026-02-25,threshold_below,Astana,Sports goods,City,4686,2.61
+SIM00732,2026-03-02,threshold_above,Shymkent,Sports goods,City,6099,3.15
+SIM00194,2026-03-30,threshold_below,Almaty,Accessories,City,3037,4.58
+SIM01784,2026-01-13,route_city,Astana,Sports goods,City,27160,11.32
+SIM01156,2026-06-02,threshold_above,Almaty,Accessories,City,6801,4.36
+SIM01201,2026-03-04,route_city,Almaty,Home goods,City,10986,6.05
+SIM01727,2026-02-21,route_city,Almaty,Small appliances,City,17665,9.14
+SIM01144,2026-05-15,threshold_above,Shymkent,Accessories,City,6001,1.44
+SIM01589,2026-03-06,route_city,Shymkent,Sports goods,City,26813,12.32
+SIM01997,2026-06-21,route_national,Almaty,Home goods,Kazakhstan,20388,6.22
+SIM01509,13.06.2026,route_city, astana ,Sports goods,City,19774,10.73
+SIM00367,2026-02-03,threshold_below,Shymkent,Accessories,City,4261,0.48
+SIM01234,2026-02-09,route_city,Shymkent,Home goods,City,13286,7.72
+SIM00542,2026-04-28,threshold_below,Shymkent,Accessories,City,4540,4.9
+SIM01311,2026-03-30,route_city,Shymkent,Small appliances,City,16145,14.22
+SIM02286,2026-01-21,route_national,Almaty,Home goods,Kazakhstan,16684,13.93
+SIM01221,2026-06-18,route_city,Astana,Home goods,City,25139,8.57
+SIM01411,2026-03-18,route_city,Shymkent,Small appliances,City,19924,10.85
+SIM00593,2026-06-18,threshold_below,Shymkent,Home goods,City,3655,2.19
+SIM00908,2026-06-09,threshold_above,Almaty,Accessories,City,5974,2.23
+SIM00176,27.06.2026,threshold_below,Astana,Sports goods,City,4785,1.47
+SIM01643,2026-01-29,route_city,Almaty,Home goods, город ,20909,12.46
+SIM00242,2026-05-30,threshold_below,Astana,Sports goods,City,3824,3.37
+SIM01128,2026-05-15,threshold_above,Astana,Sports goods,City,5201,2.91
+SIM00779,2026-01-11,threshold_above,Almaty,Sports goods,City,5175,"0,8 kg"
+SIM00320,2026-04-11,threshold_below,Shymkent,Sports goods,City,3453,2.47
+SIM00101,2026-04-11,threshold_below,Astana,Home goods,City,4614,1.3
+SIM01388,2026-06-04,route_city,Shymkent,Small appliances,City,17391,9.08
+SIM00805,2026-05-30,threshold_above,Almaty,Accessories,City,5936,0.34
+SIM01659,2026-04-25,route_city,Almaty,Home goods,City,15646,8.86
+SIM00870,2026-06-09,threshold_above,Almaty,Sports goods,City,5785,1.85
+SIM00512,2026-05-11,threshold_below,Astana,Accessories,City,4785,0.59
+SIM01852,2026-03-30,route_national,Almaty,Home goods,Kazakhstan,26264,"6,65 kg"
+SIM01057,2026-06-02,threshold_above,Astana,Home goods,City,5188,1.29
+SIM01982,08.04.2026,route_national,Astana,Home goods,Kazakhstan,11438,14.46
+SIM02221,2026-01-25,route_national,Almaty,Home goods,Kazakhstan,26212,9.22
+SIM02209,2026-05-25,route_national,Shymkent,Sports goods,Kazakhstan,18473,9.92
+SIM00236,2026-03-22,threshold_below,Shymkent,Home goods,City,4725,0.35
+SIM01554,2026-03-04,route_city,Astana,Sports goods,City,15907,8.71
+SIM00453,2026-06-29,threshold_below,Almaty,Home goods,City,4272,3.04
+SIM00897,2026-04-23,threshold_above,Shymkent,Home goods,City,6173,4.83
+SIM00710,2026-03-23,threshold_above, almaty ,Sports goods,City,5810,4.39
+SIM00404,2026-04-04,threshold_below,Almaty,Home goods,City,3 258 KZT,3.57
+SIM02303,2026-02-19,route_national,Almaty,Sports goods,Kazakhstan,24587,5.3
+SIM00969,2026-03-22,threshold_above,Astana,Home goods,City,5339,3.2
+SIM01922,2026-01-25,route_national,Astana,Small appliances,Kazakhstan,21921,11.05
+SIM01350,2026-01-18,route_city,Shymkent,Sports goods,City,13282,9.62
+SIM00425,2026-06-21,threshold_below,Almaty,Home goods,City,4094,0.21
+SIM00878,2026-04-20,threshold_above,Almaty,Accessories,City,6392,3.1
+SIM01300,2026-01-12,route_city,Shymkent,Sports goods,City,14924,7.5
+SIM01481,2026-06-22,route_city,Astana,Small appliances,City,22125,5.96
+SIM01685,2026-06-18,route_city,Shymkent,Sports goods,City,20401,14.44
+SIM01609,2026-06-11,route_city,Astana,Sports goods,City,14173,11.81
+SIM01632,2026-04-04,route_city,Almaty,Small appliances,City,10613,5.15
+SIM02241,2026-01-30,route_national,Almaty,Home goods,Kazakhstan,28159,7.65
+SIM01477,2026-06-29,route_city,Almaty,Home goods,City,28512,12.6
+SIM00578,2026-06-16,threshold_below,Almaty,Sports goods,City,4533,2.14
+SIM00771,2026-06-03,threshold_above,Astana,Accessories,City,6676,2.04
+SIM02122,2026-02-20,route_national,Almaty,Home goods,Kazakhstan,20944,8.22
+SIM01811,2026-06-16,route_national,Almaty,Home goods,Kazakhstan,21029,11.19
+SIM00240,2026-04-28,threshold_below, almaty ,Accessories,City,3857,3.62
+SIM00970,2026-04-07,threshold_above,Astana,Sports goods,City,5976,1.68
+SIM01650,2026-01-04,route_city, almaty ,Home goods,City,17755,10.51
+SIM00315,2026-03-03,threshold_below,Astana,Home goods,City,3631,2.02
+SIM01833,2026-05-23,route_national,Almaty,Sports goods,Kazakhstan,29995,11.59
+SIM02380,2026-02-21,route_national,Astana,Sports goods,Kazakhstan,19134,5.41
+SIM01977,2026-06-29,route_national,Almaty,Home goods,Kazakhstan,13974,5.59
+SIM01449,2026-03-11,route_city,Almaty,Small appliances,City,21296,5.51
+SIM00216,2026-02-12,threshold_below,Shymkent,Sports goods,City,3330,2.24
+SIM00569,2026-01-22,threshold_below, almaty ,Accessories,City,4967,3.47
+SIM00644,2026-04-08,threshold_above,Astana,Sports goods,City,5500,1.16
+SIM01354,2026-05-22,route_city,Almaty,Sports goods,City,17154,13.28
+SIM00331,2026-06-22,threshold_below,Astana,Home goods, город ,3818,2.44
+SIM01499,2026-01-19,route_city,Shymkent,Home goods,City,12028,11.72
+SIM01346,2026-06-28,route_city,Astana,Small appliances,City,14163,12.01
+SIM00047,14.03.2026,threshold_below,Almaty,Home goods,City,4842,1.73
+SIM01141,2026-04-17,threshold_above,Astana,Accessories,City,5639,4.58
+SIM02113,2026-04-04,route_national,Shymkent,Small appliances,Kazakhstan,28031,5.17
+SIM01920,2026-05-30,route_national,Almaty,Small appliances,Kazakhstan,24486,12.09
+SIM00968,2026-02-12,threshold_above,Shymkent,Accessories,City,6430,3.51
+SIM00252,2026-03-06,threshold_below,Shymkent,Sports goods,City,4314,0.42
+SIM00411,2026-05-01,threshold_below,Astana,Home goods,City,3121,0.77
+SIM00800,2026-05-29,threshold_above,Shymkent,Home goods,City,5109,4.33
+SIM01443,2026-01-19,route_city,Astana,Home goods,City,20120,8.97
+SIM00334,2026-05-06,threshold_below, astana ,Sports goods,City,3485,1.71
+SIM00855,2026-06-01,threshold_above,Almaty,Sports goods,City,5346,4.57
+SIM01500,2026-03-15,route_city,Almaty,Home goods,City,17571,5.11
+SIM01490,2026-06-18,route_city,Almaty,Small appliances,City,23982,13.33
+SIM00823,2026-01-15,threshold_above,Astana,Sports goods, город ,6592,2.58
+SIM02078,2026-05-27,route_national,Almaty,Small appliances,Kazakhstan,18 279 KZT,12.84
+SIM01962,2026-05-15,route_national,Almaty,Small appliances,Kazakhstan,26258,13.16
+SIM00295,2026-06-23,threshold_below,Astana,Sports goods,City,4875,1.89
+SIM01288,2026-05-24,route_city,Almaty,Sports goods,City,23968,14.05
+SIM00651,2026-01-09,threshold_above,Astana,Sports goods,City,6006,4.56
+SIM02204,2026-04-16,route_national,Astana,Small appliances,Kazakhstan,10718,12.01
+SIM00121,2026-06-02,threshold_below,Shymkent,Home goods,City,3812,1.02
+SIM00697,2026-04-24,threshold_above,Almaty,Sports goods,City,5786,1.39
+SIM00933,2026-05-22,threshold_above,Almaty,Home goods,City,6311,1.64
+SIM02063,2026-05-26,route_national,Shymkent,Small appliances,Kazakhstan,19149,5.7
+SIM01055,2026-01-19,threshold_above,Almaty,Accessories,City,5 538 KZT,1.04
+SIM00284,2026-03-07,threshold_below,Astana,Accessories,City,3209,2.09
+SIM00984,2026-05-02,threshold_above,Almaty,Sports goods,City,6174,1.67
+SIM01198,2026-02-11,threshold_above,Almaty,Sports goods,City,5904,2.2
+SIM00602,2026-02-12,threshold_above,Almaty,Home goods,City,5552,2.93
+SIM01765,2026-05-09,route_city,Shymkent,Home goods,City,21142,9.78
+SIM00139,2026-05-04,threshold_below,Astana,Accessories,City,4482,2.2
+SIM00645,2026-01-25,threshold_above,Almaty,Accessories,City,5563,1.48
+SIM00864,15.06.2026,threshold_above,Astana,Accessories, город ,5035,4.84
+SIM02146,2026-01-03,route_national,Astana,Small appliances,Kazakhstan,28626,5.78
+SIM00990,2026-01-10,threshold_above,Astana,Sports goods,City,6699,3.93
+SIM00213,2026-01-13,threshold_below,Shymkent,Accessories,City,4744,4.32
+SIM01770,2026-01-10,route_city,Shymkent,Home goods,City,14369,10.85
+SIM00567,2026-03-10,threshold_below,Almaty,Home goods,City,3218,1.06
+SIM00742,2026-02-08,threshold_above,Shymkent,Home goods,City,5507,"1,79 kg"
+SIM00688,2026-04-04,threshold_above,Almaty,Accessories,City,6112,2.51
+SIM01706,2026-02-06,route_city,Almaty,Small appliances,City,16 858 KZT,8.12
+SIM01436,2026-04-10,route_city,Shymkent,Home goods,City,21285,10.75
+SIM01816,2026-02-09,route_national,Astana,Small appliances,Kazakhstan,13302,11.38
+SIM01440,2026-01-23,route_city,Shymkent,Small appliances,City,16146,12.99
+SIM01879,2026-06-17,route_national,Astana,Small appliances,Kazakhstan,24624,8.65
+SIM01475,2026-02-15,route_city,Almaty,Home goods,City,27291,10.92
+SIM02049,2026-06-20,route_national,Shymkent,Home goods,Kazakhstan,26781,14.12
+SIM00257,2026-01-17,threshold_below,Almaty,Home goods,City,3440,3.06
+SIM02132,2026-03-01,route_national,Shymkent,Sports goods,Kazakhstan,19264,11.87
+SIM00495,2026-02-17,threshold_below,Astana,Home goods, город ,4726,2.27
+SIM00452,2026-06-15,threshold_below,Almaty,Sports goods,City,3147,1.32
+SIM01788,2026-02-14,route_city,Shymkent,Sports goods,City,16103,14.75
+SIM01381,2026-06-01,route_city,Shymkent,Sports goods,City,13208,6.81
+SIM00691,2026-06-08,threshold_above,Shymkent,Sports goods,City,6949,3.94
+SIM00192,2026-06-06,threshold_below,Astana,Sports goods,City,3577,2.65
+SIM01596,2026-05-05,route_city,Astana,Small appliances,City,18312,13.77
+SIM01333,2026-01-04,route_city,Almaty,Sports goods,City,26838,13.77
+SIM00511,2026-02-02,threshold_below,Astana,Sports goods,City,4781,3.2
+SIM02340,2026-03-20,route_national,Almaty,Home goods, казахстан ,10766,8.15
+SIM02045,2026-05-22,route_national,Almaty,Home goods,Kazakhstan,27064,7.84
+SIM02038,2026-05-14,route_national,Almaty,Small appliances,Kazakhstan,27877,8.1
+SIM01295,2026-03-11,route_city,Shymkent,Sports goods,City,28043,14.65
+SIM00174,2026-01-19,threshold_below,Astana,Accessories,City,4494,0.26
+SIM02385,2026-05-22,route_national,Astana,Sports goods,Kazakhstan,29616,8.36
+SIM01537,2026-01-19,route_city,Astana,Small appliances,City,26837,11.05
+SIM01187,2026-02-04,threshold_above,Astana,Home goods,City,6701,0.5
+SIM00427,2026-03-03,threshold_below,Astana,Home goods,City,3506,0.83
+SIM00782,2026-03-18,threshold_above,Astana,Home goods, город ,5680,1.1
+SIM02399,2026-03-06,route_national,Astana,Home goods,Kazakhstan,15519,12.73
+SIM01834,2026-06-28,route_national,Shymkent,Home goods,Kazakhstan,19737,11.76
+SIM00313,2026-04-01,threshold_below,Shymkent,Home goods,City,3410,3.54
+SIM00647,2026-06-19,threshold_above,Shymkent,Sports goods,City,5375,4.01
+SIM01736,2026-01-06,route_city,Astana,Home goods,City,23187,5.46
+SIM02336,2026-02-01,route_national,Shymkent,Sports goods,Kazakhstan,19072,14.86
+SIM02001,2026-02-25,route_national,Astana,Home goods,Kazakhstan,11125,7.21
+SIM01131,2026-04-30,threshold_above,Astana,Sports goods,City,6579,0.56
+SIM00764,2026-04-23,threshold_above,Shymkent,Sports goods,City,6542,2.11
+SIM01789,2026-04-26,route_city,Astana,Small appliances,City,28723,9.33
+SIM00450,2026-05-06,threshold_below,Astana,Accessories,City,3888,4.39
+SIM00636,2026-05-14,threshold_above,Almaty,Home goods,City,6812,0.63
+SIM01561,2026-06-06,route_city,Shymkent,Small appliances, город ,11644,10.12
+SIM01865,2026-03-04,route_national,Astana,Home goods,Kazakhstan,20036,8.7
+SIM00497,2026-06-21,threshold_below,Almaty,Accessories,City,4 741 KZT,2.44
+SIM01200,2026-01-31,threshold_above,Astana,Home goods,City,5947,1.33
+SIM01068,2026-01-09,threshold_above,Almaty,Accessories,City,5268,0.7
+SIM01968,2026-01-10,route_national,Shymkent,Small appliances,Kazakhstan,24995,6.65
+SIM02352,2026-02-17,route_national,Almaty,Home goods,Kazakhstan,12553,12.03
+SIM01657,2026-04-12,route_city,Almaty,Sports goods,City,21425,6.87
+SIM01000,2026-05-08,threshold_above,Astana,Home goods,City,5768,4.22
+SIM00604,2026-05-05,threshold_above,Shymkent,Sports goods,City,5880,0.97
+SIM00727,2026-01-01,threshold_above,Astana,Home goods,City,6779,1.12
+SIM00184,2026-02-20,threshold_below,Shymkent,Sports goods,City,3705,1.78
+SIM00741,2026-05-05,threshold_above,Shymkent,Home goods, город ,6748,1.4
+SIM01716,2026-05-11,route_city,Astana,Small appliances,City,26965,8.65
+SIM01630,2026-01-31,route_city,Shymkent,Sports goods,City,22966,"10,14 kg"
+SIM00394,2026-02-02,threshold_below,Shymkent,Home goods,City,4902,3.07
+SIM00668,2026-05-11,threshold_above,Shymkent,Sports goods,City,6859,"3,69 kg"
+SIM00587,2026-01-15,threshold_below,Astana,Accessories,City,4558,1.34
+SIM00814,2026-06-11,threshold_above,Almaty,Sports goods,City,5163,4.41
+SIM00847,2026-06-02,threshold_above,Almaty,Accessories,City,6872,0.64
+SIM00711,2026-01-13,threshold_above,Shymkent,Home goods,City,6935,0.87
+SIM01403,2026-06-13,route_city,Shymkent,Sports goods,City,20563,11.94
+SIM01521,2026-04-20,route_city,Almaty,Small appliances,City,13152,11.59
+SIM00851,2026-05-11,threshold_above, almaty ,Sports goods,City,5481,4.76
+SIM01580,2026-03-29,route_city,Shymkent,Sports goods,City,13677,11.57
+SIM01139,2026-02-27,threshold_above,Astana,Accessories,City,6387,2.0
+SIM00705,2026-06-05,threshold_above,Almaty,Sports goods,City,5238,"4,05 kg"
+SIM01197,2026-03-15,threshold_above,Shymkent,Home goods,City,6992,2.36
+SIM01563,2026-06-22,route_city,Shymkent,Sports goods,City,10525,6.7
+SIM01955,2026-04-22,route_national,Astana,Home goods,Kazakhstan,25072,9.0
+SIM01534,2026-03-02,route_city,Astana,Sports goods,City,12860,13.5
+SIM01335,2026-06-23,route_city,Shymkent,Home goods,City,26524,5.22
+SIM00215,2026-02-14,threshold_below,Almaty,Home goods,City,4891,0.77
+SIM00080,2026-04-23,threshold_below,Astana,Home goods,City,3317,4.14
+SIM02024,2026-03-01,route_national,Astana,Home goods,Kazakhstan,23903,11.47
+SIM01267,2026-06-13,route_city,Shymkent,Sports goods,City,14741,11.55
+SIM01101,2026-05-31,threshold_above,Almaty,Sports goods,City,6169,1.52
+SIM00219,03.06.2026,threshold_below,Astana,Sports goods,City,3356,3.87
+SIM02086,2026-03-14,route_national,Almaty,Home goods,Kazakhstan,18995,6.68
+SIM00206,2026-04-16,threshold_below,Shymkent,Accessories,City,3459,1.97
+SIM00871,2026-04-13,threshold_above,Almaty,Accessories,City,5212,3.79
+SIM01107,2026-04-13,threshold_above,Shymkent,Home goods,City,6464,4.6
+SIM00090,30.03.2026,threshold_below,Almaty,Home goods,City,3607,2.7
+SIM00696,2026-06-24,threshold_above,Almaty,Home goods,City,6060,4.76
+SIM00945,2026-06-29,threshold_above, shymkent ,Accessories,City,5580,2.55
+SIM00566,2026-03-03,threshold_below,Almaty,Sports goods,City,4535,1.49
+SIM00364,2026-03-28,threshold_below,Shymkent,Home goods,City,4317,4.21
+SIM00329,2026-04-01,threshold_below,Shymkent,Accessories,City,4477,1.09
+SIM01828,2026-06-15,route_national,Almaty,Small appliances,Kazakhstan,10432,8.42
+SIM01452,2026-02-22,route_city,Shymkent,Home goods,City,16653,14.48
+SIM02278,2026-05-27,route_national,Astana,Sports goods,Kazakhstan,17074,9.63
+SIM01299,2026-05-05,route_city,Almaty,Sports goods,City,18477,5.27
+SIM02035,2026-04-04,route_national,Astana,Sports goods,Kazakhstan,22861,8.37
+SIM01660,2026-01-12,route_city,Astana,Home goods,City,10332,12.69
+SIM01569,2026-05-01,route_city,Astana,Sports goods,City,19985,14.89
+SIM01678,2026-05-31,route_city,Shymkent,Small appliances,City,28483,7.01
+SIM02287,2026-04-15,route_national,Shymkent,Sports goods,Kazakhstan,23254,9.47
+SIM01860,2026-02-05,route_national,Almaty,Sports goods,Kazakhstan,15353,11.74
+SIM00262,25.01.2026,threshold_below,Almaty,Sports goods,City,3991,1.43
+SIM01048,2026-03-11,threshold_above,Astana,Accessories,City,5894,4.79
+SIM00129,2026-06-22,threshold_below,Astana,Accessories,City,4582,1.81
+SIM00221,2026-04-15,threshold_below,Shymkent,Sports goods,City,4421,2.34
+SIM00130,2026-05-14,threshold_below,Astana,Accessories,City,3228,1.58
+SIM02143,2026-01-20,route_national,Almaty,Sports goods,Kazakhstan,20124,14.2
+SIM01719,2026-06-08,route_city,Shymkent,Sports goods,City,16939,14.2
+SIM01612,2026-03-04,route_city,Shymkent,Small appliances,City,29936,12.69
+SIM01185,2026-06-28,threshold_above,Astana,Accessories,City,6756,0.33
+SIM00149,2026-01-16,threshold_below,Shymkent,Home goods,City,3724,1.28
+SIM01914,2026-01-05,route_national,Astana,Small appliances,Kazakhstan,28923,11.93
+SIM02083,2026-05-26,route_national,Almaty,Home goods,Kazakhstan,26957,12.85
+SIM00679,2026-05-16,threshold_above,Astana,Home goods,City,5688,0.91
+SIM00167,2026-03-05,threshold_below,Shymkent,Sports goods, город ,3031,2.06
+SIM01637,2026-06-01,route_city,Almaty,Home goods,City,29477,8.13
+SIM01757,2026-06-29,route_city,Almaty,Small appliances,City,29138,13.25
+SIM01496,2026-01-28,route_city,Almaty,Sports goods,City,25447,7.23
+SIM01950,2026-05-30,route_national,Astana,Home goods,Kazakhstan,22483,14.97
+SIM00505,2026-04-11,threshold_below,Almaty,Accessories,City,4692,4.01
+SIM00125,2026-04-07,threshold_below,Astana,Sports goods,City,4 465 KZT,4.8
+SIM00326,2026-01-27,threshold_below,Almaty,Sports goods,City,3398,4.61
+SIM00003,2026-04-17,threshold_below,Almaty,Accessories, город ,3773,3.97
+SIM00621,2026-01-01,threshold_above,Astana,Home goods,City,6 501 KZT,3.38
+SIM01445,2026-01-18,route_city,Almaty,Small appliances,City,18819,"14,72 kg"
+SIM00045,2026-05-22,threshold_below,Astana,Sports goods,City,4066,3.02
+SIM02354,2026-02-10,route_national,Shymkent,Small appliances,Kazakhstan,12759,9.88
+SIM01116,2026-05-23,threshold_above,Shymkent,Accessories,City,6683,0.65
+SIM01136,2026-02-13,threshold_above,Almaty,Sports goods,City,5961,0.29
+SIM00724,2026-05-21,threshold_above,Shymkent,Sports goods,City,5921,3.03
+SIM02037,2026-02-08,route_national,Almaty,Home goods,Kazakhstan,18935,"10,75 kg"
+SIM01724,20.03.2026,route_city,Shymkent,Home goods,City,27867,12.8
+SIM01709,2026-02-20,route_city,Astana,Small appliances,City,15630,14.69
+SIM00128,2026-05-15,threshold_below,Shymkent,Home goods,City,3758,1.23
+SIM00979,2026-04-23,threshold_above,Almaty,Home goods,City,5317,1.05
+SIM01285,2026-01-15,route_city,Astana,Home goods,City,20149,5.15
+SIM01082,2026-01-18,threshold_above,Almaty,Sports goods,City,5001,0.74
+SIM00524,2026-03-20,threshold_below,Shymkent,Sports goods,City,3915,1.1
+SIM02125,2026-02-24,route_national,Almaty,Small appliances,Kazakhstan,15203,5.45
+SIM00736,2026-04-30,threshold_above,Astana,Home goods,City,6669,0.55
+SIM00325,2026-06-07,threshold_below,Almaty,Home goods,City,4620,0.77
+SIM00843,2026-04-21,threshold_above,Shymkent,Accessories,City,6247,4.66
+SIM02033,2026-02-07,route_national,Astana,Sports goods,Kazakhstan,28982,12.02
+SIM01611,2026-01-30,route_city,Astana,Small appliances,City,20020,6.23
+SIM01219,2026-01-06,route_city,Astana,Home goods,City,21788,9.28
+SIM01614,2026-05-17,route_city,Astana,Small appliances,City,21318,12.89
+SIM00902,2026-05-08,threshold_above,Almaty,Sports goods,City,6848,1.35
+SIM00116,2026-05-18,threshold_below,Shymkent,Accessories,City,4538,3.47
+SIM02330,2026-05-04,route_national,Almaty,Home goods,Kazakhstan,21009,7.31
+SIM00758,2026-03-03,threshold_above,Shymkent,Home goods,City,5117,2.62
+SIM01281,2026-04-25,route_city,Almaty,Home goods,City,26977,10.51
+SIM00808,2026-04-18,threshold_above,Shymkent,Accessories,City,6369,3.28
+SIM00739,2026-03-08,threshold_above,Almaty,Home goods,City,6552,0.58
+SIM00789,2026-01-15,threshold_above,Astana,Home goods,City,5860,1.53
+SIM00206,2026-04-16,threshold_below,Shymkent,Accessories,City,3459,1.97
+SIM00007,2026-05-20,threshold_below,Astana,Sports goods,City,4156,4.28
+SIM01464,2026-06-02,route_city,Almaty,Sports goods,City,20438,13.45
+SIM01029,2026-03-29,threshold_above,Almaty,Home goods,City,6834,3.91
+SIM00892,2026-05-19,threshold_above,Astana,Sports goods,City,6791,2.42
+SIM01682,2026-01-01,route_city,Shymkent,Sports goods,City,17257,8.64
+SIM02214,2026-04-13,route_national, astana ,Home goods,Kazakhstan,17439,6.08
+SIM00747,2026-01-26,threshold_above,Astana,Sports goods,City,6445,2.79
+SIM01491,2026-06-23,route_city,Astana,Home goods,City,16825,9.51
+SIM01581,2026-01-14,route_city,Astana,Home goods,City,24919,11.26
+SIM01741,2026-06-07,route_city,Almaty,Home goods,City,24648,"12,06 kg"
+SIM01004,2026-01-03,threshold_above,Shymkent,Accessories,City,6970,0.39
+SIM00905,2026-05-28,threshold_above,Astana,Home goods, город ,6834,3.51
+SIM00328,2026-03-09,threshold_below,Shymkent,Home goods,City,4773,1.5
+SIM00507,2026-05-13,threshold_below,Almaty,Sports goods,City,3932,3.79
+SIM01031,2026-05-09,threshold_above,Astana,Home goods,City,6677,2.26
+SIM02169,2026-03-25,route_national,Astana,Home goods,Kazakhstan,20756,5.6
+SIM00648,2026-01-23,threshold_above,Almaty,Accessories,City,6383,3.54
+SIM00640,2026-01-23,threshold_above,Shymkent,Home goods,City,6589,1.36
+SIM01067,2026-02-03,threshold_above,Almaty,Accessories,City,6113,2.46
+SIM00200,2026-01-21,threshold_below,Astana,Accessories,City,3919,1.57
+SIM00340,2026-01-14,threshold_below,Almaty,Sports goods,City,3064,4.3
+SIM01810,22.01.2026,route_national,Shymkent,Small appliances,Kazakhstan,18132,10.16
+SIM02353,2026-02-20,route_national,Almaty,Home goods,Kazakhstan,17493,14.3
+SIM01100,2026-04-05,threshold_above,Almaty,Sports goods,City,5294,4.47
+SIM00756,2026-05-16,threshold_above,Astana,Sports goods,City,5353,4.51
+SIM01040,2026-06-17,threshold_above,Astana,Sports goods,City,6286,2.05
+SIM00392,2026-05-21,threshold_below,Almaty,Accessories,City,4083,2.81
+SIM01037,2026-01-25,threshold_above,Almaty,Sports goods,City,5746,3.24
+SIM00457,2026-02-09,threshold_below,Astana,Accessories,City,4404,3.93
+SIM00873,2026-05-05,threshold_above,Astana,Sports goods,City,5569,4.74
+SIM01208,11.04.2026,route_city,Shymkent,Small appliances,City,21095,9.78
+SIM02160,2026-02-06,route_national,Shymkent,Home goods,Kazakhstan,12054,13.32
+SIM00925,2026-04-21,threshold_above,Almaty,Home goods,City,5092,4.66
+SIM02168,2026-03-01,route_national,Astana,Home goods,Kazakhstan,15571,11.19
+SIM01166,2026-03-12,threshold_above,Astana,Accessories,City,6253,4.35
+SIM01061,2026-01-22,threshold_above,Almaty,Sports goods,City,6073,0.55
+SIM01115,2026-06-06,threshold_above,Shymkent,Sports goods,City,5482,1.1
+SIM01206,2026-03-09,route_city,Shymkent,Small appliances,City,28682,6.55
+SIM00406,2026-02-13,threshold_below,Almaty,Sports goods,City,3545,4.87
+SIM01231,2026-01-02,route_city,Almaty,Home goods,City,27150,11.92
+SIM00947,2026-05-21,threshold_above,Almaty,Accessories,City,5216,2.63
+SIM02222,2026-04-07,route_national,Shymkent,Sports goods,Kazakhstan,26556,"14,4 kg"
+SIM01365,2026-03-31,route_city,Astana,Small appliances,City,19 912 KZT,6.2
+SIM01684,2026-01-18,route_city,Shymkent,Sports goods, город ,23965,12.35
+SIM01894,2026-01-06,route_national,Astana,Home goods,Kazakhstan,15684,5.88
+SIM00726,2026-01-19,threshold_above,Astana,Accessories,City,5398,2.09
+SIM02388,2026-05-07,route_national,Almaty,Sports goods,Kazakhstan,13 175 KZT,5.91
+SIM02389,2026-04-28,route_national,Almaty,Home goods,Kazakhstan,13387,5.39
+SIM00050,2026-06-05,threshold_below,Shymkent,Home goods,City,3020,2.22
+SIM01199,2026-04-21,threshold_above,Astana,Accessories,City,5791,4.14
+SIM02151,2026-01-14,route_national,Almaty,Small appliances,Kazakhstan,23753,7.82
+SIM01952,2026-06-27,route_national,Shymkent,Sports goods,Kazakhstan,27954,11.56
+SIM01151,2026-02-01,threshold_above,Astana,Accessories, город ,6070,2.42
+SIM00280,2026-04-09,threshold_below,Astana,Accessories,City,3 331 KZT,1.2
+SIM02137,2026-02-25,route_national,Astana,Small appliances,Kazakhstan,19355,14.47
+SIM00824,2026-05-20,threshold_above,Shymkent,Sports goods,City,6717,1.34
+SIM01334,2026-03-23,route_city,Almaty,Home goods,City,17 586 KZT,"5,3 kg"
+SIM00909,2026-06-09,threshold_above,Almaty,Sports goods,City,5735,0.87
+SIM01696,2026-05-14,route_city,Almaty,Home goods,City,24451,9.84
+SIM01424,2026-02-02,route_city,Almaty,Sports goods,City,14365,12.66
+SIM00988,2026-02-19,threshold_above,Almaty,Home goods,City,6213,4.73
+SIM01258,2026-01-21,route_city,Shymkent,Sports goods,City,28711,10.06
+SIM00775,2026-05-27,threshold_above,Astana,Home goods,City,6353,2.42
+SIM02013,2026-01-15,route_national,Almaty,Small appliances,Kazakhstan,15138,9.47
+SIM01622,2026-04-29,route_city,Shymkent,Small appliances,City,28599,8.88
+SIM00540,2026-01-03,threshold_below,Astana,Sports goods,City,3183,3.96
+SIM01909,2026-04-02,route_national,Shymkent,Home goods,Kazakhstan,25054,11.98
+SIM00759,2026-03-24,threshold_above,Astana,Home goods,City,5465,1.96
+SIM01143,2026-06-17,threshold_above,Almaty,Accessories,City,6595,2.27
+SIM02350,2026-04-26,route_national,Astana,Home goods,Kazakhstan,17550,6.32
+SIM01132,2026-04-26,threshold_above,Astana,Sports goods,City,6130,3.13
+SIM01960,2026-06-07,route_national,Shymkent,Small appliances,Kazakhstan,11809,5.14
+SIM01806,2026-05-26,route_national,Astana,Sports goods,Kazakhstan,28933,10.34
+SIM01483,2026-04-13,route_city,Astana,Sports goods,City,12026,5.75
+SIM00528,2026-06-26,threshold_below,Astana,Sports goods,City,3 710 KZT,4.85
+SIM00019,2026-02-09,threshold_below,Astana,Home goods,City,3026,2.39
+SIM01047,2026-02-22,threshold_above,Astana,Accessories,City,5612,3.79
+SIM00585,2026-05-31,threshold_below,Almaty,Accessories,City,4650,0.56
+SIM01006,2026-03-03,threshold_above,Almaty,Sports goods,City,6819,4.3
+SIM02355,2026-01-05,route_national, astana ,Home goods,Kazakhstan,12684,11.29
+SIM01247,2026-01-26,route_city,Shymkent,Small appliances,City,27083,11.26
+SIM01505,2026-01-30,route_city,Astana,Sports goods,City,27635,8.88
+SIM00802,2026-04-28,threshold_above,Astana,Accessories,City,6450,1.59
+SIM02054,2026-06-12,route_national,Astana,Home goods,Kazakhstan,15660,10.47
+SIM01367,2026-04-08,route_city,Almaty,Small appliances,City,18430,9.75
+SIM01882,2026-04-11,route_national,Almaty,Sports goods,Kazakhstan,20749,12.71
+SIM01331,2026-05-07,route_city,Astana,Home goods,City,15703,9.97
+SIM00536,2026-02-20,threshold_below,Astana,Accessories, город ,4782,2.91
+SIM00553,2026-02-15,threshold_below,Astana,Home goods,City,3357,0.24
+SIM01041,2026-05-20,threshold_above,Astana,Accessories,City,5021,2.28
+SIM02381,2026-01-19,route_national,Shymkent,Home goods, казахстан ,27102,8.31
+SIM00456,2026-05-02,threshold_below,Astana,Sports goods,City,3941,4.26
+SIM01878,2026-05-20,route_national,Astana,Sports goods,Kazakhstan,20233,13.82
+SIM00209,2026-05-01,threshold_below,Almaty,Home goods,City,4263,3.04
+SIM00500,2026-03-02,threshold_below,Almaty,Home goods,City,4952,1.08
+SIM02216,2026-05-02,route_national,Astana,Small appliances,Kazakhstan,15430,10.44
+SIM00530,2026-05-15,threshold_below,Astana,Accessories,City,4787,2.6
+SIM01530,2026-06-27,route_city,Shymkent,Small appliances,City,18838,11.7
+SIM02133,2026-02-25,route_national,Astana,Sports goods,Kazakhstan,18046,13.16
+SIM01497,2026-02-25,route_city,Almaty,Home goods,City,25839,10.58
+SIM00001,2026-06-18,threshold_below,Almaty,Accessories,City,3 840 KZT,4.48
+SIM02089,2026-01-12,route_national,Almaty,Home goods,Kazakhstan,14068,7.87
+SIM01471,2026-06-08,route_city,Almaty,Home goods,City,14566,13.66
+SIM01283,2026-02-22,route_city,Astana,Home goods,City,14546,7.42
+SIM02181,2026-01-14,route_national,Shymkent,Small appliances,Kazakhstan,12905,11.19
+BAD001,2026-05-02,threshold_below,Almaty,Sports goods,City,,1.19
+SIM01890,2026-03-05,route_national,Shymkent,Small appliances,Kazakhstan,22338,14.07
+SIM02334,2026-06-07,route_national,Almaty,Home goods,Kazakhstan,18893,12.37
+SIM01812,2026-03-06,route_national,Almaty,Sports goods,Kazakhstan,18606,9.7
+SIM01176,2026-02-22,threshold_above,Almaty,Sports goods,City,5947,2.37
+SIM02196,2026-02-12,route_national,Astana,Small appliances,Kazakhstan,15707,9.05
+SIM00751,2026-06-19,threshold_above,Shymkent,Sports goods,City,6947,1.27
+SIM00854,2026-01-13,threshold_above,Almaty,Sports goods,City,5575,1.3
+SIM01805,2026-05-30,route_national,Almaty,Sports goods,Kazakhstan,18812,6.77
+SIM00973,2026-05-29,threshold_above,Shymkent,Accessories,City,6904,2.23
+SIM01266,2026-03-16,route_city,Astana,Small appliances,City,23937,14.56
+SIM01419,2026-06-27,route_city,Almaty,Small appliances,City,22551,9.46
+SIM02375,2026-06-02,route_national,Almaty,Small appliances,Kazakhstan,12129,12.67
+SIM01845,2026-06-30,route_national,Almaty,Home goods,Kazakhstan,13647,11.11
+SIM00165,2026-05-28,threshold_below,Astana,Accessories,City,3997,4.61
+SIM00160,2026-06-03,threshold_below,Astana,Sports goods,City,3150,4.74
+SIM01702,2026-03-01,route_city,Astana,Sports goods,City,21718,5.92
+SIM01099,2026-02-22,threshold_above,Shymkent,Sports goods,City,5758,3.43
+SIM02262,2026-05-16,route_national,Almaty,Small appliances,Kazakhstan,16601,10.37
+SIM01582,2026-06-21,route_city,Astana,Sports goods,City,14 099 KZT,7.57
+SIM01663,2026-02-28,route_city,Astana,Sports goods,City,26424,14.57
+SIM01898,2026-03-13,route_national,Shymkent,Home goods,Kazakhstan,21736,10.93
+SIM01292,2026-02-09,route_city,Almaty,Small appliances,City,14992,11.84
+SIM01732,2026-06-18,route_city,Astana,Small appliances,City,28451,10.43
+SIM01877,2026-01-11,route_national,Shymkent,Sports goods,Kazakhstan,28464,6.99
+SIM01195,2026-02-16,threshold_above,Shymkent,Accessories,City,5673,2.81
+SIM00766,2026-03-22,threshold_above,Astana,Sports goods,City,5398,3.62
+SIM00491,2026-02-06,threshold_below,Astana,Accessories,City,4775,2.1
+SIM01077,2026-05-06,threshold_above,Almaty,Sports goods,City,6265,0.53
+SIM02025,20.03.2026,route_national,Almaty,Sports goods,Kazakhstan,11375,11.0
+SIM00263,2026-06-09,threshold_below,Shymkent,Accessories,City,3793,4.22
+SIM00355,2026-03-03,threshold_below,Almaty,Home goods,City,3053,1.27
+SIM01507,2026-06-11,route_city,Astana,Home goods,City,25294,6.58
+SIM02242,2026-05-31,route_national,Almaty,Sports goods,Kazakhstan,26408,12.4
+SIM00202,2026-03-20,threshold_below,Shymkent,Sports goods,City,4694,3.25
+SIM01635,2026-02-09,route_city,Astana,Sports goods,City,15000,5.52
+SIM02316,2026-05-12,route_national,Astana,Home goods,Kazakhstan,23687,12.49
+SIM00803,2026-05-25,threshold_above,Shymkent,Home goods,City,6821,1.86
+SIM00841,2026-01-22,threshold_above,Almaty,Sports goods,City,5861,4.09
+SIM01030,2026-05-18,threshold_above,Almaty,Sports goods,City,5170,0.74
+SIM01891,2026-04-21,route_national,Shymkent,Small appliances,Kazakhstan,29937,11.94
+SIM00181,2026-02-21,threshold_below,Shymkent,Home goods,City,3431,0.31
+SIM01693,2026-01-07,route_city,Astana,Sports goods,City,28940,6.24
+SIM01636,2026-02-16,route_city,Shymkent,Home goods,City,28281,10.66
+SIM02002,2026-05-02,route_national,Astana,Home goods,Kazakhstan,22982,7.4
+SIM00053,2026-04-03,threshold_below,Almaty,Accessories,City,3665,2.12
+SIM00531,2026-03-09,threshold_below,Shymkent,Sports goods,City,4687,3.41
+SIM01503,2026-04-30,route_city,Astana,Small appliances,City,25701,13.02
+SIM00601,2026-02-06,threshold_above,Shymkent,Home goods,City,5929,2.65
+SIM02177,2026-03-21,route_national,Shymkent,Small appliances,Kazakhstan,26372,12.39
+SIM01772,2026-03-18,route_city,Astana,Small appliances,City,12782,12.71
+SIM00369,2026-05-23,threshold_below,Almaty,Sports goods,City,4698,4.16
+SIM00266,2026-03-31,threshold_below,Shymkent,Accessories,City,4252,3.29
+SIM02206,2026-01-07,route_national,Shymkent,Sports goods,Kazakhstan,18470,12.84
+SIM00052,2026-01-02,threshold_below, shymkent ,Accessories,City,3453,2.11
+SIM02110,2026-03-28,route_national,Astana,Sports goods,Kazakhstan,27956,6.36
+SIM01639,2026-03-01,route_city,Astana,Small appliances,City,26130,10.92
+SIM01543,2026-05-04,route_city,Almaty,Small appliances,City,13079,6.5
+SIM00755,2026-01-28,threshold_above,Almaty,Sports goods,City,5729,4.53
+SIM00516,2026-03-28,threshold_below,Almaty,Home goods,City,3206,4.4
+SIM01880,2026-02-11,route_national,Shymkent,Home goods,Kazakhstan,26734,10.89
+SIM00448,2026-06-03,threshold_below,Shymkent,Sports goods,City,3851,2.31
+SIM00330,2026-02-11,threshold_below,Shymkent,Sports goods,City,4924,1.94
+SIM01458,2026-06-20,route_city,Almaty,Home goods,City,17 969 KZT,9.04
+SIM02172,2026-06-08,route_national,Shymkent,Small appliances,Kazakhstan,19440,13.39
+SIM00868,2026-04-26,threshold_above,Astana,Sports goods,City,6684,2.66
+SIM00006,2026-03-27,threshold_below,Shymkent,Sports goods,City,3068,1.36
+SIM01875,2026-06-21,route_national,Almaty,Small appliances,Kazakhstan,28532,12.43
+SIM00981,2026-04-26,threshold_above,Almaty,Home goods,City,5082,1.44
+SIM02030,2026-03-04,route_national,Almaty,Sports goods,Kazakhstan,12505,7.51
+SIM01056,2026-06-09,threshold_above,Astana,Sports goods,City,5063,4.83
+SIM00788,2026-05-25,threshold_above,Astana,Home goods,City,5234,3.36
+SIM00552,2026-02-01,threshold_below,Shymkent,Home goods,City,4207,0.59
+SIM01994,2026-03-08,route_national,Almaty,Home goods,Kazakhstan,12698,12.12
+SIM01406,2026-05-18,route_city,Almaty,Small appliances,City,20242,12.48
+SIM00998,2026-04-03,threshold_above,Shymkent,Accessories,City,6911,1.16
+SIM01963,2026-03-19,route_national,Astana,Home goods,Kazakhstan,19496,"9,57 kg"
+SIM02264,2026-02-04,route_national,Shymkent,Small appliances,Kazakhstan,22 623 KZT,6.02
+SIM02156,2026-04-09,route_national,Astana,Small appliances,Kazakhstan,17848,12.33
+SIM00518,2026-05-26,threshold_below,Almaty,Home goods,City,3202,0.6
+SIM01654,2026-05-24,route_city,Almaty,Sports goods,City,21980,5.8
+SIM01213,2026-06-05,route_city,Almaty,Home goods,City,11334,7.72
+SIM00030,2026-04-27,threshold_below,Almaty,Accessories,City,4916,1.69
+SIM01631,2026-04-15,route_city,Almaty,Sports goods,City,18748,5.16
+SIM01362,2026-04-22,route_city,Astana,Small appliances,City,26354,5.27
+SIM01133,2026-01-27,threshold_above, shymkent ,Home goods,City,5478,0.94
+SIM02015,2026-06-10,route_national,Astana,Sports goods,Kazakhstan,17687,5.59
+SIM00820,2026-03-08,threshold_above,Astana,Home goods,City,6811,2.27
+SIM01550,2026-04-28,route_city,Almaty,Sports goods,City,16078,6.21
+SIM01392,2026-05-07,route_city,Astana,Sports goods,City,17911,11.01
+SIM02190,2026-04-10,route_national,Shymkent,Sports goods,Kazakhstan,26428,10.07
+SIM00374,2026-02-04,threshold_below,Almaty,Sports goods,City,4714,0.49
+SIM02240,15.06.2026,route_national,Almaty,Small appliances,Kazakhstan,24186,14.66
+SIM00218,2026-06-04,threshold_below,Almaty,Accessories,City,3 364 KZT,4.31
+SIM00343,2026-06-30,threshold_below,Shymkent,Home goods,City,4463,1.31
+SIM00204,2026-01-23,threshold_below,Astana,Accessories,City,4980,3.12
+SIM01674,2026-01-20,route_city,Shymkent,Small appliances,City,18961,5.58
+SIM00667,2026-02-13,threshold_above,Shymkent,Sports goods,City,6434,0.59
+SIM00144,2026-06-10,threshold_below,Shymkent,Sports goods,City,4974,4.76
+SIM00188,2026-03-04,threshold_below,Almaty,Accessories,City,4475,1.64
+SIM02383,2026-05-15,route_national,Shymkent,Sports goods,Kazakhstan,29437,9.99
+SIM01961,2026-06-22,route_national,Almaty,Sports goods,Kazakhstan,27882,13.9
+SIM01248,2026-03-16,route_city,Almaty,Home goods,City,28132,11.76
+SIM00058,2026-02-05,threshold_below,Astana,Home goods,City,4950,2.88
+SIM00806,2026-03-22,threshold_above,Shymkent,Accessories,City,6576,3.14
+SIM01981,2026-01-22,route_national,Shymkent,Sports goods,Kazakhstan,17827,10.56
+SIM00867,2026-03-23,threshold_above,Shymkent,Accessories,City,5662,2.61
+SIM00216,2026-02-12,threshold_below,Shymkent,Sports goods,City,3330,2.24
+SIM00423,2026-06-22,threshold_below,Almaty,Sports goods,City,4724,4.84
+SIM00024,2026-05-23,threshold_below,Almaty,Home goods,City,4152,0.83
+SIM01817,2026-06-12,route_national,Almaty,Small appliances,Kazakhstan,21108,13.88
+SIM01262,2026-05-29,route_city,Astana,Sports goods,City,23462,13.15
+SIM01278,2026-02-09,route_city,Astana,Sports goods,City,21820,5.91
+SIM02009,2026-04-01,route_national,Astana,Home goods,Kazakhstan,21834,14.78
+SIM00169,2026-03-01,threshold_below,Shymkent,Sports goods,City,3277,1.1
+SIM00132,2026-02-27,threshold_below,Shymkent,Home goods,City,3524,0.88
+SIM00551,2026-04-03,threshold_below,Astana,Accessories,City,3850,3.34
+SIM00011,2026-01-27,threshold_below,Astana,Accessories,City,3859,4.34
+SIM00191,2026-06-26,threshold_below,Almaty,Accessories,City,3373,3.23
+SIM00591,2026-01-10,threshold_below,Almaty,Sports goods,City,4760,1.02
+SIM01872,2026-04-02,route_national,Astana,Sports goods,Kazakhstan,11529,6.54
+SIM01245,2026-04-10,route_city,Shymkent,Sports goods,City,24152,7.61
+SIM00111,2026-05-17,threshold_below,Almaty,Accessories,City,4364,0.66
+SIM01036,10.05.2026,threshold_above,Almaty,Accessories,City,5708,1.58
+SIM01242,2026-02-10,route_city,Almaty,Small appliances,City,23090,14.82
+SIM02128,2026-01-21,route_national,Astana,Small appliances,Kazakhstan,14049,9.67
+SIM01698,2026-04-19,route_city,Astana,Sports goods,City,12968,8.15
+SIM00722,2026-05-23,threshold_above,Shymkent,Accessories,City,6056,3.81
+SIM02017,2026-06-09,route_national,Shymkent,Small appliances,Kazakhstan,22181,10.39
+SIM00301,2026-02-28,threshold_below,Almaty,Sports goods,City,3195,0.43
+SIM01431,2026-05-16,route_city,Almaty,Small appliances,City,14582,5.65
+SIM00796,2026-04-14,threshold_above,Astana,Sports goods,City,6013,0.72
+SIM01524,2026-04-19,route_city,Astana,Small appliances,City,10392,14.75
+SIM01731,2026-01-06,route_city,Almaty,Small appliances,City,15185,14.75
+SIM01071,2026-06-05,threshold_above,Shymkent,Home goods,City,6891,2.06
+SIM00222,2026-01-17,threshold_below,Astana,Accessories,City,3452,0.34
+SIM00865,2026-03-30,threshold_above,Astana,Sports goods,City,6203,2.84
+SIM00731,2026-05-09,threshold_above,Shymkent,Accessories,City,5684,3.88
+SIM02339,2026-04-01,route_national,Shymkent,Home goods,Kazakhstan,24063,12.34
+SIM01539,2026-03-26,route_city,Shymkent,Sports goods,City,29370,5.35
+SIM00799,2026-01-21,threshold_above,Almaty,Sports goods,City,6175,3.77
+SIM02088,2026-02-16,route_national,Almaty,Sports goods,Kazakhstan,16368,7.2
+SIM00051,2026-02-09,threshold_below,Almaty,Sports goods,City,4889,2.41
+SIM01948,2026-06-09,route_national,Astana,Home goods,Kazakhstan,10176,8.73
+SIM00590,2026-06-09,threshold_below,Shymkent,Accessories,City,4 862 KZT,2.34
+SIM02270,2026-01-17,route_national,Almaty,Home goods,Kazakhstan,15190,13.89
+SIM00185,2026-02-11,threshold_below,Astana,Home goods,City,3380,2.34
+SIM00859,2026-01-05,threshold_above,Almaty,Accessories,City,6218,0.42
+SIM01239,2026-05-05,route_city,Astana,Sports goods,City,24911,14.38
+SIM01792,2026-02-17,route_city,Almaty,Home goods,City,13047,9.24
+SIM00069,2026-06-28,threshold_below,Shymkent,Sports goods,City,4777,0.45
+SIM00166,2026-05-07,threshold_below,Shymkent,Sports goods,City,4441,0.89
+SIM02294,2026-04-17,route_national,Shymkent,Small appliances,Kazakhstan,25632,8.56
+SIM00492,2026-01-01,threshold_below,Astana,Sports goods,City,4736,1.06
+SIM01624,2026-01-09,route_city,Shymkent,Sports goods,City,16566,9.28
+SIM01007,2026-01-28,threshold_above,Astana,Home goods,City,6963,4.2
+SIM01791,2026-04-23,route_city, astana ,Home goods,City,28125,7.56
+SIM00615,2026-05-27,threshold_above,Shymkent,Accessories,City,6380,3.56
+SIM01826,2026-04-16,route_national,Astana,Home goods,Kazakhstan,19674,11.13
+SIM01066,2026-01-12,threshold_above,Astana,Sports goods,City,5309,4.23
+SIM02192,2026-06-09,route_national,Shymkent,Sports goods,Kazakhstan,28147,6.52
+SIM00546,2026-06-14,threshold_below,Astana,Home goods,City,4775,1.21
+SIM01900,2026-02-01,route_national,Almaty,Small appliances,Kazakhstan,27220,11.72
+SIM02370,2026-05-15,route_national,Astana,Sports goods,Kazakhstan,15535,"8,39 kg"
+SIM01967,2026-02-10,route_national,Shymkent,Sports goods,Kazakhstan,20004,7.28
+SIM00225,2026-04-30,threshold_below,Shymkent,Accessories,City,4763,1.11
+SIM00499,2026-06-15,threshold_below,Almaty,Sports goods,City,3167,3.18
+SIM01312,2026-03-28,route_city,Astana,Home goods,City,24284,14.67
+SIM00584,2026-04-28,threshold_below,Almaty,Home goods,City,3721,0.63
+SIM02158,2026-02-18,route_national,Almaty,Sports goods,Kazakhstan,22286,6.85
+SIM01085,2026-05-05,threshold_above,Almaty,Home goods,City,5703,0.28
+SIM00362,2026-06-17,threshold_below,Astana,Accessories,City,4817,1.5
+SIM01399,2026-04-02,route_city,Shymkent,Sports goods,City,14471,11.98
+SIM02144,2026-01-25,route_national,Shymkent,Home goods,Kazakhstan,13951,12.18
+SIM02198,2026-02-14,route_national,Almaty,Small appliances,Kazakhstan,12555,12.04
+SIM01095,2026-03-05,threshold_above,Astana,Sports goods,City,6831,2.32
+SIM01203,2026-06-05,route_city,Almaty,Sports goods,City,24068,7.74
+SIM00207,2026-04-16,threshold_below,Astana,Accessories,City,4299,2.73
+SIM00913,2026-03-28,threshold_above,Almaty,Sports goods,City,5649,0.94
+SIM00627,2026-04-28,threshold_above,Almaty,Home goods,City,6455,1.32
+SIM00077,2026-06-20,threshold_below,Almaty,Home goods,City,3033,1.96
+SIM02073,2026-06-14,route_national, astana ,Small appliances,Kazakhstan,20614,12.13
+SIM00438,2026-04-25,threshold_below,Almaty,Accessories,City,4273,3.11
+SIM01182,2026-03-07,threshold_above,Astana,Sports goods,City,6612,4.08
+SIM01108,2026-04-16,threshold_above,Almaty,Accessories,City,5704,2.69
+SIM00556,2026-06-04,threshold_below,Shymkent,Home goods,City,3872,4.38
+SIM02185,2026-01-27,route_national,Almaty,Small appliances,Kazakhstan,10861,"8,76 kg"
+SIM01692,2026-01-01,route_city,Astana,Home goods,City,15851,12.14
+SIM00813,2026-06-14,threshold_above,Astana,Accessories,City,6360,3.9
+SIM00699,2026-05-13,threshold_above,Shymkent,Accessories,City,5712,4.07
+SIM00264,2026-02-16,threshold_below,Astana,Accessories,City,3088,4.75
+SIM01351,2026-03-10,route_city,Astana,Small appliances,City,17059,12.49
+SIM01556,2026-01-04,route_city, astana ,Sports goods,City,22129,"14,62 kg"
+SIM01348,2026-03-01,route_city,Astana,Small appliances,City,17488,5.96
+SIM00730,2026-06-08,threshold_above,Astana,Home goods,City,5071,2.36
+SIM01901,2026-02-28,route_national,Shymkent,Home goods,Kazakhstan,14563,13.01
+SIM00881,2026-06-26,threshold_above,Shymkent,Home goods,City,6207,1.43
+SIM01140,2026-02-26,threshold_above,Almaty,Sports goods,City,6533,0.55
+SIM00307,2026-06-16,threshold_below,Astana,Accessories,City,4456,2.28
+SIM01017,2026-02-16,threshold_above,Almaty,Accessories,City,5732,3.13
+SIM01652,2026-02-09,route_city,Shymkent,Sports goods,City,13030,6.38
+SIM02124,2026-04-09,route_national,Shymkent,Home goods,Kazakhstan,15631,8.1
+SIM00955,2026-03-28,threshold_above,Almaty,Sports goods,City,5977,1.45
+SIM01905,2026-03-29,route_national,Almaty,Small appliances,Kazakhstan,17701,11.29
+SIM00792,2026-06-08,threshold_above,Astana,Sports goods,City,6864,4.54
+SIM00735,03.01.2026,threshold_above,Almaty,Accessories,City,5066,2.82
+SIM00683,2026-03-25,threshold_above,Shymkent,Home goods,City,6 212 KZT,1.12
+SIM01689,2026-02-08,route_city,Astana,Sports goods,City,18254,12.69
+SIM00278,2026-06-19,threshold_below,Shymkent,Home goods,City,4369,4.43
+SIM02243,2026-06-27,route_national,Astana,Sports goods,Kazakhstan,24809,13.7
+SIM00934,2026-01-20,threshold_above,Shymkent,Accessories,City,6579,2.19
+SIM01907,2026-05-13,route_national,Astana,Small appliances,Kazakhstan,11543,13.62
+SIM00863,2026-05-05,threshold_above,Astana,Sports goods,City,5249,3.05
+SIM01600,2026-05-19,route_city,Shymkent,Small appliances,City,22122,14.82
+SIM02058,2026-03-04,route_national,Astana,Sports goods,Kazakhstan,25143,6.32
+SIM00899,2026-05-02,threshold_above,Almaty,Home goods,City,6540,4.18
+SIM01745,2026-03-10,route_city,Shymkent,Small appliances,City,26726,8.81
+SIM01147,2026-01-28,threshold_above,Shymkent,Accessories,City,6972,0.43
+SIM00201,2026-06-13,threshold_below,Astana,Accessories,City,4507,4.74
+SIM00791,2026-03-05,threshold_above,Almaty,Accessories,City,6952,0.5
+SIM01455,2026-04-04,route_city,Shymkent,Small appliances,City,10923,8.09
+SIM01535,2026-04-19,route_city,Almaty,Small appliances,City,14583,8.07
+SIM01564,2026-05-13,route_city,Shymkent,Sports goods,City,17254,14.25
+SIM01937,2026-01-22,route_national,Astana,Home goods,Kazakhstan,20780,9.7
+SIM01764,2026-04-10,route_city,Almaty,Home goods,City,26885,11.23
+SIM02376,2026-03-23,route_national,Almaty,Sports goods,Kazakhstan,13725,12.92
+SIM00195,2026-02-26,threshold_below,Almaty,Sports goods,City,3532,1.74
+SIM00056,2026-01-30,threshold_below,Shymkent,Sports goods,City,3578,1.61
+SIM02217,2026-01-26,route_national,Almaty,Home goods, казахстан ,12897,13.27
+SIM01209,2026-06-10,route_city,Astana,Small appliances,City,27392,11.86
+SIM01181,2026-01-24,threshold_above,Astana,Accessories,City,5384,0.69
+SIM00740,2026-06-10,threshold_above,Astana,Accessories,City,5622,1.05
+SIM00483,2026-05-17,threshold_below,Astana,Home goods,City,3062,"4,52 kg"
+SIM00949,2026-01-04,threshold_above,Almaty,Accessories,City,6578,2.35
+SIM00550,2026-05-03,threshold_below,Astana,Sports goods,City,3571,2.8
+SIM00208,2026-01-21,threshold_below,Almaty,Accessories, город ,4980,2.34
+SIM00021,2026-02-08,threshold_below,Shymkent,Sports goods,City,3379,4.46
+SIM00784,2026-05-14,threshold_above,Almaty,Accessories,City,6742,4.66
+SIM00261,2026-02-26,threshold_below,Almaty,Home goods,City,4837,"3,98 kg"
+SIM01468,2026-06-11,route_city,Astana,Home goods,City,13909,8.42
+SIM00660,2026-06-02,threshold_above,Almaty,Sports goods,City,6041,0.66
+SIM01759,2026-02-10,route_city,Shymkent,Small appliances,City,27541,10.55
+SIM00419,2026-04-04,threshold_below,Astana,Home goods,City,3226,3.05
+SIM00036,2026-01-08,threshold_below,Shymkent,Accessories,City,4623,3.1
+SIM00286,2026-05-03,threshold_below,Shymkent,Home goods,City,3258,1.79
+SIM01729,2026-02-12,route_city,Almaty,Home goods,City,28036,10.89
+SIM00678,2026-01-29,threshold_above,Almaty,Home goods,City,6763,1.4
+SIM00583,2026-01-11,threshold_below,Shymkent,Accessories,City,3759,2.85
+SIM01756,2026-06-05,route_city,Shymkent,Sports goods,City,25695,13.33
+SIM00656,2026-02-15,threshold_above,Shymkent,Accessories,City,5567,3.69
+SIM00209,2026-05-01,threshold_below,Almaty,Home goods,City,4263,3.04
+SIM02203,2026-04-20,route_national,Astana,Sports goods,Kazakhstan,23940,14.18
+SIM00310,2026-05-31,threshold_below,Astana,Home goods,City,4191,1.79
+SIM00586,2026-06-26,threshold_below,Astana,Accessories,City,4808,2.89
+SIM01532,2026-01-19,route_city,Astana,Sports goods,City,12019,12.36
+SIM01091,2026-05-04,threshold_above,Almaty,Sports goods,City,6885,1.63
+SIM01062,2026-01-22,threshold_above,Shymkent,Home goods,City,6083,4.3
+SIM00498,2026-03-14,threshold_below,Almaty,Home goods,City,3000,2.95
+SIM00322,2026-03-25,threshold_below,Almaty,Accessories,City,4369,4.58
+SIM02184,2026-05-29,route_national,Almaty,Small appliances,Kazakhstan,28643,9.98
+SIM00283,2026-02-09,threshold_below,Shymkent,Sports goods,City,4271,2.96
+SIM01039,2026-02-24,threshold_above, astana ,Sports goods,City,5755,2.06
+SIM00861,2026-06-21,threshold_above,Astana,Home goods,City,6837,2.96
+SIM00368,2026-04-23,threshold_below,Almaty,Accessories,City,3731,2.37
+SIM02227,2026-01-27,route_national,Shymkent,Home goods,Kazakhstan,11813,8.2
+SIM00707,2026-03-14,threshold_above,Almaty,Sports goods,City,5537,1.8
+SIM00501,2026-04-29,threshold_below,Astana,Sports goods,City,4945,1.68
+SIM01343,2026-02-18,route_city,Almaty,Sports goods,City,14502,10.38
+SIM02279,2026-01-23,route_national,Shymkent,Sports goods,Kazakhstan,24558,11.84
+SIM01092,2026-03-26,threshold_above,Astana,Home goods,City,5347,3.82
+SIM00560,2026-05-15,threshold_below,Astana,Sports goods,City,3328,3.04
+SIM01697,2026-04-08,route_city, almaty ,Sports goods,City,26246,12.45
+SIM01796,2026-04-15,route_city,Astana,Small appliances,City,26317,6.29
+SIM01339,2026-03-15,route_city,Almaty,Sports goods,City,29311,8.45
+SIM01925,2026-03-21,route_national,Shymkent,Sports goods,Kazakhstan,27713,7.3
+SIM00071,2026-05-20,threshold_below,Shymkent,Sports goods,City,3106,4.27
+SIM02106,2026-02-05,route_national,Shymkent,Home goods,Kazakhstan,20091,11.35
+SIM00223,2026-04-28,threshold_below,Almaty,Accessories,City,3393,3.68
+SIM00009,2026-03-27,threshold_below,Astana,Home goods,City,3664,4.65
+SIM00182,2026-05-31,threshold_below,Shymkent,Home goods,City,3753,1.67
+SIM00361,2026-03-08,threshold_below,Shymkent,Accessories,City,4686,3.56
+SIM00223,2026-04-28,threshold_below,Almaty,Accessories,City,3393,3.68
+SIM01578,2026-04-21,route_city,Shymkent,Sports goods,City,20651,14.42
+SIM00441,2026-06-08,threshold_below,Astana,Sports goods,City,3402,4.19
+SIM01518,2026-02-09,route_city,Astana,Sports goods,City,18232,13.25
+SIM01536,2026-04-25,route_city,Shymkent,Home goods,City,20720,5.52
+SIM01405,2026-02-01,route_city,Shymkent,Sports goods,City,24799,10.01
+SIM00689,2026-01-31,threshold_above,Almaty,Accessories,City,6904,2.53
+SIM00231,2026-01-03,threshold_below,Astana,Accessories,City,3166,3.2
+SIM02374,2026-02-23,route_national,Shymkent,Home goods,Kazakhstan,21354,9.14
+SIM01105,2026-06-06,threshold_above,Astana,Sports goods,City,6448,4.35
+SIM01978,2026-02-24,route_national,Shymkent,Small appliances,Kazakhstan,26710,11.51
+SIM01241,2026-01-12,route_city,Shymkent,Small appliances,City,25 243 KZT,6.15
+SIM00210,2026-04-10,threshold_below,Astana,Sports goods,City,3894,1.12
+SIM01802,2026-06-27,route_national,Almaty,Sports goods,Kazakhstan,12424,5.34
+SIM00154,2026-04-08,threshold_below,Almaty,Accessories,City,4156,0.94
+SIM01512,2026-02-05,route_city,Astana,Home goods,City,25423,14.04
+SIM00123,2026-03-04,threshold_below,Astana,Home goods,City,3225,4.26
+SIM02029,2026-05-02,route_national,Almaty,Home goods,Kazakhstan,12607,13.52
+SIM02129,2026-04-15,route_national,Astana,Small appliances,Kazakhstan,17212,13.93
+SIM00613,2026-06-22,threshold_above,Shymkent,Sports goods,City,6279,0.71
+SIM01705,2026-06-07,route_city,Almaty,Small appliances,City,17937,6.98
+SIM00096,2026-01-12,threshold_below,Shymkent,Accessories,City,4810,4.37
+SIM00987,2026-04-29,threshold_above,Almaty,Accessories, город ,6913,3.51
+SIM00819,2026-06-18,threshold_above,Almaty,Sports goods,City,5145,3.82
+SIM01251,09.03.2026,route_city,Astana,Small appliances,City,26046,14.38
+SIM01889,2026-05-21,route_national,Almaty,Sports goods, казахстан ,23344,"11,1 kg"
+SIM02031,2026-06-25,route_national,Shymkent,Home goods,Kazakhstan,28487,7.42
+SIM01703,2026-02-18,route_city,Astana,Home goods,City,11651,9.02
+SIM00940,2026-04-26,threshold_above,Astana,Sports goods,City,6787,3.03
+SIM01169,2026-05-21,threshold_above,Astana,Home goods,City,5173,0.52
+SIM00385,2026-04-23,threshold_below,Astana,Sports goods,City,4721,2.1
+SIM01837,2026-06-02,route_national,Shymkent,Home goods,Kazakhstan,13063,11.99
+SIM01695,2026-02-28,route_city,Almaty,Sports goods,City,21023,12.39
+SIM02191,2026-03-30,route_national,Almaty,Home goods,Kazakhstan,25320,6.12
+SIM00332,2026-03-18,threshold_below,Astana,Sports goods,City,3713,1.46
+SIM01883,2026-05-02,route_national,Astana,Home goods,Kazakhstan,10746,10.24
+SIM01691,2026-03-25,route_city,Almaty,Sports goods,City,18635,12.01
+SIM01661,2026-02-01,route_city,Shymkent,Home goods,City,16277,11.82
+SIM01933,2026-03-02,route_national,Astana,Home goods,Kazakhstan,20407,10.05
+SIM01272,2026-06-20,route_city,Shymkent,Small appliances,City,12 785 KZT,9.73
+SIM00437,2026-05-22,threshold_below,Shymkent,Accessories,City,3104,1.3
+SIM01459,2026-05-18,route_city,Astana,Small appliances,City,26077,12.38
+SIM02101,2026-01-04,route_national,Shymkent,Small appliances,Kazakhstan,17815,5.34
+SIM01447,2026-03-13,route_city,Almaty,Home goods,City,22223,7.42
+SIM01590,2026-02-17,route_city,Almaty,Sports goods,City,11058,9.78
+SIM02244,2026-03-29,route_national,Shymkent,Sports goods,Kazakhstan,23019,12.36
+SIM00196,2026-05-20,threshold_below,Astana,Accessories,City,3590,0.46
+SIM01876,2026-03-16,route_national,Almaty,Sports goods,Kazakhstan,22103,13.13
+SIM01957,2026-02-05,route_national,Almaty,Small appliances,Kazakhstan,16183,5.18
+SIM02229,2026-02-19,route_national,Astana,Sports goods,Kazakhstan,28792,11.69
+SIM00179,2026-06-13,threshold_below,Astana,Home goods,City,3514,4.13
+SIM01798,2026-05-21,route_city,Almaty,Home goods,City,24420,8.02
+SIM00372,2026-01-28,threshold_below,Astana,Accessories, город ,4342,"4,59 kg"
+SIM00211,2026-05-23,threshold_below,Astana,Home goods,City,4064,3.92
+SIM01767,12.05.2026,route_city,Almaty,Small appliances,City,22990,10.48
+SIM00143,2026-06-09,threshold_below,Astana,Home goods,City,4621,3.58
+SIM01360,2026-01-14,route_city,Astana,Small appliances,City,10995,6.22
+SIM01712,2026-04-19,route_city,Shymkent,Small appliances,City,14690,8.82
+SIM01744,2026-03-20,route_city, almaty ,Home goods,City,15981,14.36
+SIM01859,2026-05-19,route_national,Almaty,Sports goods,Kazakhstan,11036,7.99
+SIM02208,2026-05-15,route_national,Almaty,Home goods,Kazakhstan,27060,11.03
+SIM01966,2026-05-13,route_national,Astana,Sports goods,Kazakhstan,10847,7.68
+SIM01086,2026-05-30,threshold_above, almaty ,Accessories,City,5 336 KZT,1.88
+SIM01747,2026-02-18,route_city,Almaty,Sports goods,City,14082,6.5
+SIM01230,2026-04-11,route_city,Almaty,Home goods,City,20167,13.72
+SIM00568,2026-04-12,threshold_below,Astana,Sports goods,City,4710,0.52
+SIM02164,2026-06-12,route_national,Astana,Sports goods,Kazakhstan,20711,10.77
+SIM01229,2026-03-15,route_city,Shymkent,Small appliances,City,13309,5.08
+SIM02341,2026-05-27,route_national,Shymkent,Sports goods,Kazakhstan,12451,8.74
+SIM00211,2026-05-23,threshold_below,Astana,Home goods,City,4064,3.92
+SIM02050,2026-04-22,route_national,Almaty,Home goods,Kazakhstan,10508,9.33
+SIM01857,2026-06-09,route_national,Shymkent,Small appliances,Kazakhstan,26162,14.58
+SIM02397,2026-05-06,route_national,Astana,Home goods,Kazakhstan,27811,14.6
+SIM00098,2026-05-08,threshold_below,Shymkent,Accessories,City,3372,2.97
+SIM02329,2026-03-17,route_national,Almaty,Home goods,Kazakhstan,15859,9.07
+SIM02246,2026-05-25,route_national,Almaty,Small appliances,Kazakhstan,21732,7.8
+SIM01265,2026-01-01,route_city,Almaty,Small appliances,City,29089,12.39
+SIM00421,2026-01-01,threshold_below,Astana,Home goods,City,3327,2.26
+SIM00025,2026-04-01,threshold_below,Shymkent,Accessories,City,3988,4.02
+SIM01517,2026-03-17,route_city,Shymkent,Home goods,City,29969,12.29
+SIM01666,2026-01-21,route_city,Almaty,Home goods,City,28732,9.07
+SIM00522,2026-03-12,threshold_below, almaty ,Sports goods,City,3977,3.41
+SIM02237,2026-06-23,route_national,Shymkent,Small appliances,Kazakhstan,26072,9.41
+SIM01946,2026-01-11,route_national,Astana,Small appliances,Kazakhstan,22968,8.62
+SIM00204,2026-01-23,threshold_below,Astana,Accessories,City,4980,3.12
+SIM01434,2026-04-30,route_city,Almaty,Sports goods,City,11809,11.79
+SIM02026,2026-01-30,route_national, astana ,Home goods,Kazakhstan,13873,11.57
+SIM02077,2026-04-06,route_national,Astana,Home goods,Kazakhstan,18503,9.67
+SIM02051,2026-03-10,route_national,Astana,Sports goods,Kazakhstan,18148,7.17
+SIM02176,2026-03-10,route_national,Almaty,Small appliances, казахстан ,26149,8.59
+SIM02387,2026-06-07,route_national,Shymkent,Sports goods,Kazakhstan,15140,14.67
+SIM00653,2026-02-27,threshold_above,Shymkent,Sports goods,City,5734,2.47
+SIM01305,2026-02-13,route_city,Almaty,Home goods,City,29090,9.21
+SIM02064,2026-02-11,route_national,Almaty,Sports goods,Kazakhstan,26236,12.05
+SIM00632,2026-05-18,threshold_above,Almaty,Sports goods,City,6344,3.48
+SIM02010,2026-02-25,route_national,Astana,Small appliances,Kazakhstan,11987,14.33
+SIM01188,2026-01-10,threshold_above,Astana,Sports goods,City,5266,3.98
+SIM00938,2026-06-12,threshold_above,Shymkent,Home goods,City,5924,0.97
+SIM00958,2026-04-03,threshold_above,Astana,Accessories,City,5528,2.28
+SIM00346,2026-01-15,threshold_below,Almaty,Accessories,City,3831,1.07
+SIM00817,2026-04-07,threshold_above,Shymkent,Sports goods,City,5249,3.51
+SIM00723,2026-01-03,threshold_above,Astana,Accessories,City,5613,2.98
+SIM02008,2026-03-20,route_national,Shymkent,Small appliances,Kazakhstan,25337,6.9
+SIM01936,2026-06-15,route_national,Astana,Small appliances,Kazakhstan,10876,9.87
+SIM00155,2026-03-19,threshold_below,Almaty,Sports goods,City,3180,2.36
+SIM02218,2026-06-04,route_national,Shymkent,Home goods,Kazakhstan,24040,9.15
+SIM00721,2026-03-20,threshold_above,Almaty,Accessories,City,6220,2.51
+SIM01694,2026-02-01,route_city,Astana,Small appliances,City,16701,9.9
+SIM01831,2026-05-11,route_national,Astana,Sports goods,Kazakhstan,12269,12.86
+SIM00190,2026-02-02,threshold_below,Shymkent,Accessories,City,4219,0.37
+SIM00127,2026-02-26,threshold_below,Astana,Sports goods,City,3349,1.57
+SIM01467,2026-01-14,route_city,Almaty,Home goods,City,14336,9.24
+SIM00422,2026-01-13,threshold_below,Shymkent,Home goods,City,3365,0.9
+SIM00842,2026-06-07,threshold_above,Almaty,Home goods,City,5165,4.09
+SIM00267,2026-02-10,threshold_below,Astana,Home goods,City,3057,0.36
+SIM01908,2026-01-31,route_national,Almaty,Small appliances,Kazakhstan,29691,6.17
+SIM01021,2026-01-16,threshold_above,Almaty,Accessories,City,6233,4.8
+SIM01501,2026-04-17,route_city,Shymkent,Sports goods,City,26923,5.13
+SIM00738,2026-01-07,threshold_above,Astana,Home goods,City,6673,0.57
+SIM01155,2026-01-20,threshold_above,Astana,Sports goods,City,6996,1.23
+SIM01618,2026-04-21,route_city,Almaty,Small appliances,City,15370,5.03
+SIM01616,2026-04-30,route_city,Almaty,Small appliances,City,26201,5.96
+SIM00037,2026-06-19,threshold_below,Astana,Sports goods,City,4649,4.38
+SIM00713,2026-03-07,threshold_above,Shymkent,Accessories,City,5082,0.36
+SIM01005,2026-05-23,threshold_above,Astana,Home goods,City,6650,0.82
+SIM01715,2026-02-14,route_city,Shymkent,Home goods,City,18603,8.88
+SIM00156,2026-01-30,threshold_below,Shymkent,Home goods,City,4 791 KZT,4.02
+SIM00932,2026-05-12,threshold_above,Shymkent,Sports goods,City,5346,1.56
+SIM00901,2026-02-23,threshold_above,Shymkent,Sports goods,City,5859,1.81
+BAD005,2026-05-01,threshold_below,Almaty,Sports goods,City,4931,-2
+SIM00079,2026-06-08,threshold_below,Shymkent,Home goods,City,3286,3.02
+SIM02153,2026-06-14,route_national,Shymkent,Home goods,Kazakhstan,17746,5.25
+SIM02366,2026-06-02,route_national,Almaty,Sports goods,Kazakhstan,27457,11.73
+SIM01881,2026-03-20,route_national,Astana,Small appliances,Kazakhstan,12000,10.4
+SIM00375,2026-02-18,threshold_below,Shymkent,Sports goods,City,4938,0.73
+SIM00403,2026-02-25,threshold_below,Astana,Home goods,City,4937,4.89
+SIM00197,2026-01-07,threshold_below,Astana,Accessories,City,4104,0.61
+SIM00389,2026-03-14,threshold_below,Astana,Sports goods,City,4606,3.51
+SIM00918,2026-03-19,threshold_above,Shymkent,Accessories,City,6457,1.45
+SIM00780,2026-04-10,threshold_above,Almaty,Sports goods,City,5270,1.41
+SIM00178,2026-01-08,threshold_below,Astana,Sports goods,City,3485,3.69
+SIM01402,2026-03-15,route_city,Almaty,Sports goods,City,20327,5.43
+SIM01988,2026-02-19,route_national,Shymkent,Sports goods,Kazakhstan,21023,14.1
+SIM00544,2026-02-27,threshold_below,Almaty,Home goods,City,4976,0.88
+SIM01084,2026-02-25,threshold_above,Astana,Accessories,City,5868,3.48
+SIM00638,2026-03-04,threshold_above,Shymkent,Home goods,City,6087,2.33
+SIM01585,2026-04-22,route_city,Shymkent,Small appliances,City,16813,7.42
+SIM02090,2026-01-05,route_national,Almaty,Small appliances,Kazakhstan,25511,10.7
+SIM00413,2026-02-13,threshold_below,Shymkent,Accessories, город ,4264,1.56
+SIM01558,2026-06-26,route_city,Shymkent,Small appliances,City,19044,6.46
+SIM01303,2026-02-09,route_city,Shymkent,Home goods,City,13 368 KZT,5.97
+SIM01425,2026-06-28,route_city,Astana,Small appliances,City,10854,13.24
+SIM01186,2026-04-01,threshold_above,Almaty,Home goods,City,5956,"1,04 kg"
+SIM01250,2026-02-13,route_city,Shymkent,Sports goods,City,13477,10.83
+SIM00625,2026-05-25,threshold_above,Astana,Sports goods,City,5356,0.72
+SIM02047,2026-03-19,route_national,Shymkent,Small appliances,Kazakhstan,12 725 KZT,10.4
+SIM01750,2026-02-19,route_city,Almaty,Small appliances,City,13072,14.29
+SIM01486,2026-05-21,route_city,Shymkent,Small appliances,City,15263,6.32
+SIM00960,2026-04-02,threshold_above,Almaty,Accessories,City,6194,0.79
+SIM00099,2026-04-17,threshold_below, shymkent ,Sports goods,City,4993,3.23
+SIM00141,2026-04-05,threshold_below,Almaty,Accessories,City,3688,1.35
+SIM02057,2026-01-07,route_national,Almaty,Home goods,Kazakhstan,26241,11.29
+SIM02195,2026-02-07,route_national,Shymkent,Sports goods,Kazakhstan,18818,14.76
+SIM00939,2026-04-24,threshold_above,Astana,Home goods,City,5453,1.72
+SIM02193,2026-01-25,route_national,Astana,Small appliances,Kazakhstan,17869,6.75
+SIM01839,2026-03-09,route_national,Almaty,Sports goods,Kazakhstan,26676,8.69
+SIM01053,2026-06-16,threshold_above,Shymkent,Home goods,City,5817,3.32
+SIM00876,2026-02-05,threshold_above,Shymkent,Sports goods,City,6469,0.59
+SIM00054,2026-02-15,threshold_below,Almaty,Accessories,City,4322,3.39
+SIM01771,2026-02-28,route_city,Almaty,Small appliances,City,28637,11.21
+SIM00067,2026-03-31,threshold_below,Astana,Home goods,City,4947,2.79
+SIM01923,2026-01-08,route_national,Astana,Small appliances,Kazakhstan,12 405 KZT,13.84
+SIM01621,2026-02-18,route_city,Shymkent,Home goods,City,26290,10.71
+SIM02039,2026-03-10,route_national,Almaty,Sports goods,Kazakhstan,22093,12.61
+SIM01078,2026-05-14,threshold_above,Astana,Accessories,City,5931,0.55
+SIM01940,2026-04-16,route_national,Astana,Small appliances,Kazakhstan,13457,11.92
+SIM02011,2026-01-25,route_national,Almaty,Small appliances,Kazakhstan,11672,8.38
+SIM00966,2026-03-21,threshold_above,Astana,Sports goods,City,6683,0.72
+SIM02165,2026-02-09,route_national,Astana,Home goods,Kazakhstan,11199,5.37
+SIM01291,2026-05-02,route_city,Almaty,Home goods,City,21164,10.93
+SIM02079,2026-01-03,route_national,Astana,Small appliances,Kazakhstan,25214,9.7
+SIM01352,2026-05-03,route_city,Almaty,Sports goods,City,25305,10.47
+SIM00894,2026-06-08,threshold_above,Shymkent,Home goods,City,6630,3.82
+SIM02263,2026-05-21,route_national,Astana,Home goods,Kazakhstan,22137,10.72
+SIM00628,2026-01-17,threshold_above,Shymkent,Accessories,City,5940,1.2
+SIM00996,2026-05-18,threshold_above,Almaty,Accessories,City,5995,3.21
+SIM01280,2026-04-06,route_city,Almaty,Sports goods,City,16512,5.51
+SIM02183,2026-06-07,route_national,Almaty,Home goods,Kazakhstan,20291,10.84
+SIM00088,2026-03-07,threshold_below,Astana,Sports goods,City,4081,3.48
+SIM00039,2026-03-26,threshold_below,Astana,Sports goods,City,3843,"1,16 kg"
+SIM02300,2026-06-29,route_national,Astana,Small appliances,Kazakhstan,23662,7.11
+SIM01020,2026-01-17,threshold_above,Almaty,Sports goods,City,6588,2.5
+SIM00323,2026-05-05,threshold_below,Almaty,Home goods,City,4248,1.52
+SIM01480,2026-05-04,route_city,Shymkent,Home goods,City,20461,9.09
+SIM01801,2026-04-06,route_national,Almaty,Home goods,Kazakhstan,20916,11.78
+SIM00635,2026-03-07,threshold_above,Astana,Accessories,City,6332,2.29
+SIM00281,2026-01-02,threshold_below,Almaty,Home goods,City,3468,1.15
+SIM00999,2026-06-27,threshold_above,Astana,Accessories,City,5000,3.77
+SIM01210,2026-03-21,route_city,Astana,Sports goods,City,26 321 KZT,11.06
+SIM00087,2026-03-20,threshold_below,Astana,Home goods,City,4189,4.22
+SIM01587,2026-05-10,route_city,Shymkent,Home goods,City,16812,6.06
+SIM00220,2026-05-15,threshold_below,Shymkent,Sports goods,City,3726,4.16
+SIM01870,2026-03-06,route_national,Astana,Home goods,Kazakhstan,17206,6.79
+SIM00134,2026-04-04,threshold_below,Shymkent,Sports goods,City,3282,2.36
+SIM00962,2026-01-08,threshold_above,Almaty,Accessories,City,5 765 KZT,0.61
+SIM01218,2026-03-19,route_city,Shymkent,Sports goods,City,12652,6.66
+SIM01372,2026-01-18,route_city,Almaty,Home goods,City,16082,13.37
+SIM00767,2026-03-15,threshold_above,Shymkent,Accessories,City,5236,1.61
+SIM01426,2026-01-26,route_city,Shymkent,Home goods,City,25253,12.07
+SIM00729,2026-03-08,threshold_above,Almaty,Home goods,City,6597,1.3
+SIM01035,2026-03-11,threshold_above,Astana,Accessories,City,5450,4.32
+SIM02266,2026-02-11,route_national,Shymkent,Home goods,Kazakhstan,28021,12.85
+SIM00490,2026-06-26,threshold_below,Almaty,Accessories,City,4977,2.79
+SIM00923,2026-02-17,threshold_above,Almaty,Sports goods,City,6575,3.97
+SIM01511,2026-01-03,route_city,Almaty,Sports goods,City,29906,14.83
+SIM00839,2026-06-16,threshold_above,Shymkent,Accessories,City,5040,2.46
+SIM00717,2026-04-04,threshold_above,Almaty,Accessories,City,5368,3.63
+SIM01579,2026-06-19,route_city,Astana,Sports goods,City,12981,7.13
+SIM00387,2026-05-07,threshold_below,Almaty,Home goods,City,4838,3.46
+SIM00609,2026-01-13,threshold_above,Astana,Sports goods,City,6724,0.7
+SIM01723,2026-06-05,route_city,Almaty,Sports goods,City,23601,14.44
+SIM00652,2026-05-16,threshold_above,Astana,Home goods,City,6 235 KZT,2.45
+SIM00105,2026-04-04,threshold_below,Shymkent,Accessories,City,3417,1.27
+SIM00073,2026-03-03,threshold_below,Shymkent,Accessories,City,3076,3.35
+SIM01235,2026-04-15,route_city,Shymkent,Small appliances,City,15893,14.64
+SIM01538,2026-06-12,route_city,Shymkent,Small appliances,City,18115,6.4
+SIM00458,2026-01-10,threshold_below,Almaty,Accessories,City,3554,0.82
+SIM01317,2026-06-26,route_city,Almaty,Sports goods,City,25939,13.38
+SIM01888,2026-04-03,route_national,Astana,Sports goods,Kazakhstan,16155,8.61
+SIM01482,2026-02-03,route_city,Almaty,Small appliances,City,12287,"10,21 kg"
+SIM01079,01.04.2026,threshold_above,Almaty,Home goods,City,6842,4.31
+SIM00704,2026-01-30,threshold_above,Almaty,Home goods,City,6706,2.17
+SIM00629,2026-04-21,threshold_above,Shymkent,Home goods,City,5218,4.0
+SIM00004,17.06.2026,threshold_below,Astana,Sports goods,City,4183,3.46
+SIM01592,2026-02-21,route_city,Almaty,Sports goods,City,29166,12.31
+SIM00783,2026-05-09,threshold_above,Astana,Accessories,City,5204,0.55
+SIM01758,2026-04-03,route_city,Almaty,Sports goods,City,11660,9.7
+SIM01249,2026-04-29,route_city,Astana,Home goods,City,21770,14.39
+SIM02269,2026-01-11,route_national,Astana,Home goods,Kazakhstan,16545,7.6
+SIM02251,2026-05-19,route_national,Almaty,Sports goods,Kazakhstan,19538,6.02
+SIM00446,2026-03-27,threshold_below,Shymkent,Sports goods,City,3476,"4,32 kg"
+SIM01605,2026-03-21,route_city,Almaty,Home goods,City,29371,11.62
+SIM01244,2026-04-23,route_city,Shymkent,Home goods,City,28690,6.35
+SIM01124,2026-03-14,threshold_above,Shymkent,Accessories,City,6034,2.62
+SIM00290,2026-01-21,threshold_below,Almaty,Sports goods, город ,3965,1.92
+SIM02277,2026-06-20,route_national,Almaty,Home goods,Kazakhstan,22867,13.9
+SIM00463,2026-03-18,threshold_below,Almaty,Sports goods,City,4375,3.48
+SIM01912,2026-06-09,route_national,Almaty,Sports goods,Kazakhstan,18704,9.19
+SIM01163,2026-03-17,threshold_above,Almaty,Sports goods,City,5247,4.5
+SIM02107,2026-03-14,route_national,Shymkent,Small appliances,Kazakhstan,19957,14.52
+SIM00481,2026-06-10,threshold_below,Astana,Home goods,City,3419,1.39
+SIM02274,2026-06-19,route_national,Almaty,Small appliances,Kazakhstan,26407,6.04
+SIM00649,09.06.2026,threshold_above,Almaty,Sports goods,City,6754,1.21
+SIM00886,2026-01-02,threshold_above,Almaty,Home goods,City,6061,3.73
+SIM01382,2026-03-28,route_city,Astana,Sports goods,City,14077,9.38
+SIM01656,2026-01-11,route_city,Almaty,Small appliances,City,20177,12.43
+SIM02052,2026-01-02,route_national,Almaty,Home goods,Kazakhstan,12409,8.12
+SIM01059,2026-06-02,threshold_above,Astana,Home goods,City,5000,3.72
+SIM00348,09.06.2026,threshold_below,Shymkent,Sports goods,City,3046,0.48
+SIM02225,2026-05-13,route_national,Almaty,Home goods,Kazakhstan,25436,10.58
+SIM01646,2026-02-05,route_city,Astana,Home goods,City,15167,14.63
+SIM01906,2026-02-14,route_national,Almaty,Sports goods,Kazakhstan,25138,6.43
+SIM01887,2026-01-01,route_national,Shymkent,Small appliances,Kazakhstan,27880,12.08
+SIM00588,2026-04-07,threshold_below,Shymkent,Home goods,City,3881,4.07
+SIM01314,2026-02-13,route_city,Astana,Home goods,City,22957,5.82
+SIM01162,2026-01-14,threshold_above,Astana,Sports goods,City,6256,4.29
+SIM00920,2026-01-13,threshold_above,Almaty,Home goods,City,6289,3.98
+SIM01418,2026-05-12,route_city,Shymkent,Small appliances,City,25309,7.21
+SIM01279,2026-04-20,route_city,Shymkent,Home goods,City,29542,5.07
+SIM00272,2026-01-07,threshold_below,Shymkent,Home goods,City,4983,3.58
+SIM02189,2026-02-20,route_national,Almaty,Small appliances,Kazakhstan,27178,11.33
+SIM00658,2026-02-19,threshold_above,Shymkent,Accessories,City,6574,0.7
+SIM01410,2026-02-07,route_city,Shymkent,Home goods,City,22731,10.76
+SIM01793,2026-03-11,route_city,Shymkent,Small appliances,City,26023,7.54
+SIM02178,2026-06-19,route_national,Almaty,Home goods,Kazakhstan,22690,8.45
+SIM01628,2026-06-29,route_city,Almaty,Home goods,City,14543,5.77
+SIM01525,2026-03-22,route_city,Shymkent,Small appliances,City,10484,10.76
+SIM02081,2026-01-06,route_national,Shymkent,Home goods,Kazakhstan,10965,6.46
+SIM02056,2026-01-18,route_national,Almaty,Home goods,Kazakhstan,16314,11.95
+SIM02179,2026-02-25,route_national,Shymkent,Small appliances,Kazakhstan,28402,8.17
+SIM01924,2026-05-06,route_national,Almaty,Home goods,Kazakhstan,12807,7.04
+SIM01290,2026-02-24,route_city,Almaty,Small appliances,City,19414,11.47
+SIM01256,2026-01-24,route_city,Shymkent,Home goods,City,13783,6.98
+SIM00504,2026-01-14,threshold_below,Shymkent,Accessories,City,4347,4.49
+SIM02231,2026-05-29,route_national,Almaty,Sports goods,Kazakhstan,28622,13.13
+SIM00517,2026-03-31,threshold_below,Almaty,Sports goods,City,4210,1.96
+SIM01446,2026-01-11,route_city,Almaty,Small appliances,City,18949,10.16
+SIM00402,2026-05-18,threshold_below,Astana,Home goods,City,4287,4.48
+SIM02061,2026-04-02,route_national,Shymkent,Small appliances,Kazakhstan,27348,5.29
+SIM00836,2026-06-04,threshold_above,Astana,Home goods,City,5437,3.3
+SIM01165,01.05.2026,threshold_above,Almaty,Home goods,City,6273,3.97
+SIM01469,2026-02-08,route_city,Shymkent,Home goods,City,25222,8.16
+SIM02040,2026-05-28,route_national,Shymkent,Home goods,Kazakhstan,21723,11.25
+SIM00065,2026-05-11,threshold_below,Astana,Accessories,City,4730,4.09
+SIM01813,2026-04-18,route_national,Astana,Home goods,Kazakhstan,11777,5.97
+SIM01842,2026-01-08,route_national,Astana,Home goods,Kazakhstan,25725,14.56
+SIM01733,2026-05-22,route_city,Astana,Home goods,City,13148,14.0
+SIM01763,2026-05-05,route_city,Astana,Sports goods,City,13601,14.4
+SIM01841,2026-03-25,route_national,Shymkent,Home goods,Kazakhstan,25577,9.7
+SIM01799,2026-02-15,route_city,Almaty,Sports goods,City,24 957 KZT,7.69
+SIM02212,2026-04-19,route_national,Almaty,Home goods,Kazakhstan,18628,9.79
+SIM00383,2026-05-09,threshold_below,Almaty,Accessories,City,4440,4.12
+SIM00159,2026-06-07,threshold_below,Astana,Accessories,City,4447,0.41
+SIM00217,2026-06-16,threshold_below,Almaty,Accessories,City,4384,3.95
+SIM00400,2026-02-14,threshold_below,Almaty,Accessories,City,3639,4.09
+SIM01931,2026-03-29,route_national,Shymkent,Home goods,Kazakhstan,28729,10.47
+SIM00994,2026-02-11,threshold_above,Shymkent,Home goods,City,6170,0.52
+SIM02060,2026-06-07,route_national,Astana,Home goods,Kazakhstan,20757,10.43
+SIM00013,2026-01-31,threshold_below,Almaty,Sports goods,City,4332,1.41
+SIM01070,2026-04-07,threshold_above,Almaty,Sports goods,City,5819,4.54
+SIM00471,2026-03-09,threshold_below,Almaty,Home goods,City,4780,3.15
+SIM01625,2026-01-06,route_city,Almaty,Small appliances,City,11118,10.46
+SIM00670,2026-04-11,threshold_above,Astana,Accessories,City,5119,4.71
+SIM00356,2026-02-28,threshold_below,Shymkent,Accessories,City,4234,2.03
+SIM01926,2026-05-09,route_national,Almaty,Small appliances,Kazakhstan,12085,"5,23 kg"
+SIM01951,2026-05-03,route_national,Astana,Home goods,Kazakhstan,11366,5.07
+SIM01835,2026-06-13,route_national,Shymkent,Home goods,Kazakhstan,28201,6.78
+SIM01065,2026-01-05,threshold_above,Shymkent,Sports goods,City,5336,4.28
+SIM00787,2026-02-03,threshold_above,Shymkent,Home goods,City,6567,2.49
+SIM02361,2026-01-29,route_national,Almaty,Small appliances,Kazakhstan,28035,5.83
+SIM01664,2026-01-21,route_city,Shymkent,Small appliances,City,28014,7.71
+SIM00702,2026-05-08,threshold_above,Almaty,Accessories,City,6241,2.13
+SIM01369,2026-03-23,route_city,Shymkent,Small appliances,City,22741,11.97
+SIM00433,2026-04-15,threshold_below,Shymkent,Home goods,City,3147,1.23
+SIM00235,2026-05-25,threshold_below,Shymkent,Accessories,City,4749,1.17
+SIM01728,2026-05-20,route_city,Shymkent,Home goods,City,28671,5.03
+SIM01669,2026-03-23,route_city,Almaty,Sports goods,City,23693,10.64
+SIM01398,2026-01-18,route_city,Astana,Home goods,City,24286,14.91
+SIM02239,2026-04-02,route_national,Astana,Home goods,Kazakhstan,25825,13.79
+SIM00826,2026-04-11,threshold_above,Shymkent,Sports goods,City,5734,2.79
+SIM01368,2026-06-15,route_city, shymkent ,Sports goods,City,10322,8.22
+SIM02084,2026-04-06,route_national,Almaty,Small appliances,Kazakhstan,17314,7.35
+SIM00772,2026-03-15,threshold_above,Almaty,Sports goods,City,6097,0.21
+SIM01778,2026-05-01,route_city,Almaty,Sports goods,City,10950,"12,24 kg"
+SIM00857,2026-06-17,threshold_above,Shymkent,Sports goods,City,5348,0.87
+SIM02233,2026-03-26,route_national,Astana,Sports goods,Kazakhstan,19 112 KZT,11.63
+SIM00078,2026-06-22,threshold_below,Almaty,Home goods,City,3167,2.02
+BAD008,invalid,threshold_below,Shymkent,Accessories,City,3332,1.94
+SIM02347,2026-06-04,route_national,Shymkent,Home goods,Kazakhstan,23660,11.95
+SIM01673,2026-01-24,route_city,Astana,Home goods,City,24363,12.73
+SIM00845,2026-03-11,threshold_above,Shymkent,Sports goods,City,5018,4.11
+SIM02028,2026-05-25,route_national,Shymkent,Sports goods,Kazakhstan,10191,14.98
+SIM02331,2026-05-22,route_national,Shymkent,Small appliances,Kazakhstan,20799,5.04
+SIM00377,2026-06-11,threshold_below,Shymkent,Accessories,City,4680,4.08
+SIM00321,2026-05-07,threshold_below,Shymkent,Sports goods,City,3849,4.54
+SIM02205,2026-03-13,route_national,Astana,Small appliances,Kazakhstan,29696,12.25
+SIM02182,2026-06-04,route_national,Shymkent,Sports goods,Kazakhstan,27456,8.56
+SIM00895,2026-05-08,threshold_above,Almaty,Accessories,City,6198,1.11
+SIM00214,2026-02-07,threshold_below,Shymkent,Home goods,City,3222,0.91
+SIM02059,2026-06-02,route_national,Almaty,Home goods,Kazakhstan,23278,13.97
+SIM00786,2026-06-15,threshold_above,Almaty,Home goods,City,5177,3.76
+SIM00277,2026-03-29,threshold_below,Almaty,Sports goods,City,4963,2.8
+SIM00685,2026-04-04,threshold_above,Almaty,Accessories,City,6421,4.14
+SIM00108,2026-05-13,threshold_below,Astana,Sports goods,City,4475,3.36
+SIM01809,2026-03-29,route_national,Astana,Sports goods,Kazakhstan,12757,8.69
+SIM02194,2026-04-29,route_national,Astana,Sports goods,Kazakhstan,29032,14.51
+SIM00856,2026-06-14,threshold_above,Shymkent,Home goods,City,5104,0.57
+SIM01956,2026-06-30,route_national,Shymkent,Home goods,Kazakhstan,25088,13.41
+SIM02363,2026-06-04,route_national,Shymkent,Home goods,Kazakhstan,11674,9.73
+SIM01803,2026-06-27,route_national,Shymkent,Home goods,Kazakhstan,15927,8.32
+SIM01254,2026-05-16,route_city,Almaty,Small appliances,City,20200,13.85
+SIM00249,2026-04-22,threshold_below,Almaty,Sports goods, город ,3 992 KZT,3.76
+SIM01370,2026-06-19,route_city,Shymkent,Home goods,City,13579,10.06
+SIM01371,2026-01-29,route_city,Astana,Small appliances,City,22914,"5,8 kg"
+SIM01478,2026-06-17,route_city,Almaty,Small appliances,City,22768,8.71
+SIM02248,2026-02-27,route_national,Almaty,Small appliances,Kazakhstan,20042,14.57
+SIM00641,2026-05-25,threshold_above,Shymkent,Sports goods,City,5115,4.42
+SIM02313,2026-02-28,route_national,Astana,Sports goods,Kazakhstan,24876,14.98
+SIM00476,2026-04-05,threshold_below,Shymkent,Home goods,City,3756,1.57
+SIM02112,2026-06-05,route_national,Astana,Home goods,Kazakhstan,15438,11.3
+SIM00094,2026-04-03,threshold_below,Astana,Sports goods,City,4 817 KZT,3.93
+SIM00537,2026-04-29,threshold_below,Almaty,Home goods,City,3736,3.89
+SIM00706,2026-06-01,threshold_above,Astana,Accessories,City,6278,1.22
+SIM00619,2026-04-30,threshold_above,Almaty,Accessories,City,5787,4.12
+SIM00680,2026-03-03,threshold_above,Shymkent,Accessories,City,5107,0.77
+SIM00603,2026-01-13,threshold_above,Astana,Home goods,City,6158,0.61
+SIM00665,2026-02-23,threshold_above,Astana,Sports goods,City,6786,1.57
+SIM02327,2026-02-22,route_national,Astana,Home goods,Kazakhstan,10010,14.62
+SIM00811,2026-02-19,threshold_above,Astana,Sports goods,City,6034,4.42
+SIM00239,2026-03-19,threshold_below,Almaty,Sports goods,City,3146,2.04
+SIM01903,2026-05-26,route_national,Astana,Home goods,Kazakhstan,21420,7.52
+SIM01088,2026-04-26,threshold_above,Almaty,Home goods,City,5767,4.08
+SIM01106,2026-01-27,threshold_above,Shymkent,Home goods,City,5473,4.59
+SIM00319,2026-01-23,threshold_below,Shymkent,Sports goods,City,4753,4.9
+SIM01642,2026-02-10,route_city,Astana,Sports goods,City,12169,5.11
+SIM01302,2026-01-18,route_city,Astana,Home goods,City,16602,14.96
+SIM00924,2026-01-11,threshold_above,Astana,Home goods,City,5657,4.28
+SIM00577,2026-01-01,threshold_below,Shymkent,Sports goods, город ,4768,3.99
+SIM00957,2026-03-11,threshold_above,Shymkent,Sports goods,City,5072,4.81
+SIM02142,2026-04-14,route_national,Astana,Home goods,Kazakhstan,13155,11.33
+SIM01442,2026-02-06,route_city,Almaty,Home goods,City,26841,14.91
+SIM01843,2026-02-25,route_national,Almaty,Small appliances,Kazakhstan,21431,8.26
+SIM01822,2026-04-12,route_national,Shymkent,Sports goods,Kazakhstan,26193,10.29
+SIM00963,2026-04-07,threshold_above,Almaty,Accessories,City,5712,0.33
+SIM00914,2026-02-28,threshold_above,Almaty,Sports goods,City,6507,3.36
+SIM00889,2026-03-19,threshold_above,Astana,Sports goods,City,6931,0.55
+SIM01583,2026-05-21,route_city,Shymkent,Sports goods,City,12268,14.38
+SIM00959,2026-03-11,threshold_above,Almaty,Accessories,City,6151,2.11
+SIM00828,2026-02-24,threshold_above,Shymkent,Home goods,City,5455,1.84
+SIM01785,2026-02-20,route_city,Almaty,Sports goods,City,27969,7.36
+SIM00005,2026-04-30,threshold_below, shymkent ,Home goods,City,4461,4.75
+SIM01979,2026-04-15,route_national, shymkent ,Sports goods,Kazakhstan,11064,12.4
+SIM01699,2026-01-22,route_city,Astana,Sports goods,City,20879,7.35
+SIM00763,2026-01-08,threshold_above,Almaty,Sports goods,City,6202,1.64
+SIM00565,2026-05-25,threshold_below,Almaty,Sports goods,City,3731,1.64
+SIM00489,2026-06-28,threshold_below,Almaty,Home goods,City,4977,2.91
+SIM00545,2026-02-01,threshold_below,Shymkent,Sports goods,City,3257,2.35
+SIM01855,2026-05-11,route_national,Almaty,Home goods,Kazakhstan,18821,7.37
+SIM00222,2026-01-17,threshold_below,Astana,Accessories,City,3452,0.34
+SIM00623,2026-06-27,threshold_above,Almaty,Sports goods,City,5415,0.71
+SIM00961,2026-01-16,threshold_above,Shymkent,Sports goods,City,6977,3.4
+SIM02260,2026-02-10,route_national,Shymkent,Sports goods,Kazakhstan,22381,7.95
+SIM02186,2026-04-11,route_national,Almaty,Sports goods,Kazakhstan,18361,14.54
+SIM00217,2026-06-16,threshold_below,Almaty,Accessories,City,4384,3.95
+SIM00070,2026-05-17,threshold_below,Almaty,Sports goods,City,4410,4.79
+SIM02393,2026-04-25,route_national,Almaty,Sports goods,Kazakhstan,11848,5.35
+SIM00891,2026-06-10,threshold_above,Shymkent,Accessories,City,5065,1.87
+SIM00922,2026-03-05,threshold_above,Astana,Accessories,City,5915,3.45
+SIM01489,2026-05-10,route_city,Shymkent,Sports goods,City,12 473 KZT,11.28
+SIM01366,2026-01-20,route_city,Shymkent,Small appliances,City,18293,5.8
+SIM01205,2026-04-28,route_city,Astana,Small appliances,City,20225,13.51
+SIM02027,2026-01-06,route_national,Shymkent,Home goods,Kazakhstan,18764,12.45
+SIM01226,2026-06-17,route_city,Shymkent,Sports goods,City,14067,5.88
+SIM01023,2026-04-03,threshold_above,Almaty,Sports goods,City,5643,2.55
+SIM02324,2026-02-18,route_national,Astana,Sports goods,Kazakhstan,18898,10.27
+SIM00327,2026-03-18,threshold_below,Shymkent,Home goods,City,4885,1.01
+SIM02114,2026-01-24,route_national,Almaty,Sports goods,Kazakhstan,26480,6.62
+SIM02308,2026-05-12,route_national, astana ,Small appliances,Kazakhstan,12093,11.14
+SIM01194,2026-05-22,threshold_above,Almaty,Home goods,City,6963,0.35
+SIM02377,2026-03-13,route_national,Shymkent,Home goods,Kazakhstan,15588,8.08
+SIM00880,2026-05-12,threshold_above,Almaty,Accessories,City,5087,2.09
+SIM01886,2026-04-24,route_national,Shymkent,Sports goods,Kazakhstan,14342,5.82
+SIM01395,2026-03-21,route_city,Astana,Home goods,City,15229,10.22
+SIM01332,2026-05-16,route_city,Shymkent,Sports goods,City,24122,5.83
+SIM01359,2026-03-12,route_city,Astana,Sports goods,City,12434,13.67
+SIM01838,2026-02-13,route_national, almaty ,Sports goods,Kazakhstan,26611,14.45
+SIM00177,2026-06-26,threshold_below,Shymkent,Accessories,City,3415,1.5
+SIM02322,2026-06-22,route_national,Astana,Small appliances,Kazakhstan,10186,13.72
+SIM02338,2026-05-08,route_national,Shymkent,Sports goods,Kazakhstan,14440,11.08
+SIM01686,2026-04-20,route_city,Astana,Home goods,City,23926,12.98
+SIM01118,2026-04-24,threshold_above,Astana,Accessories,City,5839,4.28
+SIM01847,2026-02-09,route_national,Shymkent,Home goods,Kazakhstan,18100,9.69
+SIM02297,2026-05-23,route_national,Shymkent,Home goods,Kazakhstan,22171,9.67
+SIM01135,2026-01-26,threshold_above,Almaty,Accessories,City,6308,3.65
+SIM01546,2026-05-19,route_city,Astana,Sports goods,City,18136,11.83
+SIM02358,2026-03-17,route_national,Almaty,Sports goods,Kazakhstan,15659,13.53
+SIM01687,2026-03-12,route_city,Almaty,Home goods,City,23894,13.16
+SIM00396,2026-04-05,threshold_below,Astana,Sports goods,City,4278,2.92
+SIM01320,2026-04-08,route_city,Almaty,Sports goods,City,15286,14.4
+SIM01808,2026-06-18,route_national,Almaty,Home goods,Kazakhstan,24212,8.39
+SIM00872,2026-01-01,threshold_above,Shymkent,Accessories,City,5707,2.17
+SIM01253,2026-03-24,route_city,Astana,Small appliances,City,14893,12.89
+SIM01941,2026-04-18,route_national,Shymkent,Small appliances,Kazakhstan,25354,14.76
+SIM01768,2026-05-28,route_city,Shymkent,Sports goods,City,13 497 KZT,7.94
+SIM00687,2026-03-28,threshold_above,Shymkent,Home goods,City,6453,3.46
+SIM00232,2026-02-24,threshold_below,Astana,Home goods,City,3118,2.35
+SIM01998,2026-03-28,route_national,Almaty,Small appliances,Kazakhstan,28924,11.3
+SIM02345,2026-03-03,route_national,Astana,Home goods,Kazakhstan,21555,12.92
+SIM01749,2026-01-08,route_city,Almaty,Sports goods,City,27166,6.03
+SIM00451,2026-03-28,threshold_below,Astana,Home goods,City,3780,0.27
+SIM01824,2026-05-25,route_national,Shymkent,Small appliances,Kazakhstan,26016,8.52
+SIM00186,2026-04-12,threshold_below,Almaty,Home goods,City,3732,0.51
+SIM00750,2026-01-09,threshold_above,Shymkent,Home goods,City,5626,2.8
+SIM01683,2026-04-30,route_city,Shymkent,Sports goods,City,14651,12.38
+SIM02117,2026-02-26,route_national,Shymkent,Home goods,Kazakhstan,16341,14.86
+SIM00398,2026-05-19,threshold_below,Shymkent,Accessories,City,3017,1.46
+SIM01947,2026-05-03,route_national,Almaty,Small appliances,Kazakhstan,13831,9.17
+SIM01645,2026-05-09,route_city,Astana,Home goods,City,28330,12.83
+SIM02215,2026-01-21,route_national,Almaty,Small appliances,Kazakhstan,20333,13.81
+SIM00991,2026-06-14,threshold_above,Almaty,Home goods,City,6676,2.15
+SIM02335,2026-05-12,route_national,Astana,Small appliances,Kazakhstan,21943,13.24
+SIM00014,2026-03-15,threshold_below,Astana,Accessories,City,4304,1.86
+SIM02012,2026-06-22,route_national,Almaty,Small appliances, казахстан ,14686,13.71
+SIM02272,2026-01-11,route_national,Almaty,Small appliances,Kazakhstan,16043,12.82
+SIM00633,2026-06-14,threshold_above,Almaty,Accessories,City,5903,0.83
+SIM01823,2026-04-29,route_national,Astana,Home goods,Kazakhstan,11100,13.93
+SIM01263,2026-05-16,route_city,Astana,Sports goods,City,27593,5.4
+SIM00229,2026-06-09,threshold_below,Almaty,Sports goods,City,3211,2.14
+SIM00745,2026-03-10,threshold_above,Astana,Sports goods,City,5 575 KZT,3.08
+SIM00268,2026-03-10,threshold_below,Almaty,Sports goods,City,4911,3.78
+SIM01154,2026-06-27,threshold_above,Almaty,Accessories,City,5759,3.54
+SIM01619,2026-01-28,route_city,Shymkent,Home goods,City,24942,5.33
+SIM02021,2026-05-27,route_national,Astana,Home goods,Kazakhstan,23948,9.31
+SIM00692,07.06.2026,threshold_above,Astana,Accessories,City,6854,0.3
+SIM01422,2026-04-15,route_city,Almaty,Home goods,City,11878,14.56
+SIM02116,2026-05-01,route_national,Shymkent,Sports goods,Kazakhstan,27275,13.02
+SIM00989,2026-03-12,threshold_above,Almaty,Home goods,City,5285,3.05
+SIM01984,2026-03-05,route_national,Shymkent,Sports goods,Kazakhstan,14405,11.8
+SIM00117,2026-04-24,threshold_below,Shymkent,Home goods,City,4381,2.54
+SIM01487,2026-03-19,route_city,Shymkent,Home goods,City,15981,12.78
+SIM00298,2026-04-03,threshold_below,Astana,Accessories,City,3640,"2,19 kg"
+SIM00048,2026-03-23,threshold_below,Astana,Home goods,City,3399,4.16
+SIM01761,2026-02-13,route_city,Astana,Home goods,City,12867,6.48
+SIM01690,2026-03-27,route_city,Astana,Sports goods,City,11919,13.76
+SIM00265,2026-05-14,threshold_below,Shymkent,Accessories,City,4077,4.37
+SIM00875,2026-02-18,threshold_above,Astana,Sports goods,City,5379,4.02
+SIM00455,2026-05-25,threshold_below,Almaty,Accessories,City,3174,1.95
+SIM00435,2026-02-17,threshold_below,Shymkent,Home goods,City,4 560 KZT,3.83
+SIM00606,05.02.2026,threshold_above,Astana,Sports goods,City,5486,1.88
+SIM01862,2026-02-19,route_national,Shymkent,Sports goods,Kazakhstan,19256,11.58
+SIM01929,2026-03-03,route_national,Astana,Small appliances,Kazakhstan,28104,9.56
+SIM00744,2026-03-30,threshold_above,Astana,Accessories,City,6903,0.42
+SIM00417,2026-03-17,threshold_below,Shymkent,Accessories,City,4661,0.84
+SIM00203,2026-01-20,threshold_below,Shymkent,Accessories,City,3860,1.32
+SIM01588,2026-05-09,route_city,Almaty,Home goods,City,17388,12.86
+SIM02166,2026-01-03,route_national,Shymkent,Sports goods,Kazakhstan,26192,9.05
+SIM00317,2026-01-16,threshold_below,Astana,Home goods,City,4828,1.19
+SIM02119,2026-06-30,route_national,Astana,Sports goods,Kazakhstan,29706,5.53
+SIM00379,2026-04-16,threshold_below,Almaty,Accessories,City,4819,2.97
+SIM02069,2026-01-27,route_national,Shymkent,Sports goods,Kazakhstan,18614,12.65
+SIM00210,2026-04-10,threshold_below,Astana,Sports goods,City,3894,1.12
+SIM00576,2026-01-25,threshold_below,Astana,Sports goods,City,3350,1.04
+SIM01122,11.02.2026,threshold_above,Shymkent,Home goods,City,5811,0.62
+SIM02138,2026-06-21,route_national,Astana,Sports goods,Kazakhstan,14581,9.32
+SIM01498,2026-01-13,route_city,Almaty,Small appliances,City,20970,8.22
+SIM02321,2026-01-26,route_national,Shymkent,Small appliances,Kazakhstan,24765,6.92
+SIM01353,2026-04-25,route_city,Almaty,Small appliances,City,16242,11.19
+SIM01527,2026-06-28,route_city,Shymkent,Small appliances,City,19280,11.11
+SIM00183,2026-01-04,threshold_below,Almaty,Accessories,City,3489,2.87
+SIM00769,2026-02-21,threshold_above,Almaty,Accessories,City,6587,1.34
+SIM01123,2026-05-09,threshold_above,Shymkent,Home goods,City,6158,4.84
+SIM00509,2026-05-03,threshold_below,Almaty,Sports goods,City,4204,1.59
+SIM00023,2026-01-26,threshold_below,Astana,Sports goods,City,3568,4.5
+SIM01629,2026-02-28,route_city,Almaty,Small appliances,City,26597,9.38
+SIM01120,2026-05-03,threshold_above,Shymkent,Accessories,City,5435,1.07
+SIM02379,2026-03-26,route_national,Shymkent,Sports goods,Kazakhstan,28241,12.82
+SIM00548,2026-03-30,threshold_below,Almaty,Home goods,City,3336,3.77
+SIM01289,2026-06-03,route_city,Almaty,Sports goods,City,20874,10.84
+SIM01364,2026-06-28,route_city,Astana,Home goods,City,24375,13.28
+SIM00420,2026-04-18,threshold_below,Astana,Home goods,City,3018,4.33
+SIM00086,2026-04-03,threshold_below,Almaty,Sports goods,City,3966,2.16
+SIM00370,2026-03-27,threshold_below,Shymkent,Sports goods,City,4354,0.47
+SIM01751,2026-05-25,route_city,Almaty,Sports goods,City,23122,8.59
+SIM01294,27.03.2026,route_city,Shymkent,Small appliances,City,17563,14.96
+SIM00734,2026-04-02,threshold_above,Astana,Sports goods,City,5961,3.09
+SIM00230,2026-02-19,threshold_below,Shymkent,Home goods,City,3246,2.78
+SIM00790,2026-05-02,threshold_above,Shymkent,Accessories,City,5548,2.4
+SIM01457,2026-02-12,route_city,Shymkent,Home goods,City,15466,12.26
+SIM01240,2026-03-04,route_city,Astana,Home goods,City,19610,5.43
+SIM00250,2026-03-21,threshold_below,Shymkent,Home goods,City,4750,1.19
+SIM00365,2026-02-06,threshold_below,Astana,Home goods,City,4987,0.56
+SIM02319,2026-02-25,route_national,Astana,Small appliances,Kazakhstan,16169,14.44
+SIM02360,2026-04-08,route_national,Almaty,Home goods,Kazakhstan,27477,11.6
+SIM01626,2026-01-19,route_city,Shymkent,Home goods,City,16954,7.61
+SIM01044,2026-04-09,threshold_above,Astana,Sports goods,City,6558,3.54
+SIM00189,2026-01-10,threshold_below,Almaty,Home goods,City,4123,2.85
+SIM01137,2026-03-02,threshold_above,Almaty,Accessories,City,6255,2.33
+SIM02036,2026-03-29,route_national,Astana,Sports goods,Kazakhstan,22769,8.48
+SIM00479,2026-06-07,threshold_below,Almaty,Accessories,City,3994,4.37
+SIM02301,2026-04-18,route_national,Astana,Sports goods,Kazakhstan,17607,9.93
+SIM00335,2026-02-11,threshold_below,Astana,Accessories,City,3943,"0,36 kg"
+SIM00911,2026-01-18,threshold_above,Shymkent,Accessories,City,6407,4.31
+SIM01488,2026-05-25,route_city,Almaty,Small appliances,City,12142,10.01
+SIM02115,2026-03-21,route_national,Almaty,Small appliances,Kazakhstan,22997,5.77
+SIM00725,2026-05-31,threshold_above,Shymkent,Sports goods,City,5976,0.93
+SIM02337,2026-02-28,route_national,Shymkent,Sports goods,Kazakhstan,11231,7.29
+SIM01928,2026-06-15,route_national,Almaty,Small appliances,Kazakhstan,19596,10.64
+SIM01551,2026-04-25,route_city,Astana,Sports goods,City,21 298 KZT,13.54
+SIM00140,2026-04-15,threshold_below,Shymkent,Accessories,City,3019,0.23
+SIM00076,2026-05-23,threshold_below,Shymkent,Accessories,City,4439,"4,58 kg"
+SIM01104,2026-01-25,threshold_above,Astana,Accessories,City,6851,2.41
+SIM00985,2026-01-07,threshold_above,Astana,Home goods,City,6765,1.03
+SIM00535,2026-05-08,threshold_below,Astana,Home goods,City,4224,4.38
+SIM01083,2026-01-31,threshold_above,Almaty,Home goods,City,5889,2.29
+SIM00366,2026-01-30,threshold_below,Almaty,Accessories,City,3786,2.26
+SIM01313,2026-03-18,route_city,Shymkent,Home goods,City,16098,10.38
+SIM00074,2026-05-17,threshold_below,Shymkent,Home goods,City,4728,2.6
+SIM00260,2026-03-17,threshold_below,Astana,Home goods,City,3065,2.81
+SIM01336,2026-02-06,route_city,Astana,Home goods,City,20987,5.38
+SIM00292,2026-03-13,threshold_below,Shymkent,Home goods,City,4081,3.09
+SIM02275,2026-04-29,route_national,Almaty,Home goods,Kazakhstan,28296,12.36
+SIM01492,2026-05-27,route_city,Almaty,Small appliances,City,17934,7.0
+SIM01074,2026-03-11,threshold_above,Shymkent,Home goods,City,5323,3.41
+SIM01958,2026-04-26,route_national,Almaty,Small appliances,Kazakhstan,26813,14.88
+SIM00293,2026-04-13,threshold_below,Shymkent,Sports goods,City,4703,3.52
+SIM01540,2026-05-06,route_city,Almaty,Home goods,City,28329,6.84
+SIM00976,2026-04-17,threshold_above,Almaty,Home goods,City,6320,3.8
+SIM01985,2026-02-10,route_national,Shymkent,Home goods,Kazakhstan,28 191 KZT,12.07
+SIM01270,2026-01-06,route_city,Almaty,Sports goods,City,27664,13.25
+SIM00297,2026-04-16,threshold_below,Shymkent,Accessories,City,4530,4.34
+SIM01274,2026-06-06,route_city, astana ,Sports goods, город ,12810,6.89
+SIM01863,2026-01-08,route_national,Almaty,Small appliances,Kazakhstan,23000,14.71
+BAD009,invalid,threshold_below,Astana,Sports goods,City,4967,2.17
+SIM00661,2026-06-08,threshold_above,Astana,Accessories,City,5722,1.99
+SIM01438,2026-05-11,route_city,Shymkent,Home goods, город ,27120,6.26
+SIM00202,2026-03-20,threshold_below,Shymkent,Sports goods,City,4694,3.25
+SIM01787,2026-04-09,route_city,Almaty,Small appliances,City,20969,7.53
+SIM02066,2026-04-19,route_national,Almaty,Home goods,Kazakhstan,22097,14.5
+SIM01853,30.03.2026,route_national,Astana,Home goods,Kazakhstan,15708,5.02
+SIM01649,2026-02-15,route_city,Shymkent,Small appliances,City,23945,12.31
+SIM01012,2026-02-03,threshold_above,Astana,Home goods,City,6991,2.95
+SIM01050,2026-05-28,threshold_above,Almaty,Accessories,City,5693,1.74
+SIM01319,2026-04-14,route_city,Shymkent,Sports goods,City,10480,10.6
+SIM00418,2026-06-09,threshold_below,Shymkent,Home goods,City,4843,2.52
+SIM00917,2026-06-18,threshold_above,Astana,Sports goods,City,5065,1.95
+SIM00624,2026-01-16,threshold_above,Shymkent,Accessories,City,5444,0.27
+SIM01160,2026-05-23,threshold_above,Astana,Sports goods,City,6072,2.3
+SIM00762,2026-01-13,threshold_above,Almaty,Accessories,City,5227,2.98
+SIM01052,2026-05-14,threshold_above,Astana,Home goods,City,5272,1.87
+SIM00439,2026-02-15,threshold_below,Shymkent,Home goods,City,4406,4.45
+SIM00029,2026-02-11,threshold_below,Shymkent,Sports goods,City,3422,0.44
+SIM01990,2026-01-27,route_national,Astana,Sports goods,Kazakhstan,23448,11.46
+SIM01460,2026-01-18,route_city,Almaty,Home goods,City,20524,11.98
+SIM01566,2026-02-04,route_city,Astana,Small appliances,City,11837,14.07
+SIM02382,2026-02-17,route_national,Shymkent,Home goods,Kazakhstan,21201,8.59
+SIM02126,2026-06-03,route_national,Shymkent,Home goods,Kazakhstan,12031,9.02
+SIM00953,2026-04-02,threshold_above,Almaty,Home goods,City,5177,3.23
+SIM00795,2026-02-12,threshold_above,Almaty,Accessories,City,6847,3.72
+SIM02306,2026-06-16,route_national,Shymkent,Small appliances,Kazakhstan,24787,11.66
